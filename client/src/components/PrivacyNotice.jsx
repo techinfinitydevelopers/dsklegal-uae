@@ -5,7 +5,7 @@ import { useEffect, useState } from 'react';
 const KEY = 'dsk_cookie';
 const read = () => { try { return localStorage.getItem(KEY); } catch { return null; } };
 
-export default function CookieBanner() {
+export default function PrivacyNotice() {
   const [open, setOpen] = useState(false);
   useEffect(() => {
     window.__COOKIE = read() || undefined;

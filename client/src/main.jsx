@@ -3,7 +3,7 @@ import { createRoot } from 'react-dom/client';
 import './styles.css';
 import { Loader } from './v2/Mark.jsx';
 import { applyMeta } from './seo.js';
-import CookieBanner from './components/CookieBanner.jsx';
+import PrivacyNotice from './components/PrivacyNotice.jsx';
 import DisclaimerGate from './components/DisclaimerGate.jsx';
 import BackToTop from './components/BackToTop.jsx';
 import ChatWidget from './components/ChatWidget.jsx';
@@ -64,7 +64,7 @@ createRoot(document.getElementById('root')).render(
     </React.Suspense>
     {path !== '/admin' && <BackToTop />}
     {path !== '/admin' && <ChatWidget />}
-    {path !== '/admin' && <CookieBanner />}
+    {path !== '/admin' && <PrivacyNotice />}
     {(stripped === '' || stripped === '/') && <DisclaimerGate />}
   </>
 );
