@@ -3,7 +3,7 @@ import { readJson, writeJson } from './store.js';
 export const DEFAULTS = {
   siteName: 'DSK Legal',
   siteUrl: '', // e.g. https://dsklegal.com — used for canonical links, sitemap and social-share URLs
-  defaultDescription: 'DSK Legal is a full-service, solution-oriented law firm across India and the UAE.',
+  defaultDescription: 'DSK Legal is a full-service, solution-oriented law firm in the UAE.',
   defaultOgImage: '',
   contactEmail: 'Contactus@dsklegal.com',
   phone: '',

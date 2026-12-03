@@ -63,7 +63,8 @@ export async function getChunks() {
   add('sectors', 'Sectors and industries', `DSK Legal serves these sectors and industries: ${menu.sectors.join(', ')}.`, '/sectors', { full: true });
   add('practice-list', 'Practice areas', `DSK Legal's practice areas are: ${practice.map((p) => p.name).join(', ')}.`, '/practice', { full: true });
 
-  for (const x of people) {
+  // UAE site: only the UAE-based team is shared by the bot (the India team is on dsklegal.com).
+  for (const x of people.filter((p) => /^(dubai|abu dhabi)$/i.test(String(p.office).trim()))) {
     const bio = (x.bio || []).slice(0, 2).join(' ').slice(0, 420);
     add('person', x.name, `${x.name} is ${x.level} at DSK Legal, based in ${x.office}. ${x.practices?.length ? `Practices: ${x.practices.join(', ')}. ` : ''}${x.sectors?.length ? `Sectors: ${x.sectors.slice(0, 6).join(', ')}. ` : ''}${bio}`, `/people/${x.slug}`, { person: x });
   }
@@ -87,7 +88,14 @@ export async function getChunks() {
 
   for (const q of getFaqs().items) if (q.published !== false) add('faq', q.question, `${q.question} ${q.answer}`, '/faq', { boost: 1.6, answer: q.answer });
   for (const x of getEntries()) if (x.published !== false) add('kb', x.title, `${x.title}. ${x.text}`, x.link || '', { boost: 1.8, answer: x.text, link: x.link });
-  for (const x of posts) if (x.published !== false) add('post', x.title, `${x.title}. ${x.excerpt || x.summary || ''}`, `/knowledge/${x.slug}`);
+  // UAE facts the bot can state (offices come from officeData; add more via Dashboard -> Chatbot -> Knowledge base).
+  const o1 = OFFICES[0], o2 = OFFICES[1];
+  add('uae', 'DSK Legal in the UAE', `DSK Legal expanded to the UAE in 2025 and has offices in ${o1.city} and ${o2.city}. The ${o1.city} office is at ${o1.address.join(' ')} The ${o2.city} office is at ${o2.address.join(' ')} Phone: ${o1.phone}. Email: ${o1.email}.`, '/contact', { full: true, boost: 1.8 });
+  add('uae', 'India offices', 'This website covers the UAE offices of DSK Legal. The firm was founded in India in 2001; for the India offices please visit dsklegal.com.', 'https://dsklegal.com', { full: true, boost: 1.5 });
+  add('uae', 'Working hours and enquiries', 'For a new enquiry, use the Contact page or email the team; a lawyer will respond. The chat assistant shares website information only and does not give legal advice.', '/contact', { full: true });
+  // knowledge posts are India-specific legal updates, so they are not part of the UAE bot until UAE articles are published
+  const UAE_POSTS = false;
+  for (const x of posts) if (UAE_POSTS && x.published !== false) add('post', x.title, `${x.title}. ${x.excerpt || x.summary || ''}`, `/knowledge/${x.slug}`);
   for (const j of jobs) if (j.published !== false) add('job', j.title, `Open position: ${j.title}${j.department ? `, ${j.department}` : ''}${j.office ? `, ${j.office}` : ''}. ${j.summary || ''}`, '/careers/apply');
 
   cache = { at: Date.now(), chunks };

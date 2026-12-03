@@ -2,15 +2,26 @@
 // to its page when its footer label is in `labels`. Used by the page, the footer, the sitemap/SEO (server) and the chatbot.
 export const OFFICES = [
   {
-    slug: 'mumbai',
-    city: 'Mumbai',
-    title: 'Mumbai Office',
-    labels: ['Mumbai Office'], // footer entries that link here
-    address: ['1701, One World Centre, Floor 17, Tower 2B,', '841, Senapati Bapat Marg,', 'Mumbai – 400013, India'],
-    phone: '+91-22-6658-8000',
+    slug: 'dubai',
+    city: 'Dubai',
+    title: 'Dubai Office',
+    labels: ['Dubai', 'Dubai Office'], // footer entries that link here
+    address: ['Office No. 2103, Burj Al Salam,', 'Trade Centre First – Plot No. 37-0,', 'Dubai, United Arab Emirates'],
+    phone: '+971 50 450 4026',
     email: 'contactus@dsklegal.com',
-    website: 'dsklegal.com',
-    mapQuery: 'One World Centre, Tower 2B, Senapati Bapat Marg, Lower Parel, Mumbai 400013', // the embedded map drops a pin on this place
+    website: 'dsklegal.ae',
+    mapQuery: 'Burj Al Salam, Trade Centre First, Dubai, United Arab Emirates',
+  },
+  {
+    slug: 'abu-dhabi',
+    city: 'Abu Dhabi',
+    title: 'Abu Dhabi Office',
+    labels: ['Abu Dhabi', 'Abu Dhabi Office'],
+    address: ['29073, 3112, 31 Tamouh Tower, ADGM,', 'Abu Dhabi, United Arab Emirates'],
+    phone: '+971 50 450 4026',
+    email: 'contactus@dsklegal.com',
+    website: 'dsklegal.ae',
+    mapQuery: 'Tamouh Tower, Al Reem Island, Abu Dhabi, United Arab Emirates',
   },
 ];
 export const officeFor = (label) => OFFICES.find((o) => o.labels.some((l) => l.toLowerCase() === String(label).trim().toLowerCase()));

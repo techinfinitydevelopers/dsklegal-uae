@@ -11,7 +11,7 @@ export const SLIDES = [
   '/img/banner6.webp', '/img/banner7.jpg', '/img/banner8.jpg', '/img/banner9.jpg', '/img/banner10.jpg',
 ];
 const DWELL = 6500;
-const CITIES = ['Mumbai', 'New Delhi', 'Bengaluru', 'Pune', 'Chennai', 'Dubai'];
+const CITIES = ['Dubai', 'Abu Dhabi'];
 
 export function Hero2({ data }) {
   const [s, setS] = useState(0);

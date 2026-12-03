@@ -6,7 +6,7 @@ import { getChunks, kbStats, getEntries, saveEntries, invalidate } from './kb.js
 const DEFAULTS = {
   enabled: true,
   title: 'DSK Legal Assistant',
-  welcome: 'Hello! I’m the DSK Legal virtual assistant. I can help you find information about our practice areas, sectors, people, offices and careers.',
+  welcome: 'Hello! I’m the DSK Legal virtual assistant. I can help you find information about DSK Legal in the UAE: our practice areas, sectors, team, Dubai and Abu Dhabi offices and careers.',
   suggestions: ['Our practice areas', 'Sectors we serve', 'Contact details', 'Careers and internships'],
   disclaimer: 'This assistant shares information from our website. It does not give legal advice and does not create a lawyer-client relationship.',
   logging: true,

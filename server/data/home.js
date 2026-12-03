@@ -6,7 +6,7 @@ export const home = {
   email: 'Contactus@dsklegal.com',
   nav: [['About Us','#about'],['Practice Areas','#practice'],['Sectors & Industries','#practice'],['Our Team','#about'],['Knowledge Centre','#knowledge'],['Careers','#footer']],
   hero: {
-    eyebrow: 'Independent Legal Counsel · India & UAE',
+    eyebrow: 'Independent Legal Counsel · UAE',
     title: 'Clarity in Complexity.',
     accent: 'Confidence',
     titleTail: 'in Every Strategic Decision.',
@@ -16,7 +16,7 @@ export const home = {
       { value: '300+', label: 'Fee-earners' },
       { value: '74', label: 'Partners' },
     ],
-    caption: { title: 'DSK Legal Services Practice', sub: 'Mumbai · Delhi · Gujarat | Pune | Chennai | UAE' },
+    caption: { title: 'DSK Legal Services Practice', sub: 'Dubai · Abu Dhabi' },
   },
   values: [
     { n: '01', title: 'Excellence in Execution', text: 'DSK Legal is committed to excellence in the quality of its work and in meeting client expectations.' },
@@ -30,11 +30,11 @@ export const home = {
     titleTail: 'and globally minded lawyers.',
     paras: [
       'DSK Legal was set up in 2001 in India and in 2025 in the UAE, and has since established an excellent full-service law firm with a strong focus on integrity and value-based proactive, pragmatic, and innovative legal advice and inform. Our clients effectively tackle the complex legal and regulatory regimes of India.',
-      'With offices in Mumbai, Delhi, Bengaluru, Chennai, Pune, and Dubai, DSK Legal has grown rapidly on the strength of our multi-disciplinary team with over 300 fee-earners, including 74 partners and associate partners.',
+      'With offices in Dubai and Abu Dhabi, DSK Legal has grown rapidly on the strength of our multi-disciplinary team with over 300 fee-earners, including 74 partners and associate partners.',
     ],
     link: 'Explore our nationwide presence',
     imgCaption: 'National Footprint & Global Reach',
-    imgNote: 'Offices in 7 premier hubs',
+    imgNote: 'Offices in Dubai and Abu Dhabi',
   },
   recognition: {
     eyebrow: 'Recent Recognitions',
@@ -60,7 +60,7 @@ export const home = {
   practice: {
     eyebrow: 'Multidisciplinary Capabilities',
     title: 'Practice Areas',
-    sub: 'Comprehensive legal expertise designed to guide multinational corporations, financial institutions, private funds, and enterprises across India and the UAE.',
+    sub: 'Comprehensive legal expertise designed to guide multinational corporations, financial institutions, private funds, and enterprises across the UAE.',
     items: [
       'Banking & Finance', 'Competition & Antitrust', 'Corporate & Securities', 'Crisis Management', 'Dispute Resolution',
       'Intellectual Property', 'International Trade & Customs', 'Labour & Employment', 'Media, Entertainment & Sports', 'Private Client Practice',
@@ -86,19 +86,14 @@ export const home = {
   offices: {
     eyebrow: 'Strategic Locations',
     title: 'Our Offices',
-    sub: 'Offices strategically located across key commercial and regulatory centres in India and the UAE.',
+    sub: 'Offices strategically located across key commercial and regulatory centres in the UAE.',
     cities: [
-      { img: 'office-1.jpg', city: 'Mumbai', note: '+91-22-6658-8000' },
-      { img: 'office-2.jpg', city: 'New Delhi', note: '+91-11-4661-6666' },
-      { img: 'office-3.jpg', city: 'Bengaluru', note: '+91-80-6954-8770' },
-      { img: 'office-4.jpg', city: 'Pune', note: '+91-20-6684-7600' },
-      { img: 'office-5.jpg', city: 'Chennai', note: '044-4793 0801' },
-      { img: 'office-6.jpg', city: 'Dubai', note: '+971 4 235 5166' },
-      { img: 'office-7.jpg', city: 'Abu Dhabi', note: 'UAE' },
+      { img: 'office-6.jpg', city: 'Dubai', note: '+971 50 450 4026' },
+      { img: 'office-7.jpg', city: 'Abu Dhabi', note: '+971 50 450 4026' },
     ],
   },
   footer: {
-    offices: ['Abu Dhabi', 'Dubai', 'Mumbai Office', 'Mumbai - Litigation Office', 'New Delhi Office', 'Bengaluru Office', 'Chennai', 'Pune Office'],
+    offices: ['Dubai', 'Abu Dhabi'],
     firm: ['Home', 'Our Team', 'Awards & Recognition', 'Contact', 'Contact Us', 'Careers', 'FAQs'],
     mailing: 'Receive monthly knowledge insights, legal briefings and firm updates directly to your inbox.',
     person: { name: 'Hariharan SK', role: 'Founder, Corporate & M&A Partner' },
