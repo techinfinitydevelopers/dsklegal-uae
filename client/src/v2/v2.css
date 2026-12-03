@@ -1114,3 +1114,12 @@
 .x-ct-form.two { grid-template-columns: 1fr 1fr; gap: 22px 26px; align-items: start; }
 .x-ct-form.two > label.full, .x-ct-form.two > .x-btn, .x-ct-form.two > p, .x-ct-form.two > div { grid-column: 1 / -1; }
 @media (max-width: 700px) { .x-ct-form.two { grid-template-columns: 1fr; } .x-of-form .x-ct-form { padding: 22px 18px; } }
+
+/* contact page: office addresses + map */
+.x-ct-addr li { display: grid; gap: 4px; justify-content: stretch; }
+.x-ct-addr button { all: unset; cursor: pointer; }
+.x-ct-addr address { font-style: normal; color: #555; line-height: 1.5; }
+.x-ct-addr li.on b { color: var(--red); }
+.x-ct-addr li a:last-child { font-size: 13px; color: var(--red); }
+.x-ct-map { min-height: 280px; margin: 0 0 26px; }
+.x-ct-map iframe { min-height: 280px; }

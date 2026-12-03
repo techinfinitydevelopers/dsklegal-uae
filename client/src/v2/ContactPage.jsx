@@ -2,6 +2,8 @@ import { siteEmail } from '../seo.js';
 import PageShell, { PageHero } from './PageShell.jsx';
 import { Reveal } from '../hooks.jsx';
 import ContactForm from './ContactForm.jsx';
+import { useState } from 'react';
+import { OFFICES } from './officeData.js';
 
 /**
  * /contact — "Get in touch" form (name, phone, email, message) from dsklegal.com/contact, plus office numbers.
@@ -12,12 +14,13 @@ import ContactForm from './ContactForm.jsx';
 export default function ContactPage() {
   return (
     <PageShell title="Contact Us">
-      {(data) => <Contact cities={data.offices.cities} />}
+      {() => <Contact />}
     </PageShell>
   );
 }
 
-function Contact({ cities }) {
+function Contact() {
+  const [sel, setSel] = useState(0);
   const topic = new URLSearchParams(window.location.search).get('topic') || '';
   return (
     <>
@@ -34,11 +37,19 @@ function Contact({ cities }) {
           </Reveal>
           <Reveal delay={150}>
             <p className="x-kicker">Our offices</p>
-            <ul className="x-ct-offices">
-              {cities.map((c) => (
-                <li key={c.city}><b>{c.city}</b>{/\d/.test(c.note) ? <a href={`tel:${c.note.replace(/[^\d+]/g, '')}`}>{c.note}</a> : <span>{c.note}</span>}</li>
+            <ul className="x-ct-offices x-ct-addr">
+              {OFFICES.map((o, i) => (
+                <li key={o.slug} className={i === sel ? 'on' : ''}>
+                  <button type="button" onClick={() => setSel(i)} aria-pressed={i === sel}><b>{o.city}</b></button>
+                  <address>{o.address.join(' ')}</address>
+                  <a href={`tel:${o.phone.replace(/[^\d+]/g, '')}`}>{o.phone}</a>
+                  <a href={`/offices/${o.slug}`}>View office page →</a>
+                </li>
               ))}
             </ul>
+            <div className="x-of-map x-ct-map">
+              <iframe title={`Map of the ${OFFICES[sel].title}`} src={`https://maps.google.com/maps?q=${encodeURIComponent(OFFICES[sel].mapQuery)}&z=16&output=embed`} loading="lazy" referrerPolicy="no-referrer-when-downgrade" />
+            </div>
             <p className="x-ct-mail"><small>Email</small><a href={`mailto:${siteEmail()}`}>{siteEmail()}</a></p>
           </Reveal>
         </div>
