@@ -55,8 +55,8 @@ function Index() {
                 <Spotlight as="a" href={`/practice/${p.slug}`} className="x-card x-pg-card">
                   <span className="x-num">{String(i + 1).padStart(2, '0')}</span>
                   <h3>{p.name}</h3>
-                  <p>{firstSentence(p.intro[0])}</p>
-                  <span className="x-pg-meta">{p.services.length} services · {p.contacts.length} key contacts <b>→</b></span>
+                  <p>{firstSentence(p.intro[0], 150)}</p>
+                  <span className="x-pg-meta">Learn more <b>→</b></span>
                 </Spotlight>
               </Reveal>
             ))}
@@ -144,21 +144,19 @@ function Detail({ p, i }) {
         parts={[{ text: p.name }]}
         bg={BANNER[i]}
       >
-        <p className="x-pg-facts"><b>{p.services.length}</b> services <i /> <b>{p.contacts.length}</b> key contacts</p>
       </PageHero>
 
       <section className="x-sec x-pg">
-        <div className="container x-pg-in">
+        <div className="container x-pg-in" style={p.services.length ? undefined : { gridTemplateColumns: 'minmax(0, 860px)' }}>
           <div className="x-pg-main">
             <Reveal>
               <p className="x-kicker">Overview</p>
               {p.intro.map((t) => <p key={t.slice(0, 24)} className="x-pg-lead">{t}</p>)}
-              <h2 className="x-pg-h2">How we can assist you</h2>
             </Reveal>
-            <div className="x-pg-tools">
+            {p.services.length > 0 && <div className="x-pg-tools">
               <button type="button" onClick={() => openAll(true)}>Expand all</button>
               <button type="button" onClick={() => openAll(false)}>Collapse all</button>
-            </div>
+            </div>}
             {p.services.map((s, k) => (
               <details key={s.title} id={ids[k]} className="x-pg-svc" open={k === 0}>
                 <summary><span className="x-pg-n">{String(k + 1).padStart(2, '0')}</span><h3>{s.title}</h3><i aria-hidden="true" /></summary>
@@ -167,19 +165,19 @@ function Detail({ p, i }) {
             ))}
           </div>
 
-          <aside className="x-pg-side">
+          {p.services.length > 0 && <aside className="x-pg-side">
             <div className="x-pg-toc">
               <p className="x-kicker">On this page</p>
               <ul>
                 {p.services.map((s, k) => <li key={s.title}><a href={`#${ids[k]}`}>{s.title}</a></li>)}
-                <li><a href="#contacts">Key contacts</a></li>
+                {p.contacts.length > 0 && <li><a href="#contacts">Key contacts</a></li>}
               </ul>
             </div>
-          </aside>
+          </aside>}
         </div>
       </section>
 
-      <section className="x-sec x-pg-contacts" id="contacts">
+      {p.contacts.length > 0 && <section className="x-sec x-pg-contacts" id="contacts">
         <div className="container">
           <Reveal className="x-head">
             <p className="x-kicker">Meet the team</p>
@@ -197,7 +195,7 @@ function Detail({ p, i }) {
           </ul>
           <Magnetic><a className="x-btn x-btn-dark" href={`/people?practice=${encodeURIComponent(p.filter)}`}>See everyone in {p.name} <b>→</b></a></Magnetic>
         </div>
-      </section>
+      </section>}
 
       <nav className="x-pg-pn" aria-label="Other practice areas">
         <a href={`/practice/${prev.slug}`}><small>Previous</small><span>← {prev.name}</span></a>

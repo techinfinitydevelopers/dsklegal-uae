@@ -1,6 +1,5 @@
 import { useState } from 'react';
 import { mediaAlt } from '../seo.js';
-import { officeFor } from '../v2/officeData.js';
 
 /** Social icon: a link when the address is set in the dashboard (Footer). With no footer settings saved yet both icons show as plain icons; once saved, only the ones with an address show. */
 const Social = ({ label, href, configured, children }) => (configured && !href ? null : href
@@ -34,7 +33,7 @@ export default function Footer({ data, awardsHref = '/awards', teamHref = '/peop
           <h4>{data.officesTitle || 'Office Locations'}</h4>
           <ul>
             {data.offices.map((o) => (
-              <li key={o}><i className="dot" />{officeFor(o) ? <a href={`/offices/${officeFor(o).slug}`}>{o}</a> : o}</li>
+              <li key={o}><i className="dot" /><a href="/contact">{o}</a></li>
             ))}
           </ul>
           {!(data.social && !data.social.linkedin && !data.social.instagram) && <div className="follow">
@@ -68,13 +67,7 @@ export default function Footer({ data, awardsHref = '/awards', teamHref = '/peop
               ? <a href={data.promo.href} target="_blank" rel="noopener noreferrer"><img src={data.promo.image} alt={data.promo.alt || mediaAlt(data.promo.image)} loading="lazy" width="500" height="500" /></a>
               : <img src={data.promo.image} alt={data.promo.alt || mediaAlt(data.promo.image)} loading="lazy" width="500" height="500" />}
           </div>
-        ) : (
-        <div className="person">
-          <div className="avatar" aria-hidden="true" style={data.person.photo ? { backgroundImage: `url(${data.person.photo})`, backgroundSize: 'cover', backgroundPosition: 'center' } : undefined} />
-          <b>{data.person.name}</b>
-          <span>{data.person.role}</span>
-        </div>
-        )}
+        ) : null}
       </div>
       {(window.__FOOTER_MENUS || []).length > 0 && (
         <div className="container foot-menus">
@@ -90,7 +83,7 @@ export default function Footer({ data, awardsHref = '/awards', teamHref = '/peop
         <span>{data.copyright}</span>
         <span>{data.disclaimer}</span>
         <nav className="legal-links" aria-label="Legal">
-          <a href="/privacy-policy">Privacy Policy</a><a href="/terms-and-conditions">Terms &amp; Conditions</a><a href="/disclaimer">Disclaimer</a><button type="button" onClick={() => window.dispatchEvent(new Event('dsk-cookie-settings'))}>Cookie settings</button>
+          <a href="/terms-of-use">Terms of Use</a><a href="/privacy-policy">Privacy Policy</a><button type="button" onClick={() => window.dispatchEvent(new Event('dsk-cookie-settings'))}>Cookie settings</button>
         </nav>
       </div>
     </footer>

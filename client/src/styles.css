@@ -408,3 +408,8 @@ html[data-disclaimer='open'] .cbw { display: none; }
   .cbw-panel { position: fixed; inset: 0; width: auto; max-width: none; height: auto; border-radius: 0; border: 0; }
 }
 @media (prefers-reduced-motion: reduce) { .cbw-panel { animation: none; } .cbw-typing i { animation: none; } .cbw-log { scroll-behavior: auto; } }
+
+.dg-chk { display: flex; align-items: center; gap: 10px; margin: 0 0 8px; font-size: 14px; color: #333; cursor: pointer; }
+.dg-chk input { width: 18px; height: 18px; accent-color: #c81f2c; }
+.dg-chk a { color: #c81f2c; text-decoration: underline; }
+.dg-yes:disabled { opacity: .45; cursor: not-allowed; }

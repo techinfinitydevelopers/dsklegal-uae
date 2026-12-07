@@ -7,12 +7,12 @@ import { Reveal } from '../hooks.jsx';
 export default function SectorsPage() {
   return (
     <PageShell title="Sectors & Industries">
-      {() => <Sectors />}
+      {(data) => <Sectors list={data.menu.sectors} />}
     </PageShell>
   );
 }
 
-function Sectors() {
+function Sectors({ list }) {
   return (
     <>
       <PageHero
@@ -28,14 +28,11 @@ function Sectors() {
           </Reveal>
         </div>
       </section>
-      <section className="x-sec x-sc-form">
+      <section className="x-sec">
         <div className="container">
-          <Reveal className="x-head">
-            <p className="x-kicker">{tx('sectors.form.kicker', 'Practice area credentials')}</p>
-            <h2 className="x-h2">{tx('sectors.form.title', 'Request our credentials')}</h2>
-            <p className="x-p">{tx('sectors.form.intro', 'Share your details and we will send you our practice area credentials.')}</p>
-          </Reveal>
-          <div className="x-sc-card"><iframe title="Request Practice Area Credentials" src="https://forms.office.com/Pages/ResponsePage.aspx?id=ML-7VIzDHEq3o47cuBDakhZWpeFAss5Ks8FAYhqFQNhUM0U4SDY5QVFTT1JSTUE4UVU5Q0gyQTNLWi4u&embed=true" loading="lazy" /></div>
+          <ul className="x-sc-list">
+            {list.map((n, i) => <Reveal as="li" key={n} delay={(i % 3) * 80}><span className="x-num">{String(i + 1).padStart(2, '0')}</span><b>{n}</b></Reveal>)}
+          </ul>
         </div>
       </section>
       <CtaBand />

@@ -83,3 +83,4 @@ export const LEGAL = {
     ],
   },
 };
+LEGAL['/terms-of-use'] = { ...LEGAL['/terms-and-conditions'], title: 'Terms of Use' };

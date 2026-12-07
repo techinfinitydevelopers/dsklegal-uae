@@ -1,6 +1,5 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { Flag } from '../v2/Flags.jsx';
-import { applyLang } from '../lang.js';
 import { practiceHref, serviceHref } from '../v2/practiceLinks.js';
 
 /*
@@ -28,10 +27,9 @@ export default function Header4({ data }) {
     { id: 'about', label: 'About Us', href: '/about' },
     { id: 'practice', label: 'Practice Areas', single: true, tabs: [{ label: 'Practice Areas', cols: split(menu.practice.map((g) => [g.title, practiceHref(g.title)]), 3) }] },
     { id: 'sectors', label: 'Sectors & Industries', single: true, tabs: [{ label: 'Sectors & Industries', cols: split(menu.sectors.map((s) => [s, '/sectors']), 3) }] },
-    { id: 'team', label: 'Our Team', href: '/people' },
-    { id: 'knowledge', label: 'Knowledge Centre', single: true, tabs: [{ label: 'Knowledge Centre', cols: [[['Monthly Newsletters', '/knowledge'], ['Practice Area Newsletters', '/knowledge'], ['Articles', '/knowledge']]] }] },
+    { id: 'knowledge', label: 'Knowledge Centre', href: '/knowledge' },
+    { id: 'team', label: 'Leadership', href: '/people' },
     { id: 'careers', label: 'Careers', href: '/careers' },
-    { id: 'contact', label: 'Contact Us', href: '/contact' },
   ], [base, data, menu]); // eslint-disable-line react-hooks/exhaustive-deps
 
   // Order, labels, visibility and extra links set in the dashboard (Menu tab); without a saved menu the built-in one is used.
@@ -55,10 +53,6 @@ export default function Header4({ data }) {
   const [drop, setDrop] = useState(null); // top-level id | 'search' | 'locale' | null
   const [tab, setTab] = useState(0);
   const [country, setCountry] = useState('UAE');
-  const LANGS = [{ code: 'en', short: 'EN', label: 'English' }, { code: 'en-AE', short: 'EN-AE', label: 'English (UAE)' }];
-  const [lang, setLang] = useState(() => { try { return localStorage.getItem('dsk_lang') || 'en-AE'; } catch { return 'en-AE'; } });
-  useEffect(() => { applyLang(lang); try { localStorage.setItem('dsk_lang', lang); } catch { /* storage blocked */ } }, [lang]);
-  const curLang = LANGS.find((l) => l.code === lang) || LANGS[0];
   const [q, setQ] = useState('');
   const [mobile, setMobile] = useState(false);
   const [mStack, setMStack] = useState([]); // drill-down path in the mobile menu
@@ -115,16 +109,6 @@ export default function Header4({ data }) {
           <button className={`dl-search-btn${drop === 'search' ? ' on' : ''}`} aria-expanded={drop === 'search'} onClick={() => toggle('search')}>
             <IconSearch /><span>Search</span>
           </button>
-          <div className="dl-locale dl-lang">
-            <button className={drop === 'lang' ? 'on' : ''} aria-haspopup="listbox" aria-expanded={drop === 'lang'} aria-label="Language" onClick={() => toggle('lang')}>
-              <span>{curLang.short}</span><Chev />
-            </button>
-            <ul className={drop === 'lang' ? 'open' : ''} role="listbox">
-              {LANGS.map((l) => (
-                <li key={l.code}><a href="#" role="option" aria-selected={l.code === lang} className={l.code === lang ? 'sel' : ''} onClick={(e) => { e.preventDefault(); setLang(l.code); closeAll(); }}>{l.label}</a></li>
-              ))}
-            </ul>
-          </div>
           <div className="dl-locale">
             <button className={drop === 'locale' ? 'on' : ''} aria-haspopup="listbox" aria-expanded={drop === 'locale'} onClick={() => toggle('locale')}>
               <Flag country={country} size={18} /><span>{country === 'India' ? 'IN' : 'AE'}</span><Chev />

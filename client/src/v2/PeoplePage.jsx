@@ -1,11 +1,11 @@
-import { useEffect, useMemo, useState } from 'react';
+import { useEffect, useState } from 'react';
 import { seoTitle, mediaAlt } from '../seo.js';
 import Header4 from '../v4/Header4.jsx';
 import Footer from '../components/Footer.jsx';
 import { Loader } from './Mark.jsx';
 import { CtaBand } from './Sections2.jsx';
 import { Typewriter } from './Typewriter.jsx';
-import { PEOPLE, LEVELS, OFFICES, PRACTICES } from './peopleData.js';
+import { PEOPLE } from './peopleData.js';
 
 /**
  * /people — team directory modelled on bakermckenzie.com/en/people: keyword search, A–Z surname filter,
@@ -41,7 +41,7 @@ export default function PeoplePage() {
   const person = slug && PEOPLE.find((p) => p.slug === slug);
 
   useEffect(() => {
-    document.title = seoTitle(`${person ? person.name + ' — ' : ''}Our People — DSK Legal`);
+    document.title = seoTitle(`${person ? person.name + ' — ' : ''}Leadership — DSK Legal`);
     window.scrollTo(0, 0);
     fetch('/api/home').then((r) => (r.ok ? r.json() : Promise.reject())).then(setData).catch(() => setError(true));
   }, [person]);
@@ -59,110 +59,28 @@ export default function PeoplePage() {
 }
 
 function Directory() {
-  const [f, setF] = useState(readParams);
-  const [shown, setShown] = useState(PAGE);
-  const set = (k, v) => { setF((o) => ({ ...o, [k]: v })); setShown(PAGE); };
-  const clear = () => { setF(Object.fromEntries(KEYS.map((k) => [k, k === 'view' ? f.view : '']))); setShown(PAGE); };
-
-  // keep filters shareable: mirror them into the query string
-  useEffect(() => {
-    const p = new URLSearchParams();
-    KEYS.forEach((k) => f[k] && p.set(k, f[k]));
-    const qs = p.toString();
-    window.history.replaceState(null, '', window.location.pathname + (qs ? `?${qs}` : ''));
-  }, [f]);
-
-  const list = useMemo(() => {
-    const q = f.q.trim().toLowerCase();
-    const hit = PEOPLE.filter((p) =>
-      (!q || [p.name, p.level, p.office, ...p.practices, ...p.sectors].some((s) => s.toLowerCase().includes(q))) &&
-      (!f.letter || p.last[0] === f.letter) &&
-      (!f.practice || p.tags.includes(f.practice)) &&
-      (!f.office || p.office === f.office) &&
-      (!f.level || p.level === f.level));
-    const by = f.sort || 'level';
-    const cmp = {
-      level: (a, b) => LEVELS.indexOf(a.level) - LEVELS.indexOf(b.level) || a.last.localeCompare(b.last),
-      office: (a, b) => a.office.localeCompare(b.office) || a.last.localeCompare(b.last),
-      surname: (a, b) => a.last.localeCompare(b.last) || a.first.localeCompare(b.first),
-    }[by];
-    return [...hit].sort(cmp);
-  }, [f]);
-
-  const letters = useMemo(() => new Set(PEOPLE.map((p) => p.last[0])), []);
-  const active = KEYS.some((k) => k !== 'view' && k !== 'sort' && f[k]);
-  const view = f.view === 'list' ? 'list' : 'grid';
-
+  const groups = ['Global Leadership', 'Local Leadership'];
   return (
     <>
       <section className="x-ap-hero x-pp-hero">
         <div className="container">
-          <nav className="x-crumbs" aria-label="Breadcrumb"><a href="/">Home</a><span>/</span><b>People</b></nav>
-          <Typewriter as="h1" delay={0.3} threshold={0.2} parts={[{ text: 'Our' }, { text: 'People', as: 'em' }]} />
-          <p>{PEOPLE.length} partners, counsel and firm leaders across our offices in the UAE Search by name, practice, sector or office.</p>
-          <form className="x-pp-search" role="search" onSubmit={(e) => e.preventDefault()}>
-            <input value={f.q} onChange={(e) => set('q', e.target.value)} placeholder="Search by keyword" aria-label="Search people" />
-            {f.q && <button type="button" className="x-pp-x" onClick={() => set('q', '')} aria-label="Clear search">×</button>}
-            <span aria-hidden="true">⌕</span>
-          </form>
-          <div className="x-pp-az" role="group" aria-label="Filter by surname">
-            {AZ.map((l) => (
-              <button key={l} disabled={!letters.has(l)} className={f.letter === l ? 'on' : ''} aria-pressed={f.letter === l} onClick={() => set('letter', f.letter === l ? '' : l)}>{l}</button>
-            ))}
-          </div>
+          <nav className="x-crumbs" aria-label="Breadcrumb"><a href="/">Home</a><span>/</span><b>Leadership</b></nav>
+          <Typewriter as="h1" delay={0.3} threshold={0.2} parts={[{ text: 'Our' }, { text: 'Leadership', as: 'em' }]} />
         </div>
       </section>
-
       <section className="x-sec x-pp">
         <div className="container">
-          <div className="x-pp-bar">
-            <div className="x-pp-filters">
-              <Select label="Practice area" value={f.practice} onChange={(v) => set('practice', v)} options={PRACTICES} />
-              <Select label="Office" value={f.office} onChange={(v) => set('office', v)} options={OFFICES} />
-              <Select label="Level" value={f.level} onChange={(v) => set('level', v)} options={LEVELS} />
-              {active && <button className="x-pp-clear" onClick={clear}>Clear all</button>}
+          {groups.map((g) => (
+            <div key={g} className="x-pp-group">
+              <h2>{g}</h2>
+              <ul className="x-pp-list grid">
+                {PEOPLE.filter((p) => p.group === g).map((p) => <Card key={p.slug} p={p} />)}
+              </ul>
             </div>
-            <div className="x-pp-tools">
-              <label className="x-pp-sort">Sort by
-                <select value={f.sort || 'level'} onChange={(e) => set('sort', e.target.value === 'level' ? '' : e.target.value)}>
-                  {Object.entries(SORTS).map(([k, v]) => <option key={k} value={k}>{v}</option>)}
-                </select>
-              </label>
-              <div className="x-pp-view" role="group" aria-label="Layout">
-                <button className={view === 'grid' ? 'on' : ''} aria-pressed={view === 'grid'} onClick={() => setF((o) => ({ ...o, view: '' }))} aria-label="Grid view"><IconGrid /></button>
-                <button className={view === 'list' ? 'on' : ''} aria-pressed={view === 'list'} onClick={() => setF((o) => ({ ...o, view: 'list' }))} aria-label="List view"><IconList /></button>
-              </div>
-            </div>
-          </div>
-
-          <p className="x-pp-count" aria-live="polite">Showing {Math.min(shown, list.length)} of {list.length} results</p>
-
-          {list.length === 0 ? (
-            <div className="x-pp-empty"><p>No one matches these filters.</p><button className="x-btn x-btn-red" onClick={clear}>Clear filters <b>→</b></button></div>
-          ) : (
-            <ul className={`x-pp-list ${view}`}>
-              {list.slice(0, shown).map((p) => <Card key={p.slug} p={p} />)}
-            </ul>
-          )}
-
-          {shown < list.length && (
-            <div className="x-pp-more"><button className="x-btn x-btn-line-dark" onClick={() => setShown((n) => n + PAGE)}>Load more people</button></div>
-          )}
+          ))}
         </div>
       </section>
     </>
-  );
-}
-
-function Select({ label, value, onChange, options }) {
-  return (
-    <label className={`x-pp-sel${value ? ' on' : ''}`}>
-      <span>{label}</span>
-      <select value={value} onChange={(e) => onChange(e.target.value)}>
-        <option value="">All</option>
-        {options.map((o) => <option key={o} value={o}>{o}</option>)}
-      </select>
-    </label>
   );
 }
 
@@ -191,14 +109,14 @@ function Profile({ p }) {
     return (
       <section className="x-ap-hero x-pp-hero">
         <div className="container">
-          <nav className="x-crumbs" aria-label="Breadcrumb"><a href="/">Home</a><span>/</span><a href={`/people`}>People</a></nav>
+          <nav className="x-crumbs" aria-label="Breadcrumb"><a href="/">Home</a><span>/</span><a href={`/people`}>Leadership</a></nav>
           <h1>Profile not <em>found</em></h1>
-          <p><a className="x-link" href={`/people`}>Back to all people →</a></p>
+          <p><a className="x-link" href={`/people`}>Back to leadership →</a></p>
         </div>
       </section>
     );
   }
-  const related = PEOPLE.filter((x) => x.slug !== p.slug && p.tags[0] && x.tags.includes(p.tags[0])).slice(0, 3);
+  const related = [];
   const vcard = () => {
     const v = ['BEGIN:VCARD', 'VERSION:3.0', `N:${p.last};${p.first};;;`, `FN:${p.name}`, 'ORG:DSK Legal', `TITLE:${p.level}`, p.phone && `TEL;TYPE=WORK:${p.phone}`, p.email && `EMAIL:${p.email}`, `ADR;TYPE=WORK:;;;${p.office};;;`, 'END:VCARD'].filter(Boolean).join('\r\n');
     const a = document.createElement('a');
@@ -228,7 +146,7 @@ function Profile({ p }) {
         <div className="container x-pf-top">
           <Avatar p={p} className="x-pf-av" />
           <div>
-            <nav className="x-crumbs" aria-label="Breadcrumb"><a href="/">Home</a><span>/</span><a href={`/people`}>People</a><span>/</span><b>{p.name}</b></nav>
+            <nav className="x-crumbs" aria-label="Breadcrumb"><a href="/">Home</a><span>/</span><a href={`/people`}>Leadership</a><span>/</span><b>{p.name}</b></nav>
             <h1>{p.name}</h1>
             <p className="x-pf-role">{p.level} · DSK Legal, {p.office}</p>
             <div className="x-pf-act">
@@ -250,10 +168,10 @@ function Profile({ p }) {
             <Block title="Awards & recognition" items={p.awards} list />
           </div>
           <aside className="x-pf-side">
-            <Side title="Key practice areas" items={p.practices} tags q="practice" only={PRACTICES} />
+            <Side title="Key practice areas" items={p.practices} tags q="practice" only={[]} />
             <Side title="Sectors & industries" items={p.sectors} />
             <h4>Office</h4>
-            <p><a href={`/people?office=${encodeURIComponent(p.office)}`}>{p.office}</a>{p.phone && <><br /><small>{p.phone}</small></>}</p>
+            <p>{p.office}{p.address && <><br /><small>{p.address}</small></>}{p.phone && <><br /><small>{p.phone}</small></>}</p>
             <Side title="Education" items={p.education} />
             <Side title="Professional memberships" items={p.memberships} />
             {p.languages.length > 0 && <><h4>Languages</h4><p>{p.languages.join(', ')}</p></>}

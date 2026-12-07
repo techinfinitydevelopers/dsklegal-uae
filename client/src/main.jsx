@@ -14,7 +14,7 @@ import './v4/v4.css'; // Deloitte-style header (v4 only, scoped to .dl classes)
 // Earlier drafts (v1 classic, v2, v3 ribbon intro) live in src/draft and are deliberately not routed or bundled; their old URLs (/v2, /v3, /v4/…) redirect to the matching live page.
 const clean = window.location.pathname.replace(/\/$/, '');
 const stripped = clean.replace(/^\/v[1-4](?=\/|$)/, '');
-const KNOWN = /^\/(awards|about|sectors(\/[^/]+)?|knowledge(\/[^/]+)?|careers(\/(internship|apply))?|contact|faq|offices\/[^/]+|admin|privacy-policy|terms-and-conditions|disclaimer|email-disclaimer|people(\/[^/]+)?|practice(\/[^/]+)?)$/;
+const KNOWN = /^\/(about|sectors|knowledge(\/[^/]+)?|careers(\/(internship|apply))?|contact|admin|privacy-policy|terms-of-use|people(\/[^/]+)?|practice(\/[^/]+)?)$/;
 // anything else that looks like a single slug may be a page created in the admin dashboard (CustomPage shows a 404 view if it does not exist)
 const isCustom = !KNOWN.test(stripped) && /^\/[a-z0-9][a-z0-9-]{0,80}$/.test(stripped);
 const path = KNOWN.test(stripped) || isCustom ? stripped : '';
@@ -36,16 +36,12 @@ const applyCms = () => (cmsReady ||= (async () => {
 })());
 const lazy = (load) => React.lazy(async () => { await applyCms(); return load(); });
 const AppHome = lazy(() => import('./v4/App4.jsx'));
-const AppAwards = lazy(() => import('./v2/AwardsPage.jsx'));
 const AppAbout = lazy(() => import('./v2/AboutPage.jsx'));
 const AppPractice = lazy(() => import('./v2/PracticePage.jsx'));
 const AppSectors = lazy(() => import('./v2/SectorsPage.jsx'));
-const AppSector = lazy(() => import('./v2/SectorPage.jsx'));
 const AppKnowledge = lazy(() => import('./v2/KnowledgePage.jsx'));
 const AppCareers = lazy(() => import('./v2/CareersPage.jsx'));
 const AppContact = lazy(() => import('./v2/ContactPage.jsx'));
-const AppFaq = lazy(() => import('./v2/FaqPage.jsx'));
-const AppOffice = lazy(() => import('./v2/OfficePage.jsx'));
 const AppApply = lazy(() => import('./v2/ApplyPage.jsx'));
 const AppArticle = lazy(() => import('./v2/ArticlePage.jsx'));
 const AppLegal = lazy(() => import('./v2/LegalPage.jsx'));
@@ -53,8 +49,8 @@ const AppCustom = lazy(() => import('./v2/CustomPage.jsx'));
 const AppNotFound = lazy(() => import('./v2/NotFoundPage.jsx'));
 const AppAdmin = React.lazy(() => import('./admin/Admin.jsx'));
 const AppPeople = lazy(() => import('./v2/PeoplePage.jsx'));
-const PAGES = { '/awards': AppAwards, '/about': AppAbout, '/sectors': AppSectors, '/knowledge': AppKnowledge, '/careers': AppCareers, '/careers/internship': AppApply, '/careers/apply': AppApply, '/contact': AppContact, '/faq': AppFaq, '/privacy-policy': AppLegal, '/terms-and-conditions': AppLegal, '/disclaimer': AppLegal, '/email-disclaimer': AppLegal };
-const App = path === '/admin' ? AppAdmin : isCustom ? AppCustom : PAGES[path] || (path.startsWith('/offices/') ? AppOffice : path.startsWith('/people') ? AppPeople : path.startsWith('/knowledge/') ? AppArticle : path.startsWith('/practice') ? AppPractice : path.startsWith('/sectors/') ? AppSector : stripped === '' || stripped === '/' ? AppHome : AppNotFound);
+const PAGES = { '/about': AppAbout, '/sectors': AppSectors, '/knowledge': AppKnowledge, '/careers': AppCareers, '/careers/internship': AppApply, '/careers/apply': AppApply, '/contact': AppContact, '/privacy-policy': AppLegal, '/terms-of-use': AppLegal };
+const App = path === '/admin' ? AppAdmin : isCustom ? AppCustom : PAGES[path] || (path.startsWith('/people') ? AppPeople : path.startsWith('/knowledge/') ? AppArticle : path.startsWith('/practice') ? AppPractice : stripped === '' || stripped === '/' ? AppHome : AppNotFound);
 if (!document.title) document.title = 'DSK Legal';
 
 createRoot(document.getElementById('root')).render(

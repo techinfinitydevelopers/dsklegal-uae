@@ -14,6 +14,21 @@ const SRC = path.resolve(here, '../../client/src/v2');
 for (const d of [UPLOAD_DIR, PRIVATE_DIR]) { try { fs.mkdirSync(d, { recursive: true }); } catch { /* read-only FS (serverless): CMS is not mounted there */ } }
 
 const file = (n) => path.join(CONTENT_DIR, `${n}.json`);
+
+// One-off content reset: the dashboard collections were seeded from the earlier site copy. When the built-in data changes to a new content version,
+// the seeded files are moved aside (kept as *.bak-<version>) so they are re-seeded from the current data on the next read.
+const CONTENT_VERSION = 'uae-2026-12-07';
+try {
+  const vf = path.join(CONTENT_DIR, '.content-version');
+  const cur = fs.existsSync(vf) ? fs.readFileSync(vf, 'utf8').trim() : '';
+  if (cur !== CONTENT_VERSION) {
+    for (const n of ['people', 'practice', 'posts', 'menu', 'footer', 'texts', 'pages']) {
+      const p = file(n);
+      if (fs.existsSync(p)) fs.renameSync(p, p + '.bak-' + CONTENT_VERSION);
+    }
+    fs.writeFileSync(vf, CONTENT_VERSION);
+  }
+} catch { /* read-only FS (serverless) */ }
 export const readJson = (n, fallback) => {
   try { return JSON.parse(fs.readFileSync(file(n), 'utf8')); } catch { return fallback; }
 };

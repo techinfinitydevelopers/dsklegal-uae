@@ -3,7 +3,7 @@ import { siteEmail } from '../seo.js';
 import { CountUp, Reveal } from '../hooks.jsx';
 import { Spotlight, Magnetic } from '../v2/fx.jsx';
 import { Typewriter } from '../v2/Typewriter.jsx';
-import { CATS, PRACTICE } from '../v2/practiceMeta.js';
+import { PEOPLE } from '../v2/peopleData.js';
 import { Mark, ScrollMark } from '../v2/Mark.jsx';
 import { PRACTICE_PAGES } from '../v2/practiceData.js';
 
@@ -14,7 +14,7 @@ export const SLIDES = [
   '/img/banner6.webp', '/img/banner7.jpg', '/img/banner8.jpg', '/img/banner9.jpg', '/img/banner10.jpg',
 ];
 const DWELL = 6500;
-const CITIES = ['Mumbai', 'New Delhi', 'Bengaluru', 'Pune', 'Chennai', 'Dubai'];
+const CITIES = ['Dubai', 'Abu Dhabi'];
 
 export function Hero2({ data }) {
   const [s, setS] = useState(0);
@@ -157,8 +157,9 @@ export function Practice2({ data }) {
     return () => ro.disconnect();
   }, [cat]);
   // preview text = first paragraph of the practice page intro, copied from dsklegal.com (practiceData.js); category chips come from practiceMeta.js
-  const all = data.items.map((name, i) => { const m = PRACTICE[name] || { cat: 'Advisory', desc: '' }; return { name, i, ...m, desc: PRACTICE_PAGES[i]?.intro?.[0] || m.desc }; });
-  const list = all.filter((x) => cat === 'All' || x.cat === cat);
+  const nrm = (t) => t.toLowerCase().replace(/&|and|[^a-z0-9]/g, '');
+  const all = data.items.map((name, i) => { const pi = PRACTICE_PAGES.findIndex((p) => nrm(p.name) === nrm(name)); return { name, i, pi, desc: PRACTICE_PAGES[pi]?.intro?.[0] || '' }; });
+  const list = all;
   const [active, setActive] = useState(all[0].name);
   const cur = list.find((x) => x.name === active) || list[0];
 
@@ -171,21 +172,7 @@ export function Practice2({ data }) {
           <p className="x-sub">{data.sub}</p>
         </Reveal>
 
-        <Reveal className="x-chips" role="tablist" aria-label="Filter practice areas">
-          <div className="x-chips-in" ref={chipsRef}>
-            <span
-              className="x-chip-ind"
-              aria-hidden="true"
-              style={ind ? { transform: `translate(${ind.x}px, ${ind.y}px)`, width: ind.w, height: ind.h } : { opacity: 0 }}
-            />
-            {CATS.map((c) => (
-              <button key={c} role="tab" aria-selected={c === cat} className={c === cat ? 'on' : ''} onClick={() => setCat(c)}>
-                {c}
-              </button>
-            ))}
-          </div>
-        </Reveal>
-
+        
         <div className="x-pa">
           <ul className="x-palist">
             {list.map((x, n) => (
@@ -194,7 +181,7 @@ export function Practice2({ data }) {
                   className={x.name === cur.name ? 'on' : ''}
                   onMouseEnter={() => setActive(x.name)}
                   onFocus={() => setActive(x.name)}
-                  onClick={() => { window.location.href = `/practice/${PRACTICE_PAGES[x.i]?.slug || ''}`; }}
+                  onClick={() => { window.location.href = `/practice/${PRACTICE_PAGES[x.pi]?.slug || ''}`; }}
                   title={`Open ${x.name}`}
                 >
                   <span className="x-pn">{String(x.i + 1).padStart(2, '0')}</span>
@@ -204,7 +191,7 @@ export function Practice2({ data }) {
                 {x.name === cur.name && (
                   <div className="x-pa-inline">
                     <p>{x.desc}</p>
-                    <a className="x-link" href={`/practice/${PRACTICE_PAGES[cur.i]?.slug || ''}`}>Explore Practice <b>→</b></a>
+                    <a className="x-link" href={`/practice/${PRACTICE_PAGES[cur.pi]?.slug || ''}`}>Explore Practice <b>→</b></a>
                   </div>
                 )}
               </li>
@@ -217,7 +204,7 @@ export function Practice2({ data }) {
             <span key={`n-${cur.name}`} className="x-pabig">{String(cur.i + 1).padStart(2, '0')}</span>
             <div key={cur.name} className="x-pabody">
               <h3>{cur.name}</h3>
-              <Magnetic><a className="x-btn x-btn-red" href={`/practice/${PRACTICE_PAGES[cur.i]?.slug || ''}`}>Explore Practice <b>→</b></a></Magnetic>
+              <Magnetic><a className="x-btn x-btn-red" href={`/practice/${PRACTICE_PAGES[cur.pi]?.slug || ''}`}>Explore Practice <b>→</b></a></Magnetic>
             </div>
           </Spotlight>
         </div>
@@ -365,6 +352,33 @@ export function CtaBand() {
       <div className="container x-band-in">
         <Typewriter parts={[{ text: 'Have a complex mandate?' }, { text: 'Let’s talk.', as: 'em' }]} />
         <Magnetic><a className="x-btn x-btn-red" href={`mailto:${siteEmail()}`}>Contact Us <b>→</b></a></Magnetic>
+      </div>
+    </section>
+  );
+}
+
+/** Home "Our Leadership" (dsklegal.ae): the three leaders shown as cards linking to their profiles. */
+export function Leadership2({ data }) {
+  const list = data.slugs.map((sl) => PEOPLE.find((p) => p.slug === sl)).filter(Boolean);
+  return (
+    <section className="x-sec x-leadership" id="leadership">
+      <div className="container">
+        <Reveal className="x-head x-center">
+          <p className="x-kicker">{data.eyebrow}</p>
+          <Typewriter text={data.title} />
+        </Reveal>
+        <ul className="x-ld-list">
+          {list.map((p, i) => (
+            <Reveal as="li" key={p.slug} delay={i * 100}>
+              <a className="x-ld-card" href={`/people/${p.slug}`}>
+                <span className="x-ld-ph"><img src={p.photo} alt={p.name} loading="lazy" /></span>
+                <b>{p.name}</b>
+                <span>{p.level}</span>
+              </a>
+            </Reveal>
+          ))}
+        </ul>
+        <div className="x-center"><Magnetic><a className="x-btn x-btn-dark" href="/people">{data.cta} <b>→</b></a></Magnetic></div>
       </div>
     </section>
   );
