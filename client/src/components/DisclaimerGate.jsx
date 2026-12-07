@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from 'react';
 
-/** Bar Council of India disclaimer shown on the home page until the visitor accepts (same text as /disclaimer and as the pop-up on dsklegal.com).
+/** Website disclaimer shown on the home page until the visitor accepts (same text as /disclaimer and as the pop-up on dsklegal.com).
  *  Acceptance is remembered in localStorage for 30 days; Decline keeps the page blocked. The cookie banner stays hidden while this is open. */
 const KEY = 'dsk_disclaimer';
 const DAYS = 30;
@@ -41,7 +41,7 @@ export default function DisclaimerGate() {
       <div className="dg-card">
         <header className="dg-head">
           <img src="/logo.png" alt="DSK Legal" />
-          <p className="dg-kick">Bar Council of India</p>
+          <p className="dg-kick">DSK Legal UAE</p>
           <h2 id="dg-title">Disclaimer</h2>
         </header>
         <div className="dg-scroll">

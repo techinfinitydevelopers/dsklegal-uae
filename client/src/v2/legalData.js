@@ -3,10 +3,10 @@
 // A page created in the admin with the same slug (e.g. "privacy-policy") overrides these.
 export const LEGAL = {
   '/disclaimer': {
-    title: 'Disclaimer', kicker: 'Bar Council of India', updated: 'December 13, 2024',
-    lede: 'The Bar Council of India rules prohibit Advocates from advertising or soliciting work in any form or manner.',
+    title: 'Disclaimer', kicker: 'DSK Legal UAE', updated: 'December 2026',
+    lede: 'This website is provided for general information about DSK Legal and its services.',
     blocks: [
-      { t: 'p', h: 'The Bar Council of India rules prohibit Advocates from advertising or soliciting work in any form or manner. By accessing the DSK Legal website (www.dsklegal.com), the user acknowledges and agrees to the following:' },
+      { t: 'p', h: 'This website is provided for general information about DSK Legal and its services. By accessing the DSK Legal UAE website, the user acknowledges and agrees to the following:' },
       { t: 'ol', items: [
         'This website and its contents are for informational purposes only and are not in the nature of solicitation, advertisement, or inducement by DSK Legal or its members. Any information provided here does not constitute legal advice and should not be relied upon as such. Accessing this website does not create an attorney-client relationship between the user and DSK Legal.',
         'The user confirms that they have voluntarily sought information about DSK Legal for their own use and acknowledges that there has been no solicitation, advertisement, or inducement from DSK Legal, its partners, or its members.',

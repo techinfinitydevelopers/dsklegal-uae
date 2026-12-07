@@ -5,7 +5,7 @@ export const LEVELS = ["Managing Partner","Deputy Managing Partner","Partner","R
 export const OFFICES = ["Bengaluru","Chennai","Delhi","Dubai","Mumbai","Pune"];
 export const PRACTICES = ["Banking and Finance","Competition & Antitrust","Corporate and Securities","Crisis Management","Dispute Resolution","Intellectual Property","International Trade and Customs","Labour and Employment","Media, Entertainment and Sports","Private Clients","Projects, Energy, and Infrastructure","Real Estate","Technology","White Collar Crime"];
 
-export const PEOPLE = [
+const ALL_PEOPLE = [
  {
   "slug": "anand-desai",
   "name": "Anand Desai",
@@ -4914,3 +4914,6 @@ export const PEOPLE = [
   "awards": []
  }
 ];
+
+// UAE site: only the team based in the UAE offices is listed (the India team is on dsklegal.com).
+export const PEOPLE = ALL_PEOPLE.filter((p) => /^(dubai|abu dhabi)$/i.test(String(p.office).trim()));

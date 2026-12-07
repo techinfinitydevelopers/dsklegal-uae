@@ -68,11 +68,8 @@ export const INTERN_FORM = {
      "type": "select",
      "required": true,
      "options": [
-      "Mumbai",
-      "New Delhi",
-      "Bengaluru",
-      "Pune",
-      "Chennai"
+      "Dubai",
+      "Abu Dhabi"
      ]
     },
     {
