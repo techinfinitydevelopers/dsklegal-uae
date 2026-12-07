@@ -6,11 +6,11 @@ import { OFFICES } from '../../client/src/v2/officeData.js';
 
 /** Every fixed page of the site. `heading`/`lede` exist only where the page's hero can be overridden. */
 export const REGISTRY = [
-  { id: 'home', path: '/', name: 'Home', metaTitle: 'DSK Legal — Clarity in Complexity', metaDescription: 'DSK Legal is a full-service, solution-oriented law firm across India and the UAE.' },
-  { id: 'about', path: '/about', name: 'About us', metaTitle: 'About DSK Legal', metaDescription: 'Who we are, what we believe in and how DSK Legal serves clients across India and the UAE.' },
+  { id: 'home', path: '/', name: 'Home', metaTitle: 'DSK Legal — Clarity in Complexity', metaDescription: 'DSK Legal is a full-service, solution-oriented law firm across the UAE' },
+  { id: 'about', path: '/about', name: 'About us', metaTitle: 'About DSK Legal', metaDescription: 'Who we are, what we believe in and how DSK Legal serves clients across the UAE' },
   { id: 'awards', path: '/awards', name: 'Awards & Recognition', metaTitle: 'Awards & Recognition — DSK Legal', metaDescription: 'Rankings and recognition earned by DSK Legal and its lawyers.' },
-  { id: 'people', path: '/people', name: 'Our People', metaTitle: 'Our People — DSK Legal', metaDescription: 'Partners, counsel and firm leaders across our offices in India and the UAE.' },
-  { id: 'practice', path: '/practice', name: 'Practice Areas (index)', metaTitle: 'Practice Areas — DSK Legal', metaDescription: 'Comprehensive legal expertise for multinational corporations, financial institutions, private funds and enterprises across India and the UAE.', heading: 'Practice *Areas*', lede: 'Comprehensive legal expertise designed to guide multinational corporations, financial institutions, private funds, and enterprises across India and the UAE.' },
+  { id: 'people', path: '/people', name: 'Our People', metaTitle: 'Our People — DSK Legal', metaDescription: 'Partners, counsel and firm leaders across our offices in the UAE' },
+  { id: 'practice', path: '/practice', name: 'Practice Areas (index)', metaTitle: 'Practice Areas — DSK Legal', metaDescription: 'Comprehensive legal expertise for multinational corporations, financial institutions, private funds and enterprises across the UAE', heading: 'Practice *Areas*', lede: 'Comprehensive legal expertise designed to guide multinational corporations, financial institutions, private funds, and enterprises across the UAE' },
   { id: 'sectors', path: '/sectors', name: 'Sectors & Industries', metaTitle: 'Sectors & Industries — DSK Legal', metaDescription: 'Tailored legal solutions across a diverse range of sectors and industries.', heading: 'Sectors & *Industries*', lede: 'Tailored legal solutions across a diverse range of sectors and industries.' },
   { id: 'knowledge', path: '/knowledge', name: 'Knowledge Centre (index)', metaTitle: 'Knowledge Centre — DSK Legal', metaDescription: 'Timely regulatory analyses, case studies, updates and knowledge briefings authored by DSK Legal practitioners.', heading: 'Knowledge *Centre*', lede: 'Timely regulatory analyses, case studies, updates, and knowledge briefings authored by DSK Legal practitioners.' },
   { id: 'careers', path: '/careers', name: 'Careers', metaTitle: 'Careers — DSK Legal', metaDescription: 'Build a long and fulfilling career at DSK Legal.', heading: 'Careers at *DSK Legal*', lede: 'We are committed to helping you build a long and fulfilling career at DSK Legal.' },
@@ -20,7 +20,7 @@ export const REGISTRY = [
   { id: 'faq', path: '/faq', name: 'FAQs', metaTitle: 'FAQs — DSK Legal', metaDescription: 'Answers to frequently asked questions about DSK Legal.', heading: 'Frequently asked *questions*', lede: 'Answers to common questions about our firm and how we work.' },
   { id: 'privacy', path: '/privacy-policy', name: 'Privacy Policy', metaTitle: 'Privacy Policy — DSK Legal', metaDescription: 'How DSK Legal collects, uses and protects personal information shared through this website.' },
   { id: 'terms', path: '/terms-and-conditions', name: 'Terms & Conditions', metaTitle: 'Terms & Conditions — DSK Legal', metaDescription: 'Terms governing the use of the DSK Legal website.' },
-  { id: 'disclaimer', path: '/disclaimer', name: 'Disclaimer', metaTitle: 'Disclaimer — DSK Legal', metaDescription: 'Bar Council of India disclaimer for users of the DSK Legal website.' },
+  { id: 'disclaimer', path: '/disclaimer', name: 'Disclaimer', metaTitle: 'Disclaimer — DSK Legal', metaDescription: 'Bar Council of UAE disclaimer for users of the DSK Legal website.' },
   { id: 'emaildisclaimer', path: '/email-disclaimer', name: 'Email Disclaimer', metaTitle: 'Email Disclaimer — DSK Legal', metaDescription: 'Confidentiality notice for communications from DSK Legal.' },
 ];
 

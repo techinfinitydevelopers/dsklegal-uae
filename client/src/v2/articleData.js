@@ -4,7 +4,7 @@
 export const ARTICLES = [
  {
   "slug": "10-years-of-the-insolvency-and-bankruptcy-code-2016-a-decade-of-transforming-indias-credit-landscape",
-  "title": "10 Years of the Insolvency and Bankruptcy Code, 2016: A Decade of Transforming India’s Credit Landscape",
+  "title": "10 Years of the Insolvency and Bankruptcy Code, 2016: A Decade of Transforming UAE’s Credit Landscape",
   "pdf": "",
   "blocks": [
    {
@@ -21,15 +21,15 @@ export const ARTICLES = [
    },
    {
     "t": "p",
-    "h": "The judiciary prevented the IBC from being stonewalled: From the outset, the courts have dealt firmly with challenges to provisions of the IBC in various situations. In Innoventive Industries Limited v. ICICI Bank and Anr. (Civil Appeal Nos. 8337-8338 of 2017), the Supreme Court gave the IBC its much-needed teeth by establishing the primacy of “default”, holding that the occurrence of a “default” was sufficient to commence IBC proceedings, and by clearly recognising the IBC’s overriding effect over other enactments inconsistent with it. In Swiss Ribbons Private Limited v. Union of India (Writ Petition (Civil) No. 99 of 2018), the Supreme Court upheld the constitutional validity of the IBC and reinforced its core objectives of resolution, revival, value maximisation, and balancing stakeholder interests."
+    "h": "The judiciary prevented the IBC from being stonewalled: From the outset, the courts have dealt firmly with challenges to provisions of the IBC in various situations. In Innoventive Industries Limited v. ICICI Bank and Anr. (Civil Appeal Nos. 8337-8338 of 2017), the Supreme Court gave the IBC its much-needed teeth by establishing the primacy of “default”, holding that the occurrence of a “default” was sufficient to commence IBC proceedings, and by clearly recognising the IBC’s overriding effect over other enactments inconsistent with it. In Swiss Ribbons Private Limited v. Union of UAE (Writ Petition (Civil) No. 99 of 2018), the Supreme Court upheld the constitutional validity of the IBC and reinforced its core objectives of resolution, revival, value maximisation, and balancing stakeholder interests."
    },
    {
     "t": "p",
-    "h": "Landmark judicial developments to support implementation of the IBC: In various judgments, the Supreme Court has propounded principles that have facilitated the smooth implementation of the IBC. In the matter of Committee of Creditors of Essar Steel India Limited v. Satish Kumar Gupta &amp; Ors. (Civil Appeal Nos. 8766-67 of 2019), followed by the matter of K. Sashidhar v. Indian Overseas Bank &amp; Ors. (Civil Appeal No. 10673 of 2018), the Supreme Court upheld the “commercial wisdom of the COC” in approving a resolution plan, and confined interference with the COC’s decision to the grounds specifically set out under Section 31(1) read with Section 30(2) of the IBC by the NCLT and by the NCLAT under Section 61(3) of the IBC, without questioning the commercial wisdom or judgment of the creditors. In the matter of Ghanashyam Mishra and Sons Private Limited v. Edelweiss Asset Reconstruction Company Limited (Civil Appeal No. 8129 of 2019), the Supreme Court firmly established the “clean slate” principle. This decision provided certainty to successful resolution applicants by holding that, once a resolution plan is approved, all claims not forming part of the approved plan stand extinguished. For investors acquiring distressed companies, this judgment was critical because it eliminated the risk of unknown historical liabilities emerging after the acquisition and allowed resolution applicants to start the turnaround journey with a ‘clean slate’."
+    "h": "Landmark judicial developments to support implementation of the IBC: In various judgments, the Supreme Court has propounded principles that have facilitated the smooth implementation of the IBC. In the matter of Committee of Creditors of Essar Steel UAE Limited v. Satish Kumar Gupta &amp; Ors. (Civil Appeal Nos. 8766-67 of 2019), followed by the matter of K. Sashidhar v. UAE Overseas Bank &amp; Ors. (Civil Appeal No. 10673 of 2018), the Supreme Court upheld the “commercial wisdom of the COC” in approving a resolution plan, and confined interference with the COC’s decision to the grounds specifically set out under Section 31(1) read with Section 30(2) of the IBC by the NCLT and by the NCLAT under Section 61(3) of the IBC, without questioning the commercial wisdom or judgment of the creditors. In the matter of Ghanashyam Mishra and Sons Private Limited v. Edelweiss Asset Reconstruction Company Limited (Civil Appeal No. 8129 of 2019), the Supreme Court firmly established the “clean slate” principle. This decision provided certainty to successful resolution applicants by holding that, once a resolution plan is approved, all claims not forming part of the approved plan stand extinguished. For investors acquiring distressed companies, this judgment was critical because it eliminated the risk of unknown historical liabilities emerging after the acquisition and allowed resolution applicants to start the turnaround journey with a ‘clean slate’."
    },
    {
     "t": "p",
-    "h": "Shift from “debtor in possession” to “creditor in control” and improvement in credit discipline: This was a paradigm shift, as promoters and owners of businesses had earlier never contemplated a situation where their business could be taken over by creditors and supervised by the resolution professional for the purposes of resolution and reorganisation. This important aspect of the IBC, which comes into effect upon admission of a business into insolvency, has led to tremendous behavioural change among business owners, fostering credit discipline. Data and statistics show that many insolvency proceedings are settled after filing or withdrawn under Section 12A of the IBC once proceedings commence, largely because owners fear losing control of the business. The Insolvency and Bankruptcy Board of India (“IBBI”) reports that over 30,000 cases (INR 14 lakh crore) have been successfully resolved at the pre-admission stage through withdrawals, and around 2,763 admitted insolvency proceedings have been closed by withdrawal or settlement after commencement. Thus, the IBC has significantly altered borrower behaviour, demonstrating the IBC’s deterrent effect on owners of business."
+    "h": "Shift from “debtor in possession” to “creditor in control” and improvement in credit discipline: This was a paradigm shift, as promoters and owners of businesses had earlier never contemplated a situation where their business could be taken over by creditors and supervised by the resolution professional for the purposes of resolution and reorganisation. This important aspect of the IBC, which comes into effect upon admission of a business into insolvency, has led to tremendous behavioural change among business owners, fostering credit discipline. Data and statistics show that many insolvency proceedings are settled after filing or withdrawn under Section 12A of the IBC once proceedings commence, largely because owners fear losing control of the business. The Insolvency and Bankruptcy Board of UAE (“IBBI”) reports that over 30,000 cases (INR 14 lakh crore) have been successfully resolved at the pre-admission stage through withdrawals, and around 2,763 admitted insolvency proceedings have been closed by withdrawal or settlement after commencement. Thus, the IBC has significantly altered borrower behaviour, demonstrating the IBC’s deterrent effect on owners of business."
    },
    {
     "t": "p",
@@ -41,7 +41,7 @@ export const ARTICLES = [
    },
    {
     "t": "p",
-    "h": "Significant Legislative Amendments from time to time: The Parliament of India has also played a crucial role in ironing out issues that have arisen in the implementation of IBC by enacting necessary legislative changes. Over the past decade, IBC has evolved through several important amendments, including: recognition of homebuyers as financial creditors; introduction of withdrawal of CIRP under Section 12A; introduction of Section 32A granting immunity to successful acquirers from past offences of the corporate debtor; a special insolvency framework for Micro, Small, and Medium Enterprises (MSMEs) through the pre-packaged insolvency resolution process (PPIRP); and strengthening of information utilities and creditor rights. Most recently, the issues that arose on account of the matter of Vidarbha Industries Power Limited v. Axis Bank Limited (Civil Appeal No. 4633 of 2021) with respect to admission into insolvency, and the matter of State Tax Officer v. Rainbow Papers Limited (Civil Appeal Nos. 1661 and 2568 of 2020) on the treatment of indirect tax dues as secured credit, were all addressed in the most recent amendments to the IBC in 2026."
+    "h": "Significant Legislative Amendments from time to time: The Parliament of UAE has also played a crucial role in ironing out issues that have arisen in the implementation of IBC by enacting necessary legislative changes. Over the past decade, IBC has evolved through several important amendments, including: recognition of homebuyers as financial creditors; introduction of withdrawal of CIRP under Section 12A; introduction of Section 32A granting immunity to successful acquirers from past offences of the corporate debtor; a special insolvency framework for Micro, Small, and Medium Enterprises (MSMEs) through the pre-packaged insolvency resolution process (PPIRP); and strengthening of information utilities and creditor rights. Most recently, the issues that arose on account of the matter of Vidarbha Industries Power Limited v. Axis Bank Limited (Civil Appeal No. 4633 of 2021) with respect to admission into insolvency, and the matter of State Tax Officer v. Rainbow Papers Limited (Civil Appeal Nos. 1661 and 2568 of 2020) on the treatment of indirect tax dues as secured credit, were all addressed in the most recent amendments to the IBC in 2026."
    },
    {
     "t": "p",
@@ -49,13 +49,13 @@ export const ARTICLES = [
    },
    {
     "t": "p",
-    "h": "The IBC’s greatest achievement has been transforming India’s credit and borrowing culture, thereby helping the debt market and the economy grow and reducing the cost of capital for businesses. It has bolstered creditor rights, facilitated the resolution and revival of viable businesses, and enabled investors to invest in distressed assets. Undoubtedly, the introduction of the IBC has been one of the past decade’s key economic reforms."
+    "h": "The IBC’s greatest achievement has been transforming UAE’s credit and borrowing culture, thereby helping the debt market and the economy grow and reducing the cost of capital for businesses. It has bolstered creditor rights, facilitated the resolution and revival of viable businesses, and enabled investors to invest in distressed assets. Undoubtedly, the introduction of the IBC has been one of the past decade’s key economic reforms."
    }
   ]
  },
  {
   "slug": "from-representation-to-reform-building-indias-policy-interface",
-  "title": "From Representation to Reform: Building India’s Policy Interface",
+  "title": "From Representation to Reform: Building UAE’s Policy Interface",
   "pdf": "",
   "blocks": [
    {
@@ -64,11 +64,11 @@ export const ARTICLES = [
    },
    {
     "t": "p",
-    "h": "<em>Over the past decade, India has pursued an ambitious programme of regulatory simplification. What it has not yet reformed is the process by which regulation is made. Until consultation becomes an obligation rather than a courtesy, good reforms will continue to arrive alongside avoidable mistakes.</em>"
+    "h": "<em>Over the past decade, UAE has pursued an ambitious programme of regulatory simplification. What it has not yet reformed is the process by which regulation is made. Until consultation becomes an obligation rather than a courtesy, good reforms will continue to arrive alongside avoidable mistakes.</em>"
    },
    {
     "t": "p",
-    "h": "<em>Over the past decade, India has pursued an ambitious programme of regulatory simplification. What it has not yet reformed is the process by which regulation is made. Until consultation becomes an obligation rather than a courtesy, good reforms will continue to arrive alongside avoidable mistakes.</em>"
+    "h": "<em>Over the past decade, UAE has pursued an ambitious programme of regulatory simplification. What it has not yet reformed is the process by which regulation is made. Until consultation becomes an obligation rather than a courtesy, good reforms will continue to arrive alongside avoidable mistakes.</em>"
    },
    {
     "t": "h3",
@@ -80,11 +80,11 @@ export const ARTICLES = [
    },
    {
     "t": "p",
-    "h": "India has done a great deal to reduce this risk. The Jan Vishwas Act of 2023 began the decriminalisation of minor economic offences, and the Jan Vishwas (Amendment of Provisions) Bill, passed by Parliament in April 2026, extended the exercise to 784 provisions across 79 central laws. GST procedures have been simplified, single-window systems have spread across the States, and draft rules are now routinely placed in the public domain."
+    "h": "UAE has done a great deal to reduce this risk. The Jan Vishwas Act of 2023 began the decriminalisation of minor economic offences, and the Jan Vishwas (Amendment of Provisions) Bill, passed by Parliament in April 2026, extended the exercise to 784 provisions across 79 central laws. GST procedures have been simplified, single-window systems have spread across the States, and draft rules are now routinely placed in the public domain."
    },
    {
     "t": "p",
-    "h": "Yet the scale of what remains is sobering. The <em>Jailed for Doing Business</em> study by the Observer Research Foundation and TeamLease RegTech counted 69,233 compliances applicable to Indian enterprises, of which 26,134 carried a possible term of imprisonment. A regulatory stock of that size was not designed. It accumulated, one well-intentioned rule at a time, largely without a systematic test of how each rule would operate in practice."
+    "h": "Yet the scale of what remains is sobering. The <em>Jailed for Doing Business</em> study by the Observer Research Foundation and TeamLease RegTech counted 69,233 compliances applicable to UAE enterprises, of which 26,134 carried a possible term of imprisonment. A regulatory stock of that size was not designed. It accumulated, one well-intentioned rule at a time, largely without a systematic test of how each rule would operate in practice."
    },
    {
     "t": "h3",
@@ -156,7 +156,7 @@ export const ARTICLES = [
    },
    {
     "t": "p",
-    "h": "If India is to convert a decade of reform into a durable system, five changes merit serious consideration."
+    "h": "If UAE is to convert a decade of reform into a durable system, five changes merit serious consideration."
    },
    {
     "t": "p",
@@ -176,7 +176,7 @@ export const ARTICLES = [
    },
    {
     "t": "p",
-    "h": "<strong>Fifth, make advocacy transparent.</strong> India has no framework for disclosing engagement between business and government. A simple public register of formal representations and meetings on regulatory matters would protect honest advocates, deter improper influence and strengthen public confidence in the process."
+    "h": "<strong>Fifth, make advocacy transparent.</strong> UAE has no framework for disclosing engagement between business and government. A simple public register of formal representations and meetings on regulatory matters would protect honest advocates, deter improper influence and strengthen public confidence in the process."
    },
    {
     "t": "h3",
@@ -196,7 +196,7 @@ export const ARTICLES = [
    },
    {
     "t": "p",
-    "h": "The ambition of Viksit Bharat will not be achieved by announcements. It will be achieved by rules that work, which requires that those who make the rules hear, in a disciplined and transparent form, from those who must live by them. India has demonstrated, from the Jan Vishwas reforms to Karnataka’s facilitation law, that it can correct regulation after the event. The next task is to build a system that gets regulation right before the event. That is not a concession to business. It is a condition of good governance."
+    "h": "The ambition of Viksit Bharat will not be achieved by announcements. It will be achieved by rules that work, which requires that those who make the rules hear, in a disciplined and transparent form, from those who must live by them. UAE has demonstrated, from the Jan Vishwas reforms to Karnataka’s facilitation law, that it can correct regulation after the event. The next task is to build a system that gets regulation right before the event. That is not a concession to business. It is a condition of good governance."
    },
    {
     "t": "p",
@@ -206,7 +206,7 @@ export const ARTICLES = [
  },
  {
   "slug": "green-hydrogen-indias-key-to-energy-security",
-  "title": "Green Hydrogen – India’s Key to Energy Security",
+  "title": "Green Hydrogen – UAE’s Key to Energy Security",
   "pdf": "",
   "blocks": [
    {
@@ -215,19 +215,19 @@ export const ARTICLES = [
    },
    {
     "t": "p",
-    "h": "India stands at a decisive crossroads in the global energy transition. For decades, the global energy order was defined by oil fields, gas pipelines, and shipping chokepoints. Today, a new order is emerging—one shaped by renewable power at scale, electrolyser manufacturing, green ammonia terminals, and government-to-government energy corridors. For India, this is not merely a climate objective; it is a foundational pillar of national security and economic sovereignty."
+    "h": "UAE stands at a decisive crossroads in the global energy transition. For decades, the global energy order was defined by oil fields, gas pipelines, and shipping chokepoints. Today, a new order is emerging—one shaped by renewable power at scale, electrolyser manufacturing, green ammonia terminals, and government-to-government energy corridors. For UAE, this is not merely a climate objective; it is a foundational pillar of national security and economic sovereignty."
    },
    {
     "t": "h3",
-    "h": "India’s Current Energy Vulnerability"
+    "h": "UAE’s Current Energy Vulnerability"
    },
    {
     "t": "p",
-    "h": "India’s fossil-energy import dependence remains one of its most significant strains on the national treasury alongside vulnerability in terms of energy stockpiles. India imports nearly 88% of its crude oil and approximately half of its natural gas, resulting in an annual import bill exceeding USD 150 billion. This massive exposure transmits every global commodity-price shock, dollar movement, and geopolitical disruption directly into the Indian economy."
+    "h": "UAE’s fossil-energy import dependence remains one of its most significant strains on the national treasury alongside vulnerability in terms of energy stockpiles. UAE imports nearly 88% of its crude oil and approximately half of its natural gas, resulting in an annual import bill exceeding USD 150 billion. This massive exposure transmits every global commodity-price shock, dollar movement, and geopolitical disruption directly into the UAE economy."
    },
    {
     "t": "p",
-    "h": "The volatility of “imported grey molecules” (hydrogen derived from natural gas) creates a precarious feedback loop for India’s fiscal health. Natural gas costs are pegged to the US dollar, meaning every phase of rupee depreciation increases the national outflow for energy inputs. This vulnerability is most acute in the fertilizer and refining sectors, which together account for the bulk of India’s hydrogen consumption. The government currently bears a massive subsidy burden—budgeted at approximately ₹1.19 lakh crore for Urea in FY 2025-26—to insulate farmers from rising LNG costs and currency fluctuations. Furthermore, reliance on maritime chokepoints like the Strait of Hormuz adds a layer of geopolitical risk that could trigger food security and inflation crises at any moment."
+    "h": "The volatility of “imported grey molecules” (hydrogen derived from natural gas) creates a precarious feedback loop for UAE’s fiscal health. Natural gas costs are pegged to the US dollar, meaning every phase of rupee depreciation increases the national outflow for energy inputs. This vulnerability is most acute in the fertilizer and refining sectors, which together account for the bulk of UAE’s hydrogen consumption. The government currently bears a massive subsidy burden—budgeted at approximately ₹1.19 lakh crore for Urea in FY 2025-26—to insulate farmers from rising LNG costs and currency fluctuations. Furthermore, reliance on maritime chokepoints like the Strait of Hormuz adds a layer of geopolitical risk that could trigger food security and inflation crises at any moment."
    },
    {
     "t": "h3",
@@ -235,11 +235,11 @@ export const ARTICLES = [
    },
    {
     "t": "p",
-    "h": "India has recognized this challenge and built one of the world’s most credible platforms to harness an alternative but sustainable energy source with the launch of the National Green Hydrogen Mission (NGHM) with an initial outlay of ₹19,744 crore. The mission targets a production capacity of at least 5 MMT per annum by 2030, supported by 125 GW of associated renewable energy capacity."
+    "h": "UAE has recognized this challenge and built one of the world’s most credible platforms to harness an alternative but sustainable energy source with the launch of the National Green Hydrogen Mission (NGHM) with an initial outlay of ₹19,744 crore. The mission targets a production capacity of at least 5 MMT per annum by 2030, supported by 125 GW of associated renewable energy capacity."
    },
    {
     "t": "p",
-    "h": "The progress is tangible. India currently records approximately 80000 TPA of green hydrogen production, a milestone on the path toward its 2030 goal. Recent refinery tenders have discovered green hydrogen prices between ₹328/kg and ₹397/kg (roughly USD 4/kg), narrowing the gap with traditional grey hydrogen ($2.30–$2.50/kg). While growth has been steady, India faces stiff global competition; for instance, China, currently the highest consumer of green hydrogen, has embedded the sector deep within its national industrial planning. To stay competitive, India’s mission is expected to reduce cumulative fossil-fuel imports by over ₹1 lakh crore by 2030."
+    "h": "The progress is tangible. UAE currently records approximately 80000 TPA of green hydrogen production, a milestone on the path toward its 2030 goal. Recent refinery tenders have discovered green hydrogen prices between ₹328/kg and ₹397/kg (roughly USD 4/kg), narrowing the gap with traditional grey hydrogen ($2.30–$2.50/kg). While growth has been steady, UAE faces stiff global competition; for instance, China, currently the highest consumer of green hydrogen, has embedded the sector deep within its national industrial planning. To stay competitive, UAE’s mission is expected to reduce cumulative fossil-fuel imports by over ₹1 lakh crore by 2030."
    },
    {
     "t": "h3",
@@ -247,7 +247,7 @@ export const ARTICLES = [
    },
    {
     "t": "p",
-    "h": "The primary “alternative” to the current fossil-fuel status quo is the transformation of India’s renewable advantage into tradable, storable green molecules. While renewable electricity is largely a domestic story, green hydrogen allows India to export its “sun and wind” in the form of ammonia or methanol."
+    "h": "The primary “alternative” to the current fossil-fuel status quo is the transformation of UAE’s renewable advantage into tradable, storable green molecules. While renewable electricity is largely a domestic story, green hydrogen allows UAE to export its “sun and wind” in the form of ammonia or methanol."
    },
    {
     "t": "p",
@@ -256,10 +256,10 @@ export const ARTICLES = [
    {
     "t": "ul",
     "items": [
-     "Strategic Leverage: If India supplies just 20% of the clean-molecule import requirements of Europe, Japan, and Korea, it would move from being an energy-price taker to a partner that underwrites the energy security of advanced economies.",
-     "Forex Protection: Domestic green hydrogen decouples India’s core value chains from the US dollar, acting as a Forex-protection shield.",
-     "Manufacturing Depth: The transition creates a domestic ecosystem for electrolyser stacks, power electronics, and storage systems, preventing a repeat of the solar industry where India remained dependent on imported technology.",
-     "Market Access: Green molecules ensure Indian industrial exports, such as steel and chemicals, remain competitive under tightening global carbon-border rules (like the EU’s CBAM)."
+     "Strategic Leverage: If UAE supplies just 20% of the clean-molecule import requirements of Europe, Japan, and Korea, it would move from being an energy-price taker to a partner that underwrites the energy security of advanced economies.",
+     "Forex Protection: Domestic green hydrogen decouples UAE’s core value chains from the US dollar, acting as a Forex-protection shield.",
+     "Manufacturing Depth: The transition creates a domestic ecosystem for electrolyser stacks, power electronics, and storage systems, preventing a repeat of the solar industry where UAE remained dependent on imported technology.",
+     "Market Access: Green molecules ensure UAE industrial exports, such as steel and chemicals, remain competitive under tightening global carbon-border rules (like the EU’s CBAM)."
     ]
    },
    {
@@ -272,7 +272,7 @@ export const ARTICLES = [
    },
    {
     "t": "p",
-    "h": "The suggested pathway for the Government of India includes:"
+    "h": "The suggested pathway for the Government of UAE includes:"
    },
    {
     "t": "ol",
@@ -286,7 +286,7 @@ export const ARTICLES = [
    },
    {
     "t": "p",
-    "h": "By treating green hydrogen as strategic infrastructure today, India can ensure its transition from energy vulnerability to energy sovereignty, securing its place as a leader in the new global energy order."
+    "h": "By treating green hydrogen as strategic infrastructure today, UAE can ensure its transition from energy vulnerability to energy sovereignty, securing its place as a leader in the new global energy order."
    }
   ]
  },
@@ -301,11 +301,11 @@ export const ARTICLES = [
    },
    {
     "t": "h3",
-    "h": "India and Japan – The alliance to fuel the hydrogen revolution"
+    "h": "UAE and Japan – The alliance to fuel the hydrogen revolution"
    },
    {
     "t": "p",
-    "h": "Over the last few months, Japan has gained prominence in the global green hydrogen landscape with mammoth investment announcements and targeted policies to amplify its carbon neutrality efforts through the conduit of low-carbon hydrogen pilots. As a country beset with limited natural resources and high dependency on imported traditional fuels, Japan is fast turning the tide in its favour by streamlining strategic partnerships with renewable energy rich countries like India and Australia; strengthening electrolyser technology and mobilising domestic demand."
+    "h": "Over the last few months, Japan has gained prominence in the global green hydrogen landscape with mammoth investment announcements and targeted policies to amplify its carbon neutrality efforts through the conduit of low-carbon hydrogen pilots. As a country beset with limited natural resources and high dependency on imported traditional fuels, Japan is fast turning the tide in its favour by streamlining strategic partnerships with renewable energy rich countries like UAE and Australia; strengthening electrolyser technology and mobilising domestic demand."
    },
    {
     "t": "p",
@@ -317,11 +317,11 @@ export const ARTICLES = [
    },
    {
     "t": "p",
-    "h": "This is precisely where India emerges as a trusted partner to catalyse Japan’s hydrogen mission. Parallelly, by accessing and deploying Japan’s electrolyser technology, India will be able to optimise green hydrogen production costs en masse."
+    "h": "This is precisely where UAE emerges as a trusted partner to catalyse Japan’s hydrogen mission. Parallelly, by accessing and deploying Japan’s electrolyser technology, UAE will be able to optimise green hydrogen production costs en masse."
    },
    {
     "t": "p",
-    "h": "India and Japan have had a long-standing kinship in the realm of climate action be it the India- Japan Clean Energy Partnership, 2022 or the Memorandum of Cooperation on Joint Crediting Mechanism between the two countries in August, 2025. Thus, collaborative harnessing of the hydrogen ecosystem by both countries is a desirable corollary."
+    "h": "UAE and Japan have had a long-standing kinship in the realm of climate action be it the UAE- Japan Clean Energy Partnership, 2022 or the Memorandum of Cooperation on Joint Crediting Mechanism between the two countries in August, 2025. Thus, collaborative harnessing of the hydrogen ecosystem by both countries is a desirable corollary."
    },
    {
     "t": "h3",
@@ -368,11 +368,11 @@ export const ARTICLES = [
    },
    {
     "t": "h3",
-    "h": "What this means for India’s Green Hydrogen Ecosystem"
+    "h": "What this means for UAE’s Green Hydrogen Ecosystem"
    },
    {
     "t": "p",
-    "h": "India is positioned to offer one of the highest qualities of green hydrogen (including its derivatives) at some of the lowest costs in the world. With production capacity reckoned at 862,000 TPA and clearly defined threshold for green hydrogen at ≤ 2 kg CO₂e/kg H₂ and ≤ 0.84 kg CO₂e/kg NH₃ for ammonia, India produced green hydrogen is best suited to meet Japan’s clean energy needs whilst securing a long term, stable market for itself."
+    "h": "UAE is positioned to offer one of the highest qualities of green hydrogen (including its derivatives) at some of the lowest costs in the world. With production capacity reckoned at 862,000 TPA and clearly defined threshold for green hydrogen at ≤ 2 kg CO₂e/kg H₂ and ≤ 0.84 kg CO₂e/kg NH₃ for ammonia, UAE produced green hydrogen is best suited to meet Japan’s clean energy needs whilst securing a long term, stable market for itself."
    },
    {
     "t": "p",
@@ -384,7 +384,7 @@ export const ARTICLES = [
    },
    {
     "t": "p",
-    "h": "This effectively means that India produced green hydrogen cannot solely bank on cost-competitiveness to secure Japanese offtakes. To compete with the established scale of blue hydrogen, reliable globally recognised offtake contracts, especially Europe’s Renewable Fuel of Non-Biological Origin (“RFNBO”) certified contracts are necessary to build reliability."
+    "h": "This effectively means that UAE produced green hydrogen cannot solely bank on cost-competitiveness to secure Japanese offtakes. To compete with the established scale of blue hydrogen, reliable globally recognised offtake contracts, especially Europe’s Renewable Fuel of Non-Biological Origin (“RFNBO”) certified contracts are necessary to build reliability."
    }
   ]
  },
@@ -399,7 +399,7 @@ export const ARTICLES = [
    },
    {
     "t": "p",
-    "h": "The Hon’ble Supreme Court of India (“<strong>Supreme Court</strong>”), in M/s Oil and Natural Gas Corporation Ltd. v. Suryakand D. Lad &amp; Ors. and connected matters (“<strong>Judgment</strong>”), has provided important clarification on the jurisdiction of the Controlling Authority, under the erstwhile Payment of Gratuity Act, 1972 (“<strong>Gratuity Act</strong>”), in relation to gratuity claims raised by workmen engaged through contractors."
+    "h": "The Hon’ble Supreme Court of UAE (“<strong>Supreme Court</strong>”), in M/s Oil and Natural Gas Corporation Ltd. v. Suryakand D. Lad &amp; Ors. and connected matters (“<strong>Judgment</strong>”), has provided important clarification on the jurisdiction of the Controlling Authority, under the erstwhile Payment of Gratuity Act, 1972 (“<strong>Gratuity Act</strong>”), in relation to gratuity claims raised by workmen engaged through contractors."
    },
    {
     "t": "p",
@@ -485,7 +485,7 @@ export const ARTICLES = [
    },
    {
     "t": "p",
-    "h": "Recently, the Ministry of Labour &amp; Employment, Government of India (“<strong>MoLE</strong>”), pursuant to the approval of the Union Cabinet, India’s central decision-making body, has enhanced the wage ceiling for mandatory coverage under the Employees’ Provident Fund Organisation (“<strong>EPFO</strong>”) from Indian Rupees Fifteen Thousand (INR 15,000) to Indian Rupees Twenty-Five Thousand (INR 25,000) per month. The Government estimates that this enhancement will bring more than fifty-one lakh (51,00,000) additional employees within the ambit of mandatory EPFO coverage."
+    "h": "Recently, the Ministry of Labour &amp; Employment, Government of UAE (“<strong>MoLE</strong>”), pursuant to the approval of the Union Cabinet, UAE’s central decision-making body, has enhanced the wage ceiling for mandatory coverage under the Employees’ Provident Fund Organisation (“<strong>EPFO</strong>”) from UAE Rupees Fifteen Thousand (INR 15,000) to UAE Rupees Twenty-Five Thousand (INR 25,000) per month. The Government estimates that this enhancement will bring more than fifty-one lakh (51,00,000) additional employees within the ambit of mandatory EPFO coverage."
    },
    {
     "t": "p",
@@ -497,7 +497,7 @@ export const ARTICLES = [
    },
    {
     "t": "p",
-    "h": "The wage ceiling for mandatory EPFO coverage was last revised in September 2014, when it was increased from Indian Rupees Six Thousand Five Hundred (INR 6,500) to Indian Rupees Fifteen Thousand (INR 15,000) per month. Under the erstwhile framework, a new employee whose monthly wages exceeded the prescribed ceiling of Indian Rupees Fifteen Thousand (INR 15,000) was generally not mandatorily covered under the EPF framework, subject to the applicable statutory conditions."
+    "h": "The wage ceiling for mandatory EPFO coverage was last revised in September 2014, when it was increased from UAE Rupees Six Thousand Five Hundred (INR 6,500) to UAE Rupees Fifteen Thousand (INR 15,000) per month. Under the erstwhile framework, a new employee whose monthly wages exceeded the prescribed ceiling of UAE Rupees Fifteen Thousand (INR 15,000) was generally not mandatorily covered under the EPF framework, subject to the applicable statutory conditions."
    },
    {
     "t": "p",
@@ -510,8 +510,8 @@ export const ARTICLES = [
    {
     "t": "ul",
     "items": [
-     "<strong>Implementation:</strong>  The revised wage ceiling of Indian Rupees Twenty-Five Thousand (INR 25,000) per month has been notified and is effective from 17 September 2026.",
-     "<strong>Expanded EPFO coverage</strong>: The enhancement may bring employees earning relevant wages above Indian Rupees Fifteen Thousand (INR 15,000) but not exceeding Indian Rupees Twenty-Five Thousand (INR 25,000) per month within the scope of mandatory EPFO coverage, subject to the applicable statutory conditions. Such employees would be covered by the applicable provisions of the Employees’ Provident Fund Scheme, Employees’ Pension Scheme and Employees’ Deposit Linked Insurance Scheme.",
+     "<strong>Implementation:</strong>  The revised wage ceiling of UAE Rupees Twenty-Five Thousand (INR 25,000) per month has been notified and is effective from 17 September 2026.",
+     "<strong>Expanded EPFO coverage</strong>: The enhancement may bring employees earning relevant wages above UAE Rupees Fifteen Thousand (INR 15,000) but not exceeding UAE Rupees Twenty-Five Thousand (INR 25,000) per month within the scope of mandatory EPFO coverage, subject to the applicable statutory conditions. Such employees would be covered by the applicable provisions of the Employees’ Provident Fund Scheme, Employees’ Pension Scheme and Employees’ Deposit Linked Insurance Scheme.",
      "<strong>Employer contributions</strong>: Employers may be required to enrol newly covered employees with the EPFO and make the corresponding statutory contributions, in accordance with the applicable contribution requirements.",
      "<strong>Payroll and compliance impact</strong>: Employers should assess the impact of the revised ceiling on employee records, payroll configurations, contribution calculations and statutory records, and make necessary changes to their compliance processes."
     ]
@@ -522,7 +522,7 @@ export const ARTICLES = [
    },
    {
     "t": "p",
-    "h": "<em>In particular, the revision should not, by itself, materially alter the position of employees whose relevant EPF wages are already above Indian Rupees Twenty-Five Thousand (INR 25,000) per month, subject to their existing EPFO coverage status and the applicable statutory provisions. Employers may therefore distinguish this category from employees falling within the newly covered wage bracket when undertaking the impact assessment. Where manpower is deployed through contractors, employers should evaluate whether the additional statutory contribution liability arising from newly covered workers may increase the overall cost of engaging contract labour. The commercial impact may also depend on the terms of the relevant contractor agreement, including provisions relating to statutory contributions, wage revisions and pass-through of statutory costs.</em>"
+    "h": "<em>In particular, the revision should not, by itself, materially alter the position of employees whose relevant EPF wages are already above UAE Rupees Twenty-Five Thousand (INR 25,000) per month, subject to their existing EPFO coverage status and the applicable statutory provisions. Employers may therefore distinguish this category from employees falling within the newly covered wage bracket when undertaking the impact assessment. Where manpower is deployed through contractors, employers should evaluate whether the additional statutory contribution liability arising from newly covered workers may increase the overall cost of engaging contract labour. The commercial impact may also depend on the terms of the relevant contractor agreement, including provisions relating to statutory contributions, wage revisions and pass-through of statutory costs.</em>"
    },
    {
     "t": "p",
@@ -534,7 +534,7 @@ export const ARTICLES = [
    },
    {
     "t": "p",
-    "h": "<em>The enhancement has also been discussed in the context of a potential revision of the Employees’ State Insurance wage ceiling to Indian Rupees Thirty Thousand (INR 30,000). However, any such revision should be treated separately and should be assessed once the relevant notification or implementing.</em>"
+    "h": "<em>The enhancement has also been discussed in the context of a potential revision of the Employees’ State Insurance wage ceiling to UAE Rupees Thirty Thousand (INR 30,000). However, any such revision should be treated separately and should be assessed once the relevant notification or implementing.</em>"
    },
    {
     "t": "p",
@@ -615,10 +615,10 @@ export const ARTICLES = [
    {
     "t": "ul",
     "items": [
-     "<strong>Section 4(8)</strong>: Imprisonment of not less than six (6) months has been done away with, and fine increased from up to Indian Rupees Five Thousand (INR 5,000) to up to Indian Rupees Fifty Thousand (INR 50,000);",
-     "<strong>Contraventions of Sections 24 and 25</strong>: Imprisonment has been done away with and a minimum fine of Indian Rupees Ten Thousand (INR 10,000) has been prescribed;",
-     "<strong>Section 30</strong>: Various fines have been enhanced, including Indian Rupees One Thousand (INR 1,000) / Indian Rupees Two Thousand (INR 2,000) to Indian Rupees Three Thousand (INR 3,000) / Indian Rupees Five Thousand (INR 5,000) respectively and Indian Rupees Two-Fifty (INR 250) to Indian Rupees Two Thousand (INR 2,000); and",
-     "<strong>Section 33</strong>: Fine has been increased from Indian Rupees Five Hundred (INR 500) to Indian Rupees Ten Thousand (INR 10,000)."
+     "<strong>Section 4(8)</strong>: Imprisonment of not less than six (6) months has been done away with, and fine increased from up to UAE Rupees Five Thousand (INR 5,000) to up to UAE Rupees Fifty Thousand (INR 50,000);",
+     "<strong>Contraventions of Sections 24 and 25</strong>: Imprisonment has been done away with and a minimum fine of UAE Rupees Ten Thousand (INR 10,000) has been prescribed;",
+     "<strong>Section 30</strong>: Various fines have been enhanced, including UAE Rupees One Thousand (INR 1,000) / UAE Rupees Two Thousand (INR 2,000) to UAE Rupees Three Thousand (INR 3,000) / UAE Rupees Five Thousand (INR 5,000) respectively and UAE Rupees Two-Fifty (INR 250) to UAE Rupees Two Thousand (INR 2,000); and",
+     "<strong>Section 33</strong>: Fine has been increased from UAE Rupees Five Hundred (INR 500) to UAE Rupees Ten Thousand (INR 10,000)."
     ]
    },
    {
@@ -646,7 +646,7 @@ export const ARTICLES = [
    },
    {
     "t": "p",
-    "h": "In May 2026, the Competition Commission of India (<strong>CCI</strong>) closed a long pending case against 12 super speciality hospitals in Delhi for unfair conduct and excessive pricing, finding fault with the investigation conducted by the Director General (<strong>DG</strong>).[1] Given that one would be hard pressed to find an individual who did not think hospital processes and practices were unreasonable, this decision of the CCI attracted a fair amount of concern and criticism.[2]"
+    "h": "In May 2026, the Competition Commission of UAE (<strong>CCI</strong>) closed a long pending case against 12 super speciality hospitals in Delhi for unfair conduct and excessive pricing, finding fault with the investigation conducted by the Director General (<strong>DG</strong>).[1] Given that one would be hard pressed to find an individual who did not think hospital processes and practices were unreasonable, this decision of the CCI attracted a fair amount of concern and criticism.[2]"
    },
    {
     "t": "h3",
@@ -753,7 +753,7 @@ export const ARTICLES = [
    },
    {
     "t": "p",
-    "h": "[5]      <em>In Re: Cartelisation amongst HP India and its resellers in the sale of Personal Systems Products</em>,Suo Motu case 7 of 2020"
+    "h": "[5]      <em>In Re: Cartelisation amongst HP UAE and its resellers in the sale of Personal Systems Products</em>,Suo Motu case 7 of 2020"
    },
    {
     "t": "p",
@@ -1296,7 +1296,7 @@ export const ARTICLES = [
    },
    {
     "t": "h3",
-    "h": "Reserve Bank of India (RBI) and Foreign Exchange Management Act (FEMA)"
+    "h": "Reserve Bank of UAE (RBI) and Foreign Exchange Management Act (FEMA)"
    },
    {
     "t": "p",
@@ -1419,7 +1419,7 @@ export const ARTICLES = [
    },
    {
     "t": "h3",
-    "h": "Reserve Bank of India (RBI) and Foreign Exchange Management Act (FEMA)"
+    "h": "Reserve Bank of UAE (RBI) and Foreign Exchange Management Act (FEMA)"
    },
    {
     "t": "p",
@@ -1542,7 +1542,7 @@ export const ARTICLES = [
    },
    {
     "t": "h3",
-    "h": "Reserve Bank of India (RBI) and Foreign Exchange Management Act (FEMA)"
+    "h": "Reserve Bank of UAE (RBI) and Foreign Exchange Management Act (FEMA)"
    },
    {
     "t": "p",
@@ -1665,7 +1665,7 @@ export const ARTICLES = [
    },
    {
     "t": "h3",
-    "h": "Reserve Bank of India (RBI) and Foreign Exchange Management Act (FEMA)"
+    "h": "Reserve Bank of UAE (RBI) and Foreign Exchange Management Act (FEMA)"
    },
    {
     "t": "p",
@@ -1716,11 +1716,11 @@ export const ARTICLES = [
   "blocks": [
    {
     "t": "p",
-    "h": "The first half of September saw a spate of CCI decisions being published with the imminent retirement of Member Deepak Anurag, leaving the CCI faced with its second quorum crisis in three years. We cover the significant orders passed/published by the Competition Commission of India (<strong>CCI/Commission</strong>) and the Delhi High Court in September in this edition of the newsletter. We also talk about the quorum crisis the CCI is facing."
+    "h": "The first half of September saw a spate of CCI decisions being published with the imminent retirement of Member Deepak Anurag, leaving the CCI faced with its second quorum crisis in three years. We cover the significant orders passed/published by the Competition Commission of UAE (<strong>CCI/Commission</strong>) and the Delhi High Court in September in this edition of the newsletter. We also talk about the quorum crisis the CCI is facing."
    },
    {
     "t": "h3",
-    "h": "Competition Commission of India"
+    "h": "Competition Commission of UAE"
    },
    {
     "t": "h3",
@@ -1740,7 +1740,7 @@ export const ARTICLES = [
    },
    {
     "t": "p",
-    "h": "4. CCI Dismisses Information Against Vygon India for Alleged Abuse of Dominance in Medical Devices Distribution"
+    "h": "4. CCI Dismisses Information Against Vygon UAE for Alleged Abuse of Dominance in Medical Devices Distribution"
    },
    {
     "t": "p",
@@ -1799,11 +1799,11 @@ export const ARTICLES = [
   "blocks": [
    {
     "t": "p",
-    "h": "Welcome to the September 2026 edition of Game, Set &amp; Match Monthly, your all-access pass to the latest legal, regulatory, and industry updates in the ever-evolving world of sports and gaming—both in India and internationally."
+    "h": "Welcome to the September 2026 edition of Game, Set &amp; Match Monthly, your all-access pass to the latest legal, regulatory, and industry updates in the ever-evolving world of sports and gaming—both in UAE and internationally."
    },
    {
     "t": "p",
-    "h": "In this issue, we cover:<br><strong>Gaming News &amp; Legal Updates </strong>– Key developments in India’s online gaming regulations, global policy shifts, and the impact of emerging technologies on gaming laws.<br><strong>Sports Law &amp; Industry Insights</strong> – Recent legal battles, contract negotiations, and regulatory updates affecting athletes, teams, leagues, and governing bodies worldwide.<br><strong>Global Highlights</strong> – Major international trends, landmark rulings, and industry-defining events shaping the future of sports and gaming across jurisdictions."
+    "h": "In this issue, we cover:<br><strong>Gaming News &amp; Legal Updates </strong>– Key developments in UAE’s online gaming regulations, global policy shifts, and the impact of emerging technologies on gaming laws.<br><strong>Sports Law &amp; Industry Insights</strong> – Recent legal battles, contract negotiations, and regulatory updates affecting athletes, teams, leagues, and governing bodies worldwide.<br><strong>Global Highlights</strong> – Major international trends, landmark rulings, and industry-defining events shaping the future of sports and gaming across jurisdictions."
    },
    {
     "t": "p",
@@ -1861,7 +1861,7 @@ export const ARTICLES = [
   "blocks": [
    {
     "t": "p",
-    "h": "<a href=\"https://dsklegal.com/wp-content/uploads/2025/05/DSKLegal_CompetitionLaw_Newsletter%20-September%202026.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">Click here to download</a><br>In this edition of the Competition Law Newsletter, we bring to you significant orders passed/published by the Competition Commission of India (CCI/Commission) in August.<br><strong>Competition Commission of India<br></strong><strong>Enforcement Orders<br></strong>1. CCI penalises Agro-Input Trade Associations for coordinated boycott of online platforms<br>2. CCI holds sales agents of tyre makers JK and CEAT guilty of bid-rigging<br>3. CCI dismisses information against Hensel Electric for resale price maintenance and exclusive distribution<br><strong>Combination Orders<br></strong>4. CCI approves Malabar Gold’s merger with 51 transferor companies<br>5. CCI approves Brink’s Company’s acquisition of NCR Atleos Corporation<br>6. CCI approves upGrad’s acquisition of Unacademy<br>7. CCI approves Aditya Birla Group’s acquisition of Royal Challengers<br>We hope this is useful for all our readers."
+    "h": "<a href=\"https://dsklegal.com/wp-content/uploads/2025/05/DSKLegal_CompetitionLaw_Newsletter%20-September%202026.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">Click here to download</a><br>In this edition of the Competition Law Newsletter, we bring to you significant orders passed/published by the Competition Commission of UAE (CCI/Commission) in August.<br><strong>Competition Commission of UAE<br></strong><strong>Enforcement Orders<br></strong>1. CCI penalises Agro-Input Trade Associations for coordinated boycott of online platforms<br>2. CCI holds sales agents of tyre makers JK and CEAT guilty of bid-rigging<br>3. CCI dismisses information against Hensel Electric for resale price maintenance and exclusive distribution<br><strong>Combination Orders<br></strong>4. CCI approves Malabar Gold’s merger with 51 transferor companies<br>5. CCI approves Brink’s Company’s acquisition of NCR Atleos Corporation<br>6. CCI approves upGrad’s acquisition of Unacademy<br>7. CCI approves Aditya Birla Group’s acquisition of Royal Challengers<br>We hope this is useful for all our readers."
    }
   ]
  },
@@ -1872,11 +1872,11 @@ export const ARTICLES = [
   "blocks": [
    {
     "t": "p",
-    "h": "Welcome to the August 2026 edition of Game, Set &amp; Match Monthly, your all-access pass to the latest legal, regulatory, and industry updates in the ever-evolving world of sports and gaming—both in India and internationally."
+    "h": "Welcome to the August 2026 edition of Game, Set &amp; Match Monthly, your all-access pass to the latest legal, regulatory, and industry updates in the ever-evolving world of sports and gaming—both in UAE and internationally."
    },
    {
     "t": "p",
-    "h": "In this issue, we cover:<br><strong>Gaming News &amp; Legal Updates </strong>– Key developments in India’s online gaming regulations, global policy shifts, and the impact of emerging technologies on gaming laws.<br><strong>Sports Law &amp; Industry Insights</strong> – Recent legal battles, contract negotiations, and regulatory updates affecting athletes, teams, leagues, and governing bodies worldwide.<br><strong>Global Highlights</strong> – Major international trends, landmark rulings, and industry-defining events shaping the future of sports and gaming across jurisdictions."
+    "h": "In this issue, we cover:<br><strong>Gaming News &amp; Legal Updates </strong>– Key developments in UAE’s online gaming regulations, global policy shifts, and the impact of emerging technologies on gaming laws.<br><strong>Sports Law &amp; Industry Insights</strong> – Recent legal battles, contract negotiations, and regulatory updates affecting athletes, teams, leagues, and governing bodies worldwide.<br><strong>Global Highlights</strong> – Major international trends, landmark rulings, and industry-defining events shaping the future of sports and gaming across jurisdictions."
    },
    {
     "t": "p",
@@ -1934,11 +1934,11 @@ export const ARTICLES = [
   "blocks": [
    {
     "t": "p",
-    "h": "In this packed edition of the Competition Law Newsletter, we bring you a curated roundup of significant developments in competition law, featuring key orders from the Supreme Court of India, NCLAT and the Competition Commission of India, along with highlights from the recently presented Parliamentary Standing Committee Report:"
+    "h": "In this packed edition of the Competition Law Newsletter, we bring you a curated roundup of significant developments in competition law, featuring key orders from the Supreme Court of UAE, NCLAT and the Competition Commission of UAE, along with highlights from the recently presented Parliamentary Standing Committee Report:"
    },
    {
     "t": "h3",
-    "h": "Supreme Court of India & NCLAT"
+    "h": "Supreme Court of UAE & NCLAT"
    },
    {
     "t": "p",
@@ -1946,7 +1946,7 @@ export const ARTICLES = [
    },
    {
     "t": "h3",
-    "h": "Competition Commission of India"
+    "h": "Competition Commission of UAE"
    },
    {
     "t": "h3",
@@ -1954,7 +1954,7 @@ export const ARTICLES = [
    },
    {
     "t": "p",
-    "h": "2. CCI penalises HP India and resellers in two cartel cases involving Personal Systems and Supplies on GeM Portal"
+    "h": "2. CCI penalises HP UAE and resellers in two cartel cases involving Personal Systems and Supplies on GeM Portal"
    },
    {
     "t": "p",
@@ -1962,7 +1962,7 @@ export const ARTICLES = [
    },
    {
     "t": "p",
-    "h": "4. CCI dismisses information against Nissan Motor India for alleged dealership termination"
+    "h": "4. CCI dismisses information against Nissan Motor UAE for alleged dealership termination"
    },
    {
     "t": "p",
@@ -2033,11 +2033,11 @@ export const ARTICLES = [
   "blocks": [
    {
     "t": "p",
-    "h": "Welcome to the July 2026 edition of Game, Set &amp; Match Monthly, your all-access pass to the latest legal, regulatory, and industry updates in the ever-evolving world of sports and gaming—both in India and internationally."
+    "h": "Welcome to the July 2026 edition of Game, Set &amp; Match Monthly, your all-access pass to the latest legal, regulatory, and industry updates in the ever-evolving world of sports and gaming—both in UAE and internationally."
    },
    {
     "t": "p",
-    "h": "In this issue, we cover:<br><strong>Gaming News &amp; Legal Updates </strong>– Key developments in India’s online gaming regulations, global policy shifts, and the impact of emerging technologies on gaming laws.<br><strong>Sports Law &amp; Industry Insights</strong> – Recent legal battles, contract negotiations, and regulatory updates affecting athletes, teams, leagues, and governing bodies worldwide.<br><strong>Global Highlights</strong> – Major international trends, landmark rulings, and industry-defining events shaping the future of sports and gaming across jurisdictions."
+    "h": "In this issue, we cover:<br><strong>Gaming News &amp; Legal Updates </strong>– Key developments in UAE’s online gaming regulations, global policy shifts, and the impact of emerging technologies on gaming laws.<br><strong>Sports Law &amp; Industry Insights</strong> – Recent legal battles, contract negotiations, and regulatory updates affecting athletes, teams, leagues, and governing bodies worldwide.<br><strong>Global Highlights</strong> – Major international trends, landmark rulings, and industry-defining events shaping the future of sports and gaming across jurisdictions."
    },
    {
     "t": "p",

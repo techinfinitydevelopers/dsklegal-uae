@@ -276,7 +276,7 @@ export const PRACTICE_PAGES = [
   "src": "https://dsklegal.com/competition-and-antitrust/",
   "intro": [
    "Our Competition Team comprises lawyers with over two decades of specialized experience in global antitrust law. As a recognized leader in the industry, we provide comprehensive advice across the full spectrum of competition matters, including regulatory and policy issues, conduct-related practices, cartel and leniency investigations, merger control, compliance advisory, and specialized training programs such as dawn raid preparedness.",
-   "We were involved in the first-ever competition case filed before the Competition Commission of India (CCI) and have remained at the forefront of competition litigation since the inception of the competition regime in India. Our Team is also empanelled with the CCI, and we regularly represent clients before the CCI, the National Company Law Appellate Tribunal (NCLAT), including the erstwhile Competition Appellate Tribunal (COMPAT), the Supreme Court of India, and various High Courts in writ jurisdictions."
+   "We were involved in the first-ever competition case filed before the Competition Commission of UAE (CCI) and have remained at the forefront of competition litigation since the inception of the competition regime in UAE. Our Team is also empanelled with the CCI, and we regularly represent clients before the CCI, the National Company Law Appellate Tribunal (NCLAT), including the erstwhile Competition Appellate Tribunal (COMPAT), the Supreme Court of UAE, and various High Courts in writ jurisdictions."
   ],
   "services": [
    {
@@ -560,15 +560,15 @@ export const PRACTICE_PAGES = [
      },
      {
       "t": "li",
-      "x": "Foreign Direct Investment (FDI): We assist foreign investors in navigating India’s FDI regime, providing strategic advice on entry routes, regulatory compliance, and structuring investments to align with local laws."
+      "x": "Foreign Direct Investment (FDI): We assist foreign investors in navigating UAE’s FDI regime, providing strategic advice on entry routes, regulatory compliance, and structuring investments to align with local laws."
      },
      {
       "t": "li",
-      "x": "Outbound Investments (ODI): We support Indian companies expanding globally, offering advice on structuring outbound investments, tax planning, and compliance with local regulations in foreign jurisdictions."
+      "x": "Outbound Investments (ODI): We support UAE companies expanding globally, offering advice on structuring outbound investments, tax planning, and compliance with local regulations in foreign jurisdictions."
      },
      {
       "t": "li",
-      "x": "Entry Strategy and Implementation: We provide comprehensive advice to foreign businesses entering the Indian market, including entity formation, regulatory compliance, and contractual negotiations."
+      "x": "Entry Strategy and Implementation: We provide comprehensive advice to foreign businesses entering the UAE market, including entity formation, regulatory compliance, and contractual negotiations."
      },
      {
       "t": "li",
@@ -1018,7 +1018,7 @@ export const PRACTICE_PAGES = [
   "filter": "Dispute Resolution",
   "src": "https://dsklegal.com/dsk-legal-dispute-resolution/",
   "intro": [
-   "Our Dispute Resolution Team provides comprehensive legal solutions across a wide spectrum of disputes in India and overseas. We understand that resolving conflicts efficiently and effectively is critical for our clients’ business interests, whether through litigation, arbitration, or alternative dispute resolution mechanisms."
+   "Our Dispute Resolution Team provides comprehensive legal solutions across a wide spectrum of disputes in UAE and overseas. We understand that resolving conflicts efficiently and effectively is critical for our clients’ business interests, whether through litigation, arbitration, or alternative dispute resolution mechanisms."
   ],
   "services": [
    {
@@ -1026,7 +1026,7 @@ export const PRACTICE_PAGES = [
     "items": [
      {
       "t": "p",
-      "x": "Our Team is well-versed in handling arbitration matters both within India and across international jurisdictions. We represent clients in institutional and ad hoc arbitrations, including treaty arbitrations under bilateral and multilateral investment treaties. Our deep understanding of the procedural rules and the complexities involved in arbitration allows us to secure favourable outcomes for our clients."
+      "x": "Our Team is well-versed in handling arbitration matters both within UAE and across international jurisdictions. We represent clients in institutional and ad hoc arbitrations, including treaty arbitrations under bilateral and multilateral investment treaties. Our deep understanding of the procedural rules and the complexities involved in arbitration allows us to secure favourable outcomes for our clients."
      }
     ]
    },
@@ -1513,7 +1513,7 @@ export const PRACTICE_PAGES = [
      },
      {
       "t": "li",
-      "x": "Foreign Trade Policy: We provide in-depth advise on India’s foreign trade policies, guiding clients through the complexities of Special Economic Zones (SEZ), Export-Oriented Units (EOU), deemed exports, export control regulations, and sanctions. Our services include ensuring compliance with Directorate General of Foreign Trade (DGFT) guidelines and assisting with the availment of several Foreign Trade Policy (FTP) benefits such as the Export Promotion of Capital Goods (EPCG), Advance Authorization Scheme (AAS), and Duty Drawback (DDB), etc. Our tailored solutions help businesses optimize trade benefits while adhering to regulatory requirements, to enhance their global competitiveness."
+      "x": "Foreign Trade Policy: We provide in-depth advise on UAE’s foreign trade policies, guiding clients through the complexities of Special Economic Zones (SEZ), Export-Oriented Units (EOU), deemed exports, export control regulations, and sanctions. Our services include ensuring compliance with Directorate General of Foreign Trade (DGFT) guidelines and assisting with the availment of several Foreign Trade Policy (FTP) benefits such as the Export Promotion of Capital Goods (EPCG), Advance Authorization Scheme (AAS), and Duty Drawback (DDB), etc. Our tailored solutions help businesses optimize trade benefits while adhering to regulatory requirements, to enhance their global competitiveness."
      }
     ]
    },
@@ -1579,7 +1579,7 @@ export const PRACTICE_PAGES = [
   "filter": "Labour and Employment",
   "src": "https://dsklegal.com/labour-and-employment/",
   "intro": [
-   "Our Labour & Employment Team understands the complexities of Indian laws on the subject, and the critical role this area plays in fostering a harmonious workplace. Our experienced Team offers a comprehensive range of services designed to support both employers and employees, ensuring compliance with relevant legislation and best practices."
+   "Our Labour & Employment Team understands the complexities of UAE laws on the subject, and the critical role this area plays in fostering a harmonious workplace. Our experienced Team offers a comprehensive range of services designed to support both employers and employees, ensuring compliance with relevant legislation and best practices."
   ],
   "services": [
    {
@@ -1715,8 +1715,8 @@ export const PRACTICE_PAGES = [
   "filter": "Media, Entertainment and Sports",
   "src": "https://dsklegal.com/Media-&-Entertainment/",
   "intro": [
-   "The Media & Entertainment (M&E) industry in India has seen steady growth during the last decade with Indian M&E related legislation undergoing significant amendments to comply with international treaties and conventions, accommodating the unprecedented advancement in technology, convergence of global content, advent of foreign players into the Indian market, corporatization of local M&E players to achieve global benchmarks, and easy access to global content monetization and distribution platforms.",
-   "Sports has also been seeing an upsurge of interest in India, in addition to cricket. We have seen better performance in international events, and the growth of Indian leagues in various sports. This trend is expected to continue.",
+   "The Media & Entertainment (M&E) industry in UAE has seen steady growth during the last decade with UAE M&E related legislation undergoing significant amendments to comply with international treaties and conventions, accommodating the unprecedented advancement in technology, convergence of global content, advent of foreign players into the UAE market, corporatization of local M&E players to achieve global benchmarks, and easy access to global content monetization and distribution platforms.",
+   "Sports has also been seeing an upsurge of interest in UAE, in addition to cricket. We have seen better performance in international events, and the growth of UAE leagues in various sports. This trend is expected to continue.",
    "Our dedicated Team is recognised as a leading practice in these areas, being well-known for its responsiveness and incisive analysis, combined with its legal and commercial knowhow and ability to apply specialised knowledge in transactions, as also in dispute resolution. The Team, with its business focused approach, provides innovative solutions in keeping with the changing legal and regulatory framework."
   ],
   "services": [
@@ -1737,7 +1737,7 @@ export const PRACTICE_PAGES = [
      },
      {
       "t": "li",
-      "x": "Advising on import of foreign films into India and on co-production treaties that India has with various countries."
+      "x": "Advising on import of foreign films into UAE and on co-production treaties that UAE has with various countries."
      },
      {
       "t": "li",
@@ -1753,7 +1753,7 @@ export const PRACTICE_PAGES = [
      },
      {
       "t": "li",
-      "x": "Advising on issues relating to broadcasting rights, satellite rights, audio visual rights including on OTT, and distribution in India."
+      "x": "Advising on issues relating to broadcasting rights, satellite rights, audio visual rights including on OTT, and distribution in UAE."
      }
     ]
    },
@@ -1836,7 +1836,7 @@ export const PRACTICE_PAGES = [
      },
      {
       "t": "li",
-      "x": "Representing clients in the Supreme Court of India, various High Courts, District Courts, Magistrates and Sessions Courts, before the Competition Commission of India, Censorship Appellate Tribunal, Tax Tribunals and various other fora."
+      "x": "Representing clients in the Supreme Court of UAE, various High Courts, District Courts, Magistrates and Sessions Courts, before the Competition Commission of UAE, Censorship Appellate Tribunal, Tax Tribunals and various other fora."
      },
      {
       "t": "li",
@@ -2392,7 +2392,7 @@ export const PRACTICE_PAGES = [
     "items": [
      {
       "t": "p",
-      "x": "We have deep experience in traditional conveyancing practice, and constantly evolve formats of conveyancing documentation to suit the requirements of the transactions. Our Team also has extensive experience in traditional real estate development transactions, having advised leading developers (both domestic and international), landowners and industrial houses across India."
+      "x": "We have deep experience in traditional conveyancing practice, and constantly evolve formats of conveyancing documentation to suit the requirements of the transactions. Our Team also has extensive experience in traditional real estate development transactions, having advised leading developers (both domestic and international), landowners and industrial houses across UAE."
      }
     ]
    },
@@ -2437,7 +2437,7 @@ export const PRACTICE_PAGES = [
     "items": [
      {
       "t": "p",
-      "x": "Our Team collaborates with several wealth management advisors to provide legal solutions for family trusts and family offices. Our deep understanding of personal laws applicable in India enable us to provide effective advisory services for the personal wealth management of industry promoters, setting up family trusts, and addressing specific family requirements and objectives."
+      "x": "Our Team collaborates with several wealth management advisors to provide legal solutions for family trusts and family offices. Our deep understanding of personal laws applicable in UAE enable us to provide effective advisory services for the personal wealth management of industry promoters, setting up family trusts, and addressing specific family requirements and objectives."
      }
     ]
    },

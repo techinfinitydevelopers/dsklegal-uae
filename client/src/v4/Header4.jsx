@@ -29,6 +29,7 @@ export default function Header4({ data }) {
     { id: 'practice', label: 'Practice Areas', single: true, tabs: [{ label: 'Practice Areas', cols: split(menu.practice.map((g) => [g.title, practiceHref(g.title)]), 3) }] },
     { id: 'sectors', label: 'Sectors & Industries', single: true, tabs: [{ label: 'Sectors & Industries', cols: split(menu.sectors.map((s) => [s, '/sectors']), 3) }] },
     { id: 'team', label: 'Our Team', href: '/people' },
+    { id: 'knowledge', label: 'Knowledge Centre', single: true, tabs: [{ label: 'Knowledge Centre', cols: [[['Monthly Newsletters', '/knowledge'], ['Practice Area Newsletters', '/knowledge'], ['Articles', '/knowledge']]] }] },
     { id: 'careers', label: 'Careers', href: '/careers' },
     { id: 'contact', label: 'Contact Us', href: '/contact' },
   ], [base, data, menu]); // eslint-disable-line react-hooks/exhaustive-deps

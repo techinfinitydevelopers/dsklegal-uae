@@ -2,7 +2,7 @@
 export const CATS = ['All', 'Corporate', 'Finance', 'Disputes', 'Regulatory', 'Advisory'];
 
 export const PRACTICE = {
-  'Banking & Finance': { cat: 'Finance', desc: 'Lending, structured finance and regulatory advice for banks, NBFCs, funds and borrowers across India and the UAE.' },
+  'Banking & Finance': { cat: 'Finance', desc: 'Lending, structured finance and regulatory advice for banks, NBFCs, funds and borrowers across the UAE' },
   'Competition & Antitrust': { cat: 'Regulatory', desc: 'Merger control, cartel and abuse-of-dominance matters, and compliance programmes before the CCI.' },
   'Corporate & Securities': { cat: 'Corporate', desc: 'M&A, private equity, capital markets and corporate restructuring for domestic and cross-border clients.' },
   'Crisis Management': { cat: 'Disputes', desc: 'Rapid-response counsel on investigations, regulatory action and reputational risk.' },

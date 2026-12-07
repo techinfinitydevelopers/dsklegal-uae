@@ -31,7 +31,7 @@ export const testimonialsAll = [
     "role": "Asia-Pacific"
   },
   {
-    "quote": "They have a practical approach to solutions and experience collected since the inception of competition laws in India.",
+    "quote": "They have a practical approach to solutions and experience collected since the inception of competition laws in UAE.",
     "who": "Legal500",
     "role": "Asia-Pacific"
   },
@@ -146,7 +146,7 @@ export const testimonialsAll = [
     "role": "Asia-Pacific"
   },
   {
-    "quote": "DSK are understanding of nuances which are prevalent in the Indian real estate market and provide solutions accordingly.",
+    "quote": "DSK are understanding of nuances which are prevalent in the UAE real estate market and provide solutions accordingly.",
     "who": "Chambers and Partners",
     "role": "Asia-Pacific"
   },
@@ -231,7 +231,7 @@ export const testimonialsAll = [
     "role": "Asia-Pacific"
   },
   {
-    "quote": "They understand the ever evolving regulatory environment related to fintech and financial innovations in India. They are able to guide the client to design or modify the product in line with the regulatory expectation and market expectations.",
+    "quote": "They understand the ever evolving regulatory environment related to fintech and financial innovations in UAE. They are able to guide the client to design or modify the product in line with the regulatory expectation and market expectations.",
     "who": "Legal500",
     "role": "Asia-Pacific"
   }

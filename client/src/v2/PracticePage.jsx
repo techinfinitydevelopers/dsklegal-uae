@@ -45,7 +45,7 @@ function Index() {
       <PageHero
         crumbs={[['Practice areas']]}
         parts={[{ text: 'Practice' }, { text: 'Areas', as: 'em' }]}
-        lede="Comprehensive legal expertise designed to guide multinational corporations, financial institutions, private funds, and enterprises across India and the UAE."
+        lede="Comprehensive legal expertise designed to guide multinational corporations, financial institutions, private funds, and enterprises across the UAE"
       />
       <section className="x-sec">
         <div className="container">

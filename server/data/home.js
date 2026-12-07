@@ -10,7 +10,7 @@ export const home = {
     title: 'Clarity in Complexity.',
     accent: 'Confidence',
     titleTail: 'in Every Strategic Decision.',
-    body: 'Founded in 2001 in India and expanding to the UAE in 2025, DSK Legal delivers pragmatic, value-oriented legal advice across complex multi-jurisdictional landscapes. With 300+ fee-earners and 74 partners, we bring singular focus to high-stakes mandates.',
+    body: 'Founded in 2001 and expanding to the UAE in 2025, DSK Legal delivers pragmatic, value-oriented legal advice across complex multi-jurisdictional landscapes. With 300+ fee-earners and 74 partners, we bring singular focus to high-stakes mandates.',
     stats: [
       { value: '2001', label: 'Established' },
       { value: '300+', label: 'Fee-earners' },
@@ -29,7 +29,7 @@ export const home = {
     accent: 'solution oriented',
     titleTail: 'and globally minded lawyers.',
     paras: [
-      'DSK Legal was set up in 2001 in India and in 2025 in the UAE, and has since established an excellent full-service law firm with a strong focus on integrity and value-based proactive, pragmatic, and innovative legal advice and inform. Our clients effectively tackle the complex legal and regulatory regimes of India.',
+      'DSK Legal was set up in 2001 and in 2025 in the UAE, and has since established an excellent full-service law firm with a strong focus on integrity and value-based proactive, pragmatic, and innovative legal advice and inform. Our clients effectively tackle the complex legal and regulatory regimes of UAE.',
       'With offices in Dubai and Abu Dhabi, DSK Legal has grown rapidly on the strength of our multi-disciplinary team with over 300 fee-earners, including 74 partners and associate partners.',
     ],
     link: 'Explore our nationwide presence',
@@ -79,7 +79,7 @@ export const home = {
     title: 'Knowledge Centre',
     sub: 'Timely regulatory analyses, case studies, updates, and knowledge briefings authored by DSK Legal practitioners.',
     cards: [
-      { tag: 'Periodic Publication', title: 'Monthly Newsletters', text: 'Complete month-by-month digest covering legislative amendments, judicial pronouncements of the Supreme Court of India, related statutory changes.', cta: 'Read latest newsletters' },
+      { tag: 'Periodic Publication', title: 'Monthly Newsletters', text: 'Complete month-by-month digest covering legislative amendments, judicial pronouncements of the Supreme Court of UAE, related statutory changes.', cta: 'Read latest newsletters' },
       { tag: 'Specialised Briefings', title: 'Practice Area Newsletters', text: 'Domain-specific advisories across Banking, Competition, Corporate M&A, Renewable Energy, and Real Estate and more.', cta: 'See practice-area archive' },
     ],
   },
@@ -94,12 +94,12 @@ export const home = {
   },
   footer: {
     offices: ['Dubai', 'Abu Dhabi'],
-    firm: ['Home', 'Our Team', 'Contact', 'Contact Us', 'Careers', 'FAQs'],
+    firm: ['Home', 'Our Team', 'Awards & Recognition', 'Contact', 'Contact Us', 'Careers', 'FAQs'],
     mailing: 'Receive monthly knowledge insights, legal briefings and firm updates directly to your inbox.',
     person: { name: 'Hariharan SK', role: 'Founder, Corporate & M&A Partner' },
     social: { linkedin: 'https://www.linkedin.com/company/dsk-legal/', instagram: 'https://www.instagram.com/dsklegal/' }, // the firm's own links, as published on dsklegal.com
     promo: { image: '/img/footer-announcement.png', href: 'https://www.linkedin.com/posts/mukundraate-shreyamehta-dsklegal-share-7500094543376314368-m0ec/', alt: 'DSK Legal welcomes its new Partner, Mr. S.V. Giridhar. Read the announcement on LinkedIn.' },
-    disclaimer: 'The bodies below are the full independence not affiliated with DSK Legal; any representation made would be solely on behalf of the Consult of India regulations.',
+    disclaimer: 'The bodies below are the full independence not affiliated with DSK Legal; any representation made would be solely on behalf of the Consult of UAE regulations.',
     copyright: '© 2026 DSK Legal. All rights reserved.',
   },
 };
