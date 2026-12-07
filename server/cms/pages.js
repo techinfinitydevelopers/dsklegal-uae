@@ -20,7 +20,7 @@ export const REGISTRY = [
   { id: 'faq', path: '/faq', name: 'FAQs', metaTitle: 'FAQs — DSK Legal', metaDescription: 'Answers to frequently asked questions about DSK Legal.', heading: 'Frequently asked *questions*', lede: 'Answers to common questions about our firm and how we work.' },
   { id: 'privacy', path: '/privacy-policy', name: 'Privacy Policy', metaTitle: 'Privacy Policy — DSK Legal', metaDescription: 'How DSK Legal collects, uses and protects personal information shared through this website.' },
   { id: 'terms', path: '/terms-of-use', name: 'Terms of Use', metaTitle: 'Terms of Use — DSK Legal', metaDescription: 'Terms governing the use of the DSK Legal website.' },
-  { id: 'disclaimer', path: '/disclaimer', name: 'Disclaimer', metaTitle: 'Disclaimer — DSK Legal', metaDescription: 'Bar Council of UAE disclaimer for users of the DSK Legal website.' },
+  { id: 'disclaimer', path: '/disclaimer', name: 'Disclaimer', metaTitle: 'Disclaimer — DSK Legal', metaDescription: 'Disclaimer for users of the DSK Legal website.' },
   { id: 'emaildisclaimer', path: '/email-disclaimer', name: 'Email Disclaimer', metaTitle: 'Email Disclaimer — DSK Legal', metaDescription: 'Confidentiality notice for communications from DSK Legal.' },
 ];
 
@@ -62,7 +62,7 @@ export async function seoFor(pathname) {
     if (post) return { ...base, title: `${post.title} — ${st.siteName}`, description: plain(post.summary || post.excerpt, 200) || st.defaultDescription };
   } else if ((m = p.match(/^\/people\/([^/]+)$/))) {
     const x = (await collection('people')).find((y) => y.slug === m[1]);
-    if (x) return { ...base, title: `${x.name} — Our People — ${st.siteName}`, description: plain(x.bio?.[0], 200) || `${x.name}, ${x.level}, ${x.office}.`, ogImage: x.photo || base.ogImage };
+    if (x) return { ...base, title: `${x.name} — Leadership — ${st.siteName}`, description: plain(x.bio?.[0], 200) || `${x.name}, ${x.level}, ${x.office}.`, ogImage: x.photo || base.ogImage };
   } else if ((m = p.match(/^\/offices\/([^/]+)$/))) {
     const o = OFFICES.find((x) => x.slug === m[1]);
     if (o) return { ...base, title: `${o.title} — ${st.siteName}`, description: `DSK Legal ${o.title}: ${o.address.join(' ')} Phone ${o.phone}, email ${o.email}.` };

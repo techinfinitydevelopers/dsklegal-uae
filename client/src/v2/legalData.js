@@ -65,7 +65,7 @@ export const LEGAL = {
     blocks: [
       { t: 'p', h: 'By using the DSK Legal website (www.dsklegal.com) you agree to these terms. If you do not agree, please do not use the website.' },
       { t: 'h3', h: 'No legal advice, no solicitation' },
-      { t: 'p', h: 'The content is for general information only. It is not legal advice, and using the website or contacting us through it does not create an attorney-client relationship. In line with Bar Council of UAE rules, nothing here is advertising or solicitation. See our <a href="/disclaimer">Disclaimer</a>.' },
+      { t: 'p', h: 'The content is for general information only. It is not legal advice, and using the website or contacting us through it does not create an attorney-client relationship. Nothing here is advertising or solicitation.' },
       { t: 'h3', h: 'Intellectual property' },
       { t: 'p', h: 'All content on this website is the property of DSK Legal. You may view and print it for personal, non-commercial use; any other use, reproduction or distribution needs our written permission.' },
       { t: 'h3', h: 'Your submissions' },
