@@ -622,10 +622,6 @@ export const CHAT_QA = [
   "a": "DSK Legal is a full-service law firm that expanded to the UAE in 2025. It has offices in Dubai and Abu Dhabi and advises domestic and international clients across corporate, transactional, regulatory, advisory and dispute resolution matters."
  },
  {
-  "q": "Does DSK Legal have offices in India?",
-  "a": "This website covers DSK Legal's UAE offices. For the firm's India offices, please visit dsklegal.com."
- },
- {
   "q": "Does DSK Legal offer internships?",
   "a": "Yes. You can apply for an internship through the application form on the Careers page."
  },

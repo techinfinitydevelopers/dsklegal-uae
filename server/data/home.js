@@ -30,11 +30,11 @@ export const home = {
     titleTail: 'and globally minded lawyers.',
     paras: [
       'DSK Legal was set up in 2001 and in 2025 in the UAE, and has since established an excellent full-service law firm with a strong focus on integrity and value-based proactive, pragmatic, and innovative legal advice and inform. Our clients effectively tackle the complex legal and regulatory regimes of UAE.',
-      'With offices in Dubai and Abu Dhabi, DSK Legal has grown rapidly on the strength of our multi-disciplinary team with over 300 fee-earners, including 74 partners and associate partners.',
+      'With offices in Dubai, Abu Dhabi, Mumbai, Delhi, Bengaluru, Chennai and Pune, DSK Legal has grown rapidly on the strength of our multi-disciplinary team with over 300 fee-earners, including 74 partners and associate partners.',
     ],
     link: 'Explore our nationwide presence',
     imgCaption: 'National Footprint & Global Reach',
-    imgNote: 'Offices in Dubai and Abu Dhabi',
+    imgNote: 'Offices in 7 premier hubs',
   },
   recognition: {
     eyebrow: 'Recent Recognitions',
@@ -86,14 +86,19 @@ export const home = {
   offices: {
     eyebrow: 'Strategic Locations',
     title: 'Our Offices',
-    sub: 'Offices strategically located across key commercial and regulatory centres in the UAE.',
+    sub: 'Offices strategically located across key commercial and regulatory centres in the UAE and India.',
     cities: [
       { img: 'office-6.jpg', city: 'Dubai', note: '+971 50 450 4026' },
       { img: 'office-7.jpg', city: 'Abu Dhabi', note: '+971 50 450 4026' },
+      { img: 'office-1.jpg', city: 'Mumbai', note: '+91-22-6658-8000' },
+      { img: 'office-2.jpg', city: 'New Delhi', note: '+91-11-4661-6666' },
+      { img: 'office-3.jpg', city: 'Bengaluru', note: '+91-80-6954-8770' },
+      { img: 'office-4.jpg', city: 'Pune', note: '020-44230233' },
+      { img: 'office-5.jpg', city: 'Chennai', note: '044-4793 0801' },
     ],
   },
   footer: {
-    offices: ['Dubai', 'Abu Dhabi'],
+    offices: ['Abu Dhabi', 'Dubai', 'Mumbai Office', 'Mumbai - Litigation Office', 'New Delhi Office', 'Bengaluru Office', 'Chennai', 'Pune Office'],
     firm: ['Home', 'Our Team', 'Awards & Recognition', 'Contact', 'Contact Us', 'Careers', 'FAQs'],
     mailing: 'Receive monthly knowledge insights, legal briefings and firm updates directly to your inbox.',
     person: { name: 'Hariharan SK', role: 'Founder, Corporate & M&A Partner' },

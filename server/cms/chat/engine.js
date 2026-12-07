@@ -112,13 +112,9 @@ export async function answer(message, cfg = {}) {
   if (named && !/\b(contact|phone|email|call|reach)\b/i.test(q)) {
     return { reply: best(named.text, [], 3, 520), links: [{ title: named.title, url: named.url }], suggestions: [], found: true, kind: 'person', matched: named.title };
   }
-  // 1b) India questions: this is the UAE site
-  if (/\b(india|indian|mumbai|delhi|bengaluru|bangalore|pune|chennai)\b/i.test(q) && /\b(office|offices|address|located|location|phone|contact|where)\b/i.test(q)) {
-    return { reply: `This website covers DSK Legal’s UAE offices (Dubai and Abu Dhabi). For our India offices, please visit dsklegal.com. You can also email ${st.contactEmail}.`, links: [{ title: 'dsklegal.com (India)', url: 'https://dsklegal.com' }, contactLink], suggestions: [], found: true, kind: 'contact', matched: 'India offices' };
-  }
   // 2) offices, phone numbers, e-mail
   const cc = chunks.find((c) => c.kind === 'contact');
-  if (cc && /\b(phone|telephone|call|e-?mail|address|office|offices|location|located|reach|contact|dubai|abu dhabi)\b/i.test(q) && !/\b(lawyer|partner|team member|practice|sector|career|job|intern)/i.test(q)) {
+  if (cc && /\b(phone|telephone|call|e-?mail|address|office|offices|location|located|reach|contact|dubai|abu dhabi|mumbai|delhi|bengaluru|bangalore|pune|chennai|uae|india)\b/i.test(q) && !/\b(lawyer|partner|team member|practice|sector|career|job|intern)/i.test(q)) {
     const city = cc.cities.find((c) => qw.includes(c.city.toLowerCase().split(' ').pop()) || q.toLowerCase().includes(c.city.toLowerCase()) || (/bangalore/.test(q.toLowerCase()) && c.city === 'Bengaluru') || (/delhi/.test(q.toLowerCase()) && c.city === 'New Delhi') || (/uae/.test(q.toLowerCase()) && /dubai|abu/i.test(c.city)));
     const off = city && chunks.find((c) => c.kind === 'office' && c.office.city === city.city);
     if (off && /\b(address|where|located|location|reach|find|directions?)\b/i.test(q)) return { reply: off.text, links: [{ title: off.office.title, url: off.url }, { title: 'Contact us', url: '/contact' }], suggestions: [], found: true, kind: 'office', matched: off.title };

@@ -92,7 +92,6 @@ export async function getChunks() {
   // UAE facts the bot can state (offices come from officeData; add more via Dashboard -> Chatbot -> Knowledge base).
   const o1 = OFFICES[0], o2 = OFFICES[1];
   add('uae', 'DSK Legal in the UAE', `DSK Legal expanded to the UAE in 2025 and has offices in ${o1.city} and ${o2.city}. The ${o1.city} office is at ${o1.address.join(' ')} The ${o2.city} office is at ${o2.address.join(' ')} Phone: ${o1.phone}. Email: ${o1.email}.`, '/contact', { full: true, boost: 1.8 });
-  add('uae', 'India offices', 'This website covers the UAE offices of DSK Legal. The firm was founded in India in 2001; for the India offices please visit dsklegal.com.', 'https://dsklegal.com', { full: true, boost: 1.5 });
   add('uae', 'Working hours and enquiries', 'For a new enquiry, use the Contact page or email the team; a lawyer will respond. The chat assistant shares website information only and does not give legal advice.', '/contact', { full: true });
   for (const x of CHAT_QA) add('kb', x.q, `${x.q} ${x.a}`, '', { boost: 1.8, answer: x.a, extraLinks: [/careers page|internship|open positions|job/i.test(`${x.q} ${x.a}`) ? { title: 'Careers', url: '/careers' } : { title: 'Contact us now', url: '/contact' }] });
   // knowledge posts are India-specific legal updates, so they are not part of the UAE bot until UAE articles are published
