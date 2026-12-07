@@ -14,6 +14,9 @@ const DEFAULT_FORM = {
   success: 'Thank you — your message has been received. We will get back to you shortly.',
 };
 const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+const NAME_OK = /^[\p{L}\p{M}][\p{L}\p{M}\s.'’-]*$/u; // letters, spaces, . ' - only (no digits)
+const isName = (x) => x.type === 'text' && (x.id === 'name' || /^(full |first |last )?name$/i.test(x.label || ''));
+const clean = (x, v) => (isName(x) ? v.replace(/[^\p{L}\p{M}\s.'’-]/gu, '') : x.type === 'tel' ? v.replace(/[^\d\s()+-]/g, '') : v);
 const visible = (f, v) => !f.showIf || (f.showIf.any ? !!v[f.showIf.id] : v[f.showIf.id] === f.showIf.eq);
 
 /** The Contact form (fields come from Admin → Forms → Contact form). `topic` is sent with the message; `prefill` also writes it into the message box. */
@@ -23,13 +26,14 @@ export default function ContactForm({ topic = '', prefill = true, columns = 1 })
   const [f, setF] = useState(() => Object.fromEntries(fields.map((x) => [x.id, x.id === 'message' && topic && prefill ? `I’d like to discuss: ${topic}\n\n` : ''])));
   const [sent, setSent] = useState(false);
   const [err, setErr] = useState({});
-  const set = (k) => (e) => setF((s) => ({ ...s, [k]: e.target.value }));
+  const set = (k) => (e) => { const x = fields.find((y) => y.id === k); setF((s) => ({ ...s, [k]: x ? clean(x, e.target.value) : e.target.value })); };
   const check = () => {
     const e = {};
     for (const x of fields) {
       if (!visible(x, f)) continue;
       const val = String(f[x.id] ?? '').trim();
       if (!val) { if (x.required) e[x.id] = 'Required'; continue; }
+      if (isName(x) && !NAME_OK.test(val)) e[x.id] = 'Name can contain letters only';
       if (x.type === 'email' && !EMAIL_RE.test(val)) e[x.id] = 'Enter a valid email address';
       if (x.type === 'tel' && (x.format === '10' ? !/^\d{10}$/.test(val) : !/^[+\d][\d\s()-]{4,24}$/.test(val))) e[x.id] = 'Enter a valid phone number';
       if (x.type === 'number' && (Number.isNaN(Number(val)) || (x.min != null && Number(val) < x.min) || (x.max != null && Number(val) > x.max))) e[x.id] = 'Enter a valid number';

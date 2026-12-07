@@ -137,6 +137,7 @@ export function readSubmission(type, values, hasFile) {
     if (f.type === 'file') { cvField.f = f; if (f.required && !hasFile) return { error: `Please attach: ${label}` }; continue; }
     const val = str(Array.isArray(v[f.id]) ? v[f.id].join(', ') : v[f.id], f.type === 'textarea' ? 4000 : 400);
     if (!val) { if (f.required) return { error: `Please fill in: ${label}` }; continue; }
+    if (f.type === 'text' && (f.id === 'name' || /^(full |first |last )?name$/i.test(label)) && !/^[\p{L}\p{M}][\p{L}\p{M}\s.'’-]*$/u.test(val)) return { error: `${label} can contain letters only` };
     if (f.type === 'email' && !EMAIL.test(val)) return { error: `Enter a valid email address for: ${label}` };
     if (f.type === 'tel') {
       if (f.format === '10' ? !/^\d{10}$/.test(val) : !/^[+\d][\d\s()-]{4,24}$/.test(val)) return { error: `Enter a valid phone number for: ${label}` };
