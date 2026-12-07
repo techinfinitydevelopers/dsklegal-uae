@@ -30,6 +30,7 @@ export default function Header4({ data }) {
     { id: 'knowledge', label: 'Knowledge Centre', href: '/knowledge' },
     { id: 'team', label: 'Leadership', href: '/people' },
     { id: 'careers', label: 'Careers', href: '/careers' },
+    { id: 'contact', label: 'Contact Us', href: '/contact' },
   ], [base, data, menu]); // eslint-disable-line react-hooks/exhaustive-deps
 
   // Order, labels, visibility and extra links set in the dashboard (Menu tab); without a saved menu the built-in one is used.
