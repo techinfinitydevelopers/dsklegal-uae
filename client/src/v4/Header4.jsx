@@ -1,6 +1,7 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { Flag } from '../v2/Flags.jsx';
 import { practiceHref, serviceHref } from '../v2/practiceLinks.js';
+import { lang, setLang, tr } from '../i18n/index.js';
 
 /*
  * v4 header modelled on deloitte.com (in DSK brand colours): a fixed 48px bar (logo, four top-level items with chevrons,
@@ -10,6 +11,10 @@ import { practiceHref, serviceHref } from '../v2/practiceLinks.js';
  */
 
 const Chev = () => <i className="dl-chev" aria-hidden="true" />;
+const LANGS = [['ar', 'العربية'], ['en', 'English']];
+const IconGlobe = () => (
+  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" aria-hidden="true"><circle cx="12" cy="12" r="9" /><path d="M3 12h18M12 3c2.6 2.7 3.9 5.7 3.9 9s-1.3 6.3-3.9 9c-2.6-2.7-3.9-5.7-3.9-9S9.4 5.7 12 3z" /></svg>
+);
 const IconSearch = () => (
   <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" /><path d="m15.5 15.5 5 5" /></svg>
 );
@@ -84,7 +89,7 @@ export default function Header4({ data }) {
       ...menu.practice.flatMap((g) => [[g.title, 'Practice area', practiceHref(g.title)], ...g.items.map((i) => [i, g.title, serviceHref(g.title, i)])]),
       ...menu.sectors.map((s) => [s, 'Sector', '/sectors']),
     ];
-    return pool.filter(([n]) => n.toLowerCase().includes(t)).slice(0, 8);
+    return pool.filter(([n]) => `${n} ${tr(n)}`.toLowerCase().includes(t)).slice(0, 8);
   }, [q, menu]);
 
   const cur = NAV.find((n) => n.id === drop && n.tabs);
@@ -110,6 +115,16 @@ export default function Header4({ data }) {
           <button className={`dl-search-btn${drop === 'search' ? ' on' : ''}`} aria-expanded={drop === 'search'} onClick={() => toggle('search')}>
             <IconSearch /><span>Search</span>
           </button>
+          <div className="dl-locale dl-lang" translate="no">
+            <button className={drop === 'lang' ? 'on' : ''} aria-haspopup="listbox" aria-expanded={drop === 'lang'} aria-label="Language" onClick={() => toggle('lang')}>
+              <IconGlobe /><span>{lang === 'ar' ? 'العربية' : 'English'}</span><Chev />
+            </button>
+            <ul className={drop === 'lang' ? 'open' : ''} role="listbox">
+              {LANGS.map(([code, name]) => (
+                <li key={code}><a href="#" lang={code} className={code === lang ? 'sel' : ''} onClick={(e) => { e.preventDefault(); if (code === lang) closeAll(); else setLang(code); }}>{name}</a></li>
+              ))}
+            </ul>
+          </div>
           <div className="dl-locale">
             <button className={drop === 'locale' ? 'on' : ''} aria-haspopup="listbox" aria-expanded={drop === 'locale'} onClick={() => toggle('locale')}>
               <Flag country={country} size={18} /><span>{country === 'India' ? 'IN' : 'AE'}</span><Chev />
@@ -197,6 +212,7 @@ export default function Header4({ data }) {
           );
         })()}
         <div className="dl-m-foot">
+          {LANGS.filter(([c]) => c !== lang).map(([code, name]) => <a key={code} href="#" lang={code} translate="no" onClick={(e) => { e.preventDefault(); setLang(code); }}>{name}</a>)}
           {countries.map((c) => <a key={c.label} href={c.href}><Flag country={c.label} size={18} />{c.label}</a>)}
           <a href={`mailto:${data.email}`}>{data.email}</a>
         </div>

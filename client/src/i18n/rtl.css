@@ -1,0 +1,10 @@
+/* Arabic / right-to-left. Flex and grid layouts mirror by themselves once <html dir="rtl">; this file covers fonts, spacing and the few left/right rules. */
+html[lang="ar"] { --serif: 'Amiri', 'IrisUPC', Georgia, serif; --sans: 'Cairo', 'TheSans', system-ui, sans-serif; }
+html[lang="ar"] body, html[lang="ar"] button, html[lang="ar"] input, html[lang="ar"] select, html[lang="ar"] textarea { font-family: var(--sans); }
+/* Arabic letters join: no letter-spacing, no upper-casing */
+html[lang="ar"] *, html[lang="ar"] *::before, html[lang="ar"] *::after { letter-spacing: normal !important; text-transform: none !important; }
+html[lang="ar"] h1, html[lang="ar"] h2, html[lang="ar"] h3, html[lang="ar"] h4 { line-height: 1.35; }
+/* phone numbers and e-mail addresses stay left-to-right inside Arabic text */
+html[dir="rtl"] a[href^="tel:"], html[dir="rtl"] a[href^="mailto:"] { direction: ltr; unicode-bidi: isolate; display: inline-block; }
+/* arrows point the other way */
+html[dir="rtl"] .x-btn b, html[dir="rtl"] .dg-yes b { display: inline-block; transform: scaleX(-1); }

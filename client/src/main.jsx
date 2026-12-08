@@ -9,6 +9,8 @@ import BackToTop from './components/BackToTop.jsx';
 import ChatWidget from './components/ChatWidget.jsx';
 import './v2/v2.css'; // scoped to .v2 / x- / xh- classes, so safe to ship with v1
 import './v4/v4.css'; // Deloitte-style header (v4 only, scoped to .dl classes)
+import './i18n/rtl.css'; // right-to-left adjustments, all scoped to html[dir="rtl"]
+import { initI18n } from './i18n/index.js';
 
 // v4 ("Deloitte nav design") is the site: / → home, /awards → awards page, /about, /practice(/:slug), /sectors, /knowledge, /careers, /contact → inner pages, /people(/:slug) → team directory.
 // Earlier drafts (v1 classic, v2, v3 ribbon intro) live in src/draft and are deliberately not routed or bundled; their old URLs (/v2, /v3, /v4/…) redirect to the matching live page.
@@ -34,7 +36,8 @@ const applyCms = () => (cmsReady ||= (async () => {
     swap(pe.PEOPLE, c.people); swap(pr.PRACTICE_PAGES, c.practice); swap(kn.KNOWLEDGE, c.knowledge); swap(ar.ARTICLES, c.articles);
   } catch { /* keep built-in content */ }
 })());
-const lazy = (load) => React.lazy(async () => { await applyCms(); return load(); });
+const i18nReady = initI18n(); // Arabic (default) / English: loads the dictionary and starts translating the page
+const lazy = (load) => React.lazy(async () => { await i18nReady; await applyCms(); return load(); });
 const AppHome = lazy(() => import('./v4/App4.jsx'));
 const AppAbout = lazy(() => import('./v2/AboutPage.jsx'));
 const AppPractice = lazy(() => import('./v2/PracticePage.jsx'));
@@ -53,7 +56,7 @@ const PAGES = { '/about': AppAbout, '/sectors': AppSectors, '/knowledge': AppKno
 const App = path === '/admin' ? AppAdmin : isCustom ? AppCustom : PAGES[path] || (path.startsWith('/people') ? AppPeople : path.startsWith('/knowledge/') ? AppArticle : path.startsWith('/practice') ? AppPractice : stripped === '' || stripped === '/' ? AppHome : AppNotFound);
 if (!document.title) document.title = 'DSK Legal';
 
-createRoot(document.getElementById('root')).render(
+i18nReady.then(() => createRoot(document.getElementById('root')).render(
   <>
     <React.Suspense fallback={<Loader />}>
       <App />
@@ -63,4 +66,4 @@ createRoot(document.getElementById('root')).render(
     {path !== '/admin' && <PrivacyNotice />}
     {(stripped === '' || stripped === '/') && <DisclaimerGate />}
   </>
-);
+));

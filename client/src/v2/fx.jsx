@@ -1,4 +1,5 @@
 import { useRef } from 'react';
+import { tr } from '../i18n/index.js';
 
 /** Card with a cursor-following radial glow (React Bits SpotlightCard style). */
 export function Spotlight({ as: Tag = 'div', className = '', children, ...rest }) {
@@ -54,7 +55,7 @@ export function SplitWords({ parts, delay = 0 }) {
   return (
     <>
       {parts.flatMap(({ text, accent }) =>
-        text.split(' ').map((w) => (
+        tr(text).split(' ').map((w) => (
           <span key={i}>
             <span className="x-w">
               <span className={accent ? 'x-shiny' : ''} style={{ animationDelay: `${delay + i++ * 70}ms` }}>

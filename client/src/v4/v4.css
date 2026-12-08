@@ -23,6 +23,7 @@
 .dl-tools > button:hover, .dl-tools > a:hover, .dl-locale > button:hover, .dl-tools .on { color: var(--dl-hi); }
 .dl-search-btn.on, .dl-locale > button.on { color: var(--dl-acc); }
 .dl-locale { position: relative; }
+@media (max-width: 1199px) { .dl-tools .dl-lang { display: block; } }
 .dl-locale > button .dl-chev { margin-left: 0; }
 .dl-locale ul { position: absolute; right: 0; top: calc(100% + 13px); min-width: 160px; margin: 0; padding: 8px 0; list-style: none; background: var(--dl-panel); border-top: 2px solid var(--dl-acc); box-shadow: 0 16px 30px rgba(41,41,41,.12); opacity: 0; visibility: hidden; transform: translateY(-6px); transition: opacity .2s, transform .2s, visibility .2s; }
 .dl-locale ul.open { opacity: 1; visibility: visible; transform: none; }

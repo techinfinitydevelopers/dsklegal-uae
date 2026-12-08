@@ -2,6 +2,7 @@ import { Fragment } from 'react';
 import gsap from 'gsap';
 import { useGSAP } from '@gsap/react';
 import { useInView } from '../hooks.jsx';
+import { isAr, tr } from '../i18n/index.js';
 
 gsap.registerPlugin(useGSAP);
 
@@ -16,8 +17,8 @@ const isStatic = () => window.location.pathname.replace(/\/$/, '') !== '';
  * parts: [{ text, className?, as? }]  — lets a heading mix plain text with an accent (<em>, gradient…).
  */
 export function Typewriter({ as: Tag = 'h2', parts, text, className = '', delay = 0, threshold = 0.6, active, preset = 0 }) {
-  const STATIC = isStatic();
-  const segs = parts || [{ text }];
+  const STATIC = isStatic() || isAr; // Arabic is shown whole: letters must stay joined, so no per-character typing
+  const segs = (parts || [{ text }]).map((p) => ({ ...p, text: tr(p.text) }));
   const full = segs.map((p) => p.text).join(' ');
   const [ref, inView] = useInView(threshold);
   // `active` (optional) lets a parent drive the start/reset, e.g. from scroll progress; otherwise start when in view.
@@ -65,7 +66,7 @@ export function Typewriter({ as: Tag = 'h2', parts, text, className = '', delay 
               {words.map((w, wi) => (
                 <Fragment key={wi}>
                   <span className="tw-w" aria-hidden="true">
-                    {[...w].map((ch, ci) => <span className={STATIC ? 'tw-c on' : 'tw-c'} key={ci}>{ch}</span>)}
+                    {isAr ? w : [...w].map((ch, ci) => <span className={STATIC ? 'tw-c on' : 'tw-c'} key={ci}>{ch}</span>)}
                   </span>
                   {wi < words.length - 1 && ' '}
                 </Fragment>
