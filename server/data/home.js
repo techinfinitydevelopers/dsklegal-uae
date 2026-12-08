@@ -29,8 +29,8 @@ export const home = {
     accent: 'solution oriented',
     titleTail: 'and globally minded lawyers',
     paras: [
-      'DSK Legal was set up in 2001 in India and in 2025 in the UAE, and has since established an excellent reputation for its integrity and value-based proactive, pragmatic and innovative legal advice and its ability to help clients effectively traverse the complex legal and regulatory regime in India.',
-      'With offices in Mumbai, Delhi, Bengaluru and Pune, DSK Legal has grown rapidly on the strength of its expertise to a multi-disciplinary team with over 300 fee-earners, including 66 partners and associate partners, as also experienced consultants. We are modern and inclusive in our outlook, and have a solution oriented approach.',
+      'Founded in 2001, DSK Legal has grown into a 300+ lawyer firm with offices in Mumbai, New Delhi, Bengaluru, Pune, and now the UAE. We are consistently recognized by leading global directories such as Chambers & Partners, Legal 500, and IFLR1000 for our quality of service and client-focused approach.',
+      'Our presence in the UAE strengthens our ability to serve as a strategic bridge between India and the Middle East–Africa region. We work with businesses, regulators, and institutions to provide pragmatic legal solutions that are aligned with commercial realities.',
     ],
     link: 'Read More',
     imgCaption: 'Dubai · Abu Dhabi',
