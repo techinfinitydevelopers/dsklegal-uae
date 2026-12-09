@@ -3,6 +3,8 @@
 import { getChunks } from './kb.js';
 import { menu } from '../../data/menu.js';
 import { getSettings } from '../settings.js';
+import { CHAT_QA } from '../../data/chatQA.js';
+const qKey = (t) => String(t).toLowerCase().replace(/&/g, 'and').replace(/[^a-z0-9 ]/g, ' ').replace(/\s+/g, ' ').trim();
 
 const STOP = new Set('a an the and or of to in on for with at by from is are was were be been am do does did can could would should will shall may might i you he she it we they me my our your their this that these those what which who whom whose how when where why please tell about give show need want know like find any some there here as if so than then also just not no yes into over under between more most very much many own get got have has had having let us today now currently current presence number information info details regarding available offer offers offering provide provides handle handles'.split(' '));
 const SYN = {
@@ -102,6 +104,9 @@ export async function answer(message, cfg = {}) {
   if (INTENT.greet.test(q) && q.length < 40) return { reply: cfg.welcome || 'Hello! How can I help you?', links: [], suggestions, found: true, kind: 'greet' };
   if (INTENT.thanks.test(q) && q.length < 40) return { reply: 'You’re welcome! Is there anything else I can help you with?', links: [], suggestions, found: true, kind: 'thanks' };
   if (INTENT.bye.test(q) && q.length < 40) return { reply: 'Thank you for visiting DSK Legal. Have a good day!', links: [], suggestions: [], found: true, kind: 'bye' };
+  // exact sheet question (e.g. a suggestion chip or a pasted question) -> the sheet's own answer
+  const exact = CHAT_QA.find((x) => qKey(x.q) === qKey(q));
+  if (exact) return { reply: exact.a, links: [/careers page|internship|open positions|job/i.test(`${exact.q} ${exact.a}`) ? { title: 'Careers', url: '/careers' } : contactLink], suggestions: [], found: true, kind: 'qa', matched: exact.q };
   if (INTENT.advice.test(q)) {
     return { reply: `I can’t give legal advice or discuss the details of a specific matter in this chat. Our team will be glad to help: write to ${st.contactEmail} or use the Contact page, and a lawyer will get back to you.`, links: [contactLink], suggestions: ['Our practice areas', 'Contact details'], found: true, kind: 'advice' };
   }
@@ -114,7 +119,7 @@ export async function answer(message, cfg = {}) {
   }
   // 2) offices, phone numbers, e-mail
   const cc = chunks.find((c) => c.kind === 'contact');
-  if (cc && /\b(phone|telephone|call|e-?mail|address|office|offices|location|located|reach|contact|dubai|abu dhabi|mumbai|delhi|bengaluru|bangalore|pune|chennai|uae|india)\b/i.test(q) && !/\b(lawyer|partner|team member|practice|sector|career|job|intern)/i.test(q)) {
+  if (cc && /\b(phone|telephone|call|e-?mail|address|office|offices|location|located|reach|contact|dubai|abu dhabi|mumbai|delhi|bengaluru|bangalore|pune|chennai|uae|india)\b/i.test(q) && !/\b(who|handles?|assist|advis[ae]|help|lawyer|partner|team member|practice|sector|career|job|intern)/i.test(q)) {
     const city = cc.cities.find((c) => qw.includes(c.city.toLowerCase().split(' ').pop()) || q.toLowerCase().includes(c.city.toLowerCase()) || (/bangalore/.test(q.toLowerCase()) && c.city === 'Bengaluru') || (/delhi/.test(q.toLowerCase()) && c.city === 'New Delhi') || (/uae/.test(q.toLowerCase()) && /dubai|abu/i.test(c.city)));
     const off = city && chunks.find((c) => c.kind === 'office' && c.office.city === city.city);
     if (off && /\b(address|where|located|location|reach|find|directions?)\b/i.test(q)) return { reply: off.text, links: [{ title: off.office.title, url: off.url }, { title: 'Contact us', url: '/contact' }], suggestions: [], found: true, kind: 'office', matched: off.title };

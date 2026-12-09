@@ -451,3 +451,8 @@ admin.css: `.ad-nav { width: max-content; min-width: 230px; max-width: 320px }`,
 - Disclaimer popup (DisclaimerGate) fully translated: 3 paragraphs, checkbox labels, Allow/Decline, hint, decline message (ar.json). Verified in browser, no English left.
 - Home heading/profile paragraphs aligned with dsklegal.ae (no trailing period; new "Founded in 2001…" paragraphs) — deployed (5ebb0ab).
 - Leaders checked vs dsklegal.com: names/titles/offices match for Anand Desai, Sajit Suvarna, Abhishek Mitra, Vinodh Kumar; added emails abhishek.mitra@ and vinodh.kumar@dsklegal.com. Bapsy Dastur, Rathin Somnath, Moitreyee Banerjee are not on .com (404); emails blank.
+
+## Build log — chatbot Q&A (UAE sheet)
+- `server/data/chatQA.js` replaced with the 184 Q&As from "Chatbot Q&A UAE - Sheet1.csv" (q/a; follow-up = Contact us link).
+- `server/cms/chat/engine.js`: exact sheet question → returns the sheet's answer verbatim (verified 184/184); office/contact intent no longer hijacks "who handles/help/assist/advise" questions.
+- Gap: chatbot answers not yet in Arabic (ar.json has no entries for them). Not pushed/deployed.
