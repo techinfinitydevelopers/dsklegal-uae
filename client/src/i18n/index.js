@@ -1,7 +1,7 @@
-// Language support: Arabic (default) and English. The site content is authored in English; in Arabic mode every visible string
+// Language support: English (default) and Arabic. The site content is authored in English; in Arabic mode every visible string
 // (text nodes, placeholders, aria-labels, alt/title, document title) is looked up in ar.json and swapped in place — so pages,
 // CMS content and server data are all covered by one dictionary. Switching language stores the choice and reloads the page.
-const KEY = 'dsk_site_lang'; // new key: the earlier English/UAE-English switcher stored 'en' under dsk_lang
+const KEY = 'dsk_site_lang2'; // bumped so earlier saved choices (Arabic default era) reset to English
 const ADMIN = typeof window !== 'undefined' && /^\/(v[1-4]\/)?admin/.test(window.location.pathname);
 const stored = () => { try { const v = localStorage.getItem(KEY); return v === 'en' || v === 'ar' ? v : ''; } catch { return ''; } };
 
