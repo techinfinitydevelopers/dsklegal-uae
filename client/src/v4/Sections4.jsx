@@ -8,7 +8,7 @@ import { Mark, ScrollMark } from '../v2/Mark.jsx';
 import { PRACTICE_PAGES } from '../v2/practiceData.js';
 
 /** Photos for the first practice areas in the home list (1200px wide, ~1.1:1 like the panel); the others use the slider photos. */
-const PRACTICE_IMG = ['/img/practice-1.jpg', '/img/practice-2.jpg', '/img/practice-3.jpg'];
+const PRACTICE_IMG = ['banking', 'corporate', 'disputes', 'infrastructure', 'technology', 'private-wealth', 'real-estate', 'regulatory'].map((k) => `/img/practice/card-${k}.jpg`); // same order as PRACTICE_PAGES (Banking: image supplied by client)
 export const SLIDES = [
   '/img/hero-1.jpg', '/img/hero-2.jpg', '/img/hero-3.jpg', '/img/banner4.webp', '/img/banner5.jpg', // first three: client photos (HERO BANNER 03, 02, 01), 2560px wide
   '/img/banner6.webp', '/img/banner7.jpg', '/img/banner8.jpg', '/img/banner9.jpg', '/img/banner10.jpg',

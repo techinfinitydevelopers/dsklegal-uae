@@ -114,8 +114,8 @@ function Body({ items }) {
   return out;
 }
 
-/** Banner photos for the first practice areas (Banking, Competition, Corporate); the rest keep the plain dark hero. */
-const BANNER = ['/img/practice-banner-1.jpg', '/img/practice-banner-2.jpg', '/img/practice-banner-3.jpg'];
+/** Banner photo for every practice area page. */
+const BANNER = ['banking', 'corporate', 'disputes', 'infrastructure', 'technology', 'private-wealth', 'real-estate', 'regulatory'].map((k) => `/img/practice/banner-${k}.jpg`); // same order as PRACTICE_PAGES (from dsklegal.ae)
 
 function Detail({ p, i }) {
   const prev = PRACTICE_PAGES[(i + PRACTICE_PAGES.length - 1) % PRACTICE_PAGES.length];

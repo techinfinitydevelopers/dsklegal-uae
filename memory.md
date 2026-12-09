@@ -456,3 +456,10 @@ admin.css: `.ad-nav { width: max-content; min-width: 230px; max-width: 320px }`,
 - `server/data/chatQA.js` replaced with the 184 Q&As from "Chatbot Q&A UAE - Sheet1.csv" (q/a; follow-up = Contact us link).
 - `server/cms/chat/engine.js`: exact sheet question → returns the sheet's answer verbatim (verified 184/184); office/contact intent no longer hijacks "who handles/help/assist/advise" questions.
 - Gap: chatbot answers not yet in Arabic (ar.json has no entries for them). Not pushed/deployed.
+
+## Build log — practice area images (from dsklegal.ae)
+- Downloaded to `client/public/img/practice/`: `banner-<area>.jpg` (8, one per practice page) and `card-<area>.jpg` (7, home practice list). Banking has no card image on dsklegal.ae → keeps `/img/practice-1.jpg`.
+- Wired by index (same order as PRACTICE_PAGES) in `client/src/v2/PracticePage.jsx` (BANNER) and `client/src/v4/Sections4.jsx` (PRACTICE_IMG). Not pushed/deployed.
+
+## Build log — practice banners/cards
+- Banking home card uses client-supplied coin-map image (`practice/card-banking.jpg`). Banner images cropped to top 74% to remove baked-in title text/red band (CSS position change did not work).
