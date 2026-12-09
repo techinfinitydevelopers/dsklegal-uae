@@ -6,7 +6,7 @@ const ADMIN = typeof window !== 'undefined' && /^\/(v[1-4]\/)?admin/.test(window
 const stored = () => { try { const v = localStorage.getItem(KEY); return v === 'en' || v === 'ar' ? v : ''; } catch { return ''; } };
 
 /** 'ar' | 'en' — the dashboard is always English. */
-export const lang = ADMIN ? 'en' : stored() || 'ar';
+export const lang = ADMIN ? 'en' : stored() || 'en';
 export const isAr = lang === 'ar';
 export const setLang = (l) => { try { localStorage.setItem(KEY, l); } catch { /* private mode */ } window.location.reload(); };
 

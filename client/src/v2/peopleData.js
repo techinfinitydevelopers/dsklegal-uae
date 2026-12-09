@@ -161,7 +161,7 @@ export const PEOPLE = [
   "level": "Partner",
   "office": "Delhi",
   "phone": "+91-11-4661-6666",
-  "email": "",
+  "email": "abhishek.mitra@dsklegal.com",
   "linkedin": "http://www.linkedin.com/in/abhishek-mitra-69547567",
   "photo": "/img/team/abhishek-mitra.jpg",
   "practices": [
@@ -270,7 +270,7 @@ export const PEOPLE = [
   "level": "Resident Partner",
   "office": "Dubai",
   "phone": "+971 50 450 4026",
-  "email": "",
+  "email": "vinodh.kumar@dsklegal.com",
   "linkedin": "https://www.linkedin.com/in/vinodhnair/?originalSubdomain=ae",
   "photo": "/img/team/vinodh-kumar.jpg",
   "practices": [
