@@ -467,3 +467,6 @@ admin.css: `.ad-nav { width: max-content; min-width: 230px; max-width: 320px }`,
 ## Build log — 2026-12-10: Home practice panel flash fix
 - Cause: panel remounted bg div per area, fading from opacity 0 over #111 while image loaded (black flash).
 - Fix: Sections4.jsx renders all 8 card images stacked, crossfade by opacity; images preloaded. PracticePage.jsx banners preloaded.
+
+## Build log — 2026-12-10: Hero button rename
+- Home hero "Find Us Here" button renamed "Office" (client/src/v4/Sections4.jsx). Arabic key "Office" already existed.
