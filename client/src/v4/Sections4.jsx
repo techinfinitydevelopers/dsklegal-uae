@@ -9,6 +9,7 @@ import { PRACTICE_PAGES } from '../v2/practiceData.js';
 
 /** Photos for the first practice areas in the home list (1200px wide, ~1.1:1 like the panel); the others use the slider photos. */
 const PRACTICE_IMG = ['banking', 'corporate', 'disputes', 'infrastructure', 'technology', 'private-wealth', 'real-estate', 'regulatory'].map((k) => `/img/practice/card-${k}.jpg`); // same order as PRACTICE_PAGES (Banking: image supplied by client)
+if (typeof window !== 'undefined') PRACTICE_IMG.forEach((u) => { const i = new Image(); i.src = u; }); // preload so the panel never flashes black
 export const SLIDES = [
   '/img/hero-1.jpg', '/img/hero-2.jpg', '/img/hero-3.jpg', '/img/banner4.webp', '/img/banner5.jpg', // first three: client photos (HERO BANNER 03, 02, 01), 2560px wide
   '/img/banner6.webp', '/img/banner7.jpg', '/img/banner8.jpg', '/img/banner9.jpg', '/img/banner10.jpg',
@@ -199,7 +200,7 @@ export function Practice2({ data }) {
           </ul>
 
           <Spotlight as="aside" className="x-papanel">
-            <div key={`bg-${cur.name}`} className="x-pabg" style={{ backgroundImage: `url(${PRACTICE_IMG[cur.i] || SLIDES[cur.i % SLIDES.length]})` }} />
+            {PRACTICE_IMG.map((u, k) => <div key={u} className="x-pabg" style={{ backgroundImage: `url(${u})`, animation: 'none', opacity: (cur.i === k || (cur.i >= PRACTICE_IMG.length && k === 0)) ? .92 : 0, transition: 'opacity .6s ease' }} />)}
             <div className="x-pashade" />
             <span key={`n-${cur.name}`} className="x-pabig">{String(cur.i + 1).padStart(2, '0')}</span>
             <div key={cur.name} className="x-pabody">

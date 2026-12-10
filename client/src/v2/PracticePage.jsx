@@ -116,6 +116,7 @@ function Body({ items }) {
 
 /** Banner photo for every practice area page. */
 const BANNER = ['banking', 'corporate', 'disputes', 'infrastructure', 'technology', 'private-wealth', 'real-estate', 'regulatory'].map((k) => `/img/practice/banner-${k}.jpg`); // same order as PRACTICE_PAGES (from dsklegal.ae)
+if (typeof window !== 'undefined') BANNER.forEach((u) => { const i = new Image(); i.src = u; }); // preload to avoid a dark flash
 
 function Detail({ p, i }) {
   const prev = PRACTICE_PAGES[(i + PRACTICE_PAGES.length - 1) % PRACTICE_PAGES.length];

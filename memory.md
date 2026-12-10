@@ -463,3 +463,7 @@ admin.css: `.ad-nav { width: max-content; min-width: 230px; max-width: 320px }`,
 
 ## Build log — practice banners/cards
 - Banking home card uses client-supplied coin-map image (`practice/card-banking.jpg`). Banner images cropped to top 74% to remove baked-in title text/red band (CSS position change did not work).
+
+## Build log — 2026-12-10: Home practice panel flash fix
+- Cause: panel remounted bg div per area, fading from opacity 0 over #111 while image loaded (black flash).
+- Fix: Sections4.jsx renders all 8 card images stacked, crossfade by opacity; images preloaded. PracticePage.jsx banners preloaded.
