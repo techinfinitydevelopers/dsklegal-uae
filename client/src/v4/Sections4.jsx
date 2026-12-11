@@ -59,18 +59,6 @@ export function Hero2({ data }) {
           </div>
         </div>
 
-        <aside className="x-stat-card x-fade" style={{ animationDelay: '1200ms' }}>
-          <p className="x-stat-title">DSK Legal at a glance</p>
-          <dl>
-            {data.stats.map((st) => (
-              <div key={st.label}>
-                <dt><CountUp value={st.value} /></dt>
-                <dd>{st.label}</dd>
-              </div>
-            ))}
-          </dl>
-          <p className="x-cities">{CITIES.join(' · ')}</p>
-        </aside>
       </div>
 
       <div className="container x-rail x-fade" style={{ animationDelay: '1350ms' }}>

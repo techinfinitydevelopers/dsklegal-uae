@@ -473,3 +473,8 @@ admin.css: `.ad-nav { width: max-content; min-width: 230px; max-width: 320px }`,
 
 ## Build log — 2026-12-11: Chatbot follow-up suggestion
 - engine.js: answer() wraps answerCore(); adds `next` = best-overlap CHAT_QA question (not for greet/thanks/bye/advice/not-found). chat.js passes `next`. ChatWidget.jsx renders .cbw-next button above links; styles.css added.
+
+## Build log — 2026-12-11: At-a-glance removal + open positions table
+- Removed hero "DSK Legal at a glance" stat card (client/src/v4/Sections4.jsx).
+- Careers: Open positions now a table like dsklegal.com/our-careers (S.No, Designation, Practice Area, PQE, Location, Job ID, Apply). 8 live jobs seeded from client/src/v2/jobsData.js via store.js defaults('jobs'); new `practice` field in routes.js, mount.js, admin Editors.jsx. Table CSS at end of v2.css.
+- Seeded rows are the India listings (Mumbai/Bengaluru/Chennai/Delhi) copied as-is; editable in admin.

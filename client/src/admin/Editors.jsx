@@ -236,7 +236,7 @@ export function CustomEditor({ slug, toast, nav, has }) {
 
 const JOB_TYPES = ['Full-time', 'Part-time', 'Contract', 'Internship'];
 export function JobEditor({ slug, toast, nav }) {
-  const { item, setItem, isNew, err } = useItem('jobs', slug, { title: '', jobId: '', department: 'Legal', office: OFFICES[0], type: 'Full-time', experience: '', summary: '', responsibilities: [], requirements: [], closingDate: '', published: true });
+  const { item, setItem, isNew, err } = useItem('jobs', slug, { title: '', jobId: '', practice: '', department: 'Legal', office: OFFICES[0], type: 'Full-time', experience: '', summary: '', responsibilities: [], requirements: [], closingDate: '', published: true });
   const { saving, save, del } = useSave({ coll: 'jobs', item, isNew, slug, toast, nav });
   if (err) return <p className="cm-err">{err}</p>;
   if (!item) return <p>Loading…</p>;
@@ -254,6 +254,7 @@ export function JobEditor({ slug, toast, nav }) {
         </div>
         <aside className="cm-side">
           <section className="cm-box"><h2>Details</h2>
+            <Field label="Practice area / vertical"><Input v={item.practice} set={set('practice')} placeholder="Corporate" /></Field>
             <Field label="Department"><Select v={item.department} set={set('department')} options={['Legal', 'Support Function']} /></Field>
             <Field label="Office"><Select v={item.office} set={set('office')} options={OFFICES} /></Field>
             <Field label="Employment type"><Select v={item.type} set={set('type')} options={JOB_TYPES} /></Field>
