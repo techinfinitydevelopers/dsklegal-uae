@@ -470,3 +470,6 @@ admin.css: `.ad-nav { width: max-content; min-width: 230px; max-width: 320px }`,
 
 ## Build log — 2026-12-10: Hero button rename
 - Home hero "Find Us Here" button renamed "Office" (client/src/v4/Sections4.jsx). Arabic key "Office" already existed.
+
+## Build log — 2026-12-11: Chatbot follow-up suggestion
+- engine.js: answer() wraps answerCore(); adds `next` = best-overlap CHAT_QA question (not for greet/thanks/bye/advice/not-found). chat.js passes `next`. ChatWidget.jsx renders .cbw-next button above links; styles.css added.

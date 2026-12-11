@@ -95,7 +95,25 @@ const INTENT = {
 };
 
 const menuSectors = () => menu.sectors;
+const NEXT_STOP = new Set('the a an of to in is are do does can what how who which for and or on with at by your you our dsk legal'.split(' '));
+const toks = (t) => qKey(t).split(' ').filter((w) => w.length > 2 && !NEXT_STOP.has(w));
+/** One related sheet question to offer after an answer (best word overlap with the question and reply, never the one just asked). */
+function relatedQ(q, reply) {
+  const base = new Set([...toks(q), ...toks(reply || '')]); const asked = qKey(q);
+  let best = null, bs = 0;
+  for (const e of CHAT_QA) {
+    if (qKey(e.q) === asked) continue;
+    const t = toks(e.q); const sc = t.filter((w) => base.has(w)).length / Math.sqrt(t.length || 1);
+    if (sc > bs) { bs = sc; best = e.q; }
+  }
+  return best || 'Where are your offices located?';
+}
 export async function answer(message, cfg = {}) {
+  const r = await answerCore(message, cfg);
+  if (r && r.found !== false && !['welcome', 'greet', 'thanks', 'bye', 'advice'].includes(r.kind)) r.next = relatedQ(message, r.reply);
+  return r;
+}
+async function answerCore(message, cfg = {}) {
   const q = String(message || '').replace(/\s+/g, ' ').trim().slice(0, 300);
   const st = getSettings();
   const contactLink = { title: 'Contact us', url: '/contact' };

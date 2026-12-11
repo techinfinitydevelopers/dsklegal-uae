@@ -47,7 +47,7 @@ export default function ChatWidget() {
     } catch { r = { reply: 'I can’t reach the assistant right now. Please try again, or use the Contact page.', links: [{ title: 'Contact us', url: '/contact' }], found: true }; }
     await new Promise((ok) => setTimeout(ok, Math.max(0, 500 - (Date.now() - t0)))); // a short beat so the reply does not flash in
     setBusy(false);
-    setMsgs((m) => [...m, { role: 'bot', text: r.reply, links: r.links, chips: r.found === false ? ['Our practice areas', 'Contact details'] : undefined, ask: r.found === false ? q : undefined }]);
+    setMsgs((m) => [...m, { role: 'bot', text: r.reply, links: r.links, next: r.next, chips: r.found === false ? ['Our practice areas', 'Contact details'] : undefined, ask: r.found === false ? q : undefined }]);
   };
 
   const sendLead = async (e) => {
@@ -76,6 +76,7 @@ export default function ChatWidget() {
               <div key={i} className={`cbw-row ${m.role}`}>
                 <div className="cbw-msg">
                   {String(m.text).split('\n').map((l, j) => <p key={j}>{l}</p>)}
+                  {m.next && <button type="button" className="cbw-next" onClick={() => ask(m.next)}>{m.next} <span aria-hidden="true">→</span></button>}
                   {m.links?.length > 0 && <div className="cbw-links">{m.links.map((l) => <a key={l.url} href={l.url}>{l.title} <span aria-hidden="true">→</span></a>)}</div>}
                   {m.ask && !lead && <button type="button" className="cbw-cta" onClick={() => setLead({ name: '', email: '', message: m.ask, state: '' })}>Leave a message for our team</button>}
                 </div>

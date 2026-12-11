@@ -38,7 +38,7 @@ function record(q, r) {
 export async function reply(message) {
   const c = getConfig(); const r = await answer(message, c);
   if (!['welcome', 'greet', 'thanks', 'bye'].includes(r.kind)) record(String(message).trim(), r);
-  return { reply: r.reply, links: r.links, suggestions: r.suggestions, found: r.found };
+  return { reply: r.reply, links: r.links, suggestions: r.suggestions, found: r.found, next: r.next };
 }
 /** Questions the bot could not answer, grouped, most asked first. */
 export function unanswered() {
