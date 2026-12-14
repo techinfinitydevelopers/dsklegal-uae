@@ -185,7 +185,7 @@ export function Practice2({ data }) {
           </ul>
 
           <Spotlight as="aside" className="x-papanel">
-            {PRACTICE_IMG.map((u, k) => <div key={u} className="x-pabg" style={{ backgroundImage: `url(${u})`, animation: 'none', opacity: (cur.i === k || (cur.i >= PRACTICE_IMG.length && k === 0)) ? .92 : 0, transition: 'opacity .6s ease' }} />)}
+            {PRACTICE_IMG.map((u, k) => <div key={u} className="x-pabg" style={{ backgroundImage: `url(${u})`, animation: 'none', opacity: ((cur.pi < 0 ? 0 : cur.pi) === k) ? .92 : 0, transition: 'opacity .6s ease' }} />)}
             <div className="x-pashade" />
             <span key={`n-${cur.name}`} className="x-pabig">{String(cur.i + 1).padStart(2, '0')}</span>
             <div key={cur.name} className="x-pabody">

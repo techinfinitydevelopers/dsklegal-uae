@@ -494,3 +494,6 @@ admin.css: `.ad-nav { width: max-content; min-width: 230px; max-width: 320px }`,
 
 ## Build log - Practice cards: client images 32-35
 - Technology (laptop, cropped square from wide), Regulatory (papers), Private Wealth (shelf), Real Estate (construction) replaced in client/public/img/practice/card-*.jpg. Local only.
+
+## Build log - Fix home practice panel image/title mismatch
+- Cause: panel chose image by list position (cur.i) but the CMS list order differs from PRACTICE_PAGES/PRACTICE_IMG order (Technology is 8th in list, 5th in images). Fix: Sections4.jsx now indexes images by cur.pi (PRACTICE_PAGES index). Verified locally: all 8 titles show matching images. Not pushed.
