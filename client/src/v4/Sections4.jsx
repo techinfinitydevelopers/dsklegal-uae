@@ -10,10 +10,7 @@ import { PRACTICE_PAGES } from '../v2/practiceData.js';
 /** Photos for the first practice areas in the home list (1200px wide, ~1.1:1 like the panel); the others use the slider photos. */
 const PRACTICE_IMG = ['banking', 'corporate', 'disputes', 'infrastructure', 'technology', 'private-wealth', 'real-estate', 'regulatory'].map((k) => `/img/practice/card-${k}.jpg`); // same order as PRACTICE_PAGES (Banking: image supplied by client)
 if (typeof window !== 'undefined') PRACTICE_IMG.forEach((u) => { const i = new Image(); i.src = u; }); // preload so the panel never flashes black
-export const SLIDES = [
-  '/img/hero-1.jpg', '/img/hero-2.jpg', '/img/hero-3.jpg', '/img/banner4.webp', '/img/banner5.jpg', // first three: client photos (HERO BANNER 03, 02, 01), 2560px wide
-  '/img/banner6.webp', '/img/banner7.jpg', '/img/banner8.jpg', '/img/banner9.jpg', '/img/banner10.jpg',
-];
+export const SLIDES = Array.from({ length: 10 }, (_, k) => `/img/slide-${k + 1}.jpg`); // client hero banners (2000x729)
 const DWELL = 6500;
 const CITIES = ['Dubai', 'Abu Dhabi'];
 

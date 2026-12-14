@@ -484,3 +484,7 @@ admin.css: `.ad-nav { width: max-content; min-width: 230px; max-width: 320px }`,
 
 ## Build log — 2026-12-14: Practice page banners
 - Replaced client/public/img/practice/banner-*.jpg (8) with client-supplied 2000x729 images (no baked-in text, no crop). Banking now has a banner too.
+
+## Build log — 2026-12-14: Hero slider + profile image
+- Home hero SLIDES now 10 client banners public/img/slide-1..10.jpg (2000x729); SLIDES built in Sections4.jsx.
+- "Solution oriented" profile section image public/img/profile-team.jpg replaced with client square image (1200x1200).
