@@ -488,3 +488,6 @@ admin.css: `.ad-nav { width: max-content; min-width: 230px; max-width: 320px }`,
 ## Build log — 2026-12-14: Hero slider + profile image
 - Home hero SLIDES now 10 client banners public/img/slide-1..10.jpg (2000x729); SLIDES built in Sections4.jsx.
 - "Solution oriented" profile section image public/img/profile-team.jpg replaced with client square image (1200x1200).
+
+## Build log - Practice cards re-synced by filename
+- Re-generated client/public/img/practice/card-*.jpg from Option 1 folder, mapped by file name (Banking, Corporate, Dispute, Infrastructure, Private Wealth, Real Estate, Regulatory, Technology). Built locally; not pushed/deployed.
