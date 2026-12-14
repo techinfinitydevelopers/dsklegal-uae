@@ -491,3 +491,6 @@ admin.css: `.ad-nav { width: max-content; min-width: 230px; max-width: 320px }`,
 
 ## Build log - Practice cards re-synced by filename
 - Re-generated client/public/img/practice/card-*.jpg from Option 1 folder, mapped by file name (Banking, Corporate, Dispute, Infrastructure, Private Wealth, Real Estate, Regulatory, Technology). Built locally; not pushed/deployed.
+
+## Build log - Practice cards: client images 32-35
+- Technology (laptop, cropped square from wide), Regulatory (papers), Private Wealth (shelf), Real Estate (construction) replaced in client/public/img/practice/card-*.jpg. Local only.
