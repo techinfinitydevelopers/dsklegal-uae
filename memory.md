@@ -481,3 +481,6 @@ admin.css: `.ad-nav { width: max-content; min-width: 230px; max-width: 320px }`,
 
 ## Build log — 2026-12-11: Home practice card images (Option 1)
 - Replaced client/public/img/practice/card-*.jpg (8) with Option 1 realistic set from "11.12.2026 - DSK Practice Areas UAE.zip", resized to 1400px. Disputes = scales/lawyers image (gavel from Option 2 is the alternative). Banners unchanged.
+
+## Build log — 2026-12-14: Practice page banners
+- Replaced client/public/img/practice/banner-*.jpg (8) with client-supplied 2000x729 images (no baked-in text, no crop). Banking now has a banner too.
