@@ -515,3 +515,6 @@ admin.css: `.ad-nav { width: max-content; min-width: 230px; max-width: 320px }`,
 
 ## Build log - Profile photo frame (final)
 - Reverted grey hero bg; .x-pf-av frame is now 3px light-grey border. Local only.
+
+## Build log - Office images (home Offices section)
+- 6 client reception photos -> client/public/img/office-N.jpg (1200x1083) + office-N-s.jpg (220x1002 DSK strips). Mapping: Mumbai=2nd, New Delhi=3rd, Bengaluru=4th, Pune=5th, Chennai=6th image; Dubai & Abu Dhabi (office-6/7) = same 1st image. Verified locally. Not pushed.
