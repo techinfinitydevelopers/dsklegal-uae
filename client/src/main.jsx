@@ -16,7 +16,7 @@ import { initI18n } from './i18n/index.js';
 // Earlier drafts (v1 classic, v2, v3 ribbon intro) live in src/draft and are deliberately not routed or bundled; their old URLs (/v2, /v3, /v4/…) redirect to the matching live page.
 const clean = window.location.pathname.replace(/\/$/, '');
 const stripped = clean.replace(/^\/v[1-4](?=\/|$)/, '');
-const KNOWN = /^\/(about|sectors|knowledge(\/[^/]+)?|careers(\/(internship|apply))?|contact|admin|privacy-policy|terms-of-use|people(\/[^/]+)?|practice(\/[^/]+)?)$/;
+const KNOWN = /^\/(about|sectors|knowledge(\/[^/]+)?|careers(\/(internship|apply))?|contact|admin|privacy-policy|terms-of-use|people(\/[^/]+)?|offices\/[^/]+|practice(\/[^/]+)?)$/;
 // anything else that looks like a single slug may be a page created in the admin dashboard (CustomPage shows a 404 view if it does not exist)
 const isCustom = !KNOWN.test(stripped) && /^\/[a-z0-9][a-z0-9-]{0,80}$/.test(stripped);
 const path = KNOWN.test(stripped) || isCustom ? stripped : '';
@@ -52,8 +52,9 @@ const AppCustom = lazy(() => import('./v2/CustomPage.jsx'));
 const AppNotFound = lazy(() => import('./v2/NotFoundPage.jsx'));
 const AppAdmin = React.lazy(() => import('./admin/Admin.jsx'));
 const AppPeople = lazy(() => import('./v2/PeoplePage.jsx'));
+const AppOffice = lazy(() => import('./v2/OfficePage.jsx'));
 const PAGES = { '/about': AppAbout, '/sectors': AppSectors, '/knowledge': AppKnowledge, '/careers': AppCareers, '/careers/internship': AppApply, '/careers/apply': AppApply, '/contact': AppContact, '/privacy-policy': AppLegal, '/terms-of-use': AppLegal };
-const App = path === '/admin' ? AppAdmin : isCustom ? AppCustom : PAGES[path] || (path.startsWith('/people') ? AppPeople : path.startsWith('/knowledge/') ? AppArticle : path.startsWith('/practice') ? AppPractice : stripped === '' || stripped === '/' ? AppHome : AppNotFound);
+const App = path === '/admin' ? AppAdmin : isCustom ? AppCustom : PAGES[path] || (path.startsWith('/people') ? AppPeople : path.startsWith('/offices/') ? AppOffice : path.startsWith('/knowledge/') ? AppArticle : path.startsWith('/practice') ? AppPractice : stripped === '' || stripped === '/' ? AppHome : AppNotFound);
 if (!document.title) document.title = 'DSK Legal';
 
 i18nReady.then(() => createRoot(document.getElementById('root')).render(

@@ -524,3 +524,9 @@ admin.css: `.ad-nav { width: max-content; min-width: 230px; max-width: 320px }`,
 
 ## Build log - Offices in colour
 - v2.css .x-off img: removed grayscale; closed strips now full colour (brightness .85 for label legibility). Local only.
+
+## Build log - Footer office links
+- Office pages /offices/<slug> already existed for all 8 offices (addresses match dsklegal.com/contact). Footer (components/Footer.jsx) linked every office to /contact; now links each to its /offices/<slug> via officeFor(). Verified all 8 locally. Not pushed.
+
+## Build log - Fix /offices/<slug> 404
+- Cause: router (client/src/main.jsx) had no /offices route (dropped in the dsklegal.ae mirror); OfficePage fell through to NotFound. Added offices\/[^/]+ to KNOWN, lazy AppOffice, and route. Verified /offices/dubai renders locally; all 8 slugs. Not pushed.
