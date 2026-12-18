@@ -506,3 +506,12 @@ admin.css: `.ad-nav { width: max-content; min-width: 230px; max-width: 320px }`,
 
 ## Build log - People photo path migration
 - Live CMS persists people.json with old .png paths (Bapsy, Rathin). Added startup migration in server/cms/store.js rewriting those two paths to .jpg, so deploy does not break images and admin edits are kept. Committed locally, not pushed.
+
+## Build log - Profile photo frame
+- v2.css: .x-pf-av gets 6px light-grey (#d7d8db) frame + shadow so dark-bg portraits stand out on the dark profile hero. Applies to all /people/<slug> pages. Local only.
+
+## Build log - Profile hero background (supersedes photo frame)
+- Removed grey photo border; .x-pf-hero is now a light-grey gradient (#e9e9eb to #d4d5d9) with dark text, so dark-bg portraits are visible. Applies to all /people/<slug>. Local only.
+
+## Build log - Profile photo frame (final)
+- Reverted grey hero bg; .x-pf-av frame is now 3px light-grey border. Local only.
