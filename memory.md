@@ -521,3 +521,6 @@ admin.css: `.ad-nav { width: max-content; min-width: 230px; max-width: 320px }`,
 
 ## Build log - Office images remapped by filename (INDIA folder)
 - Mumbai=TV reception, New Delhi=Ganesha, Bengaluru=wood-slat ceiling, Pune=pothos, Chennai=curved wall, Dubai & Abu Dhabi=chandelier (Dubai file). Replaces the order-based mapping. Local only.
+
+## Build log - Offices in colour
+- v2.css .x-off img: removed grayscale; closed strips now full colour (brightness .85 for label legibility). Local only.
