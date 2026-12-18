@@ -518,3 +518,6 @@ admin.css: `.ad-nav { width: max-content; min-width: 230px; max-width: 320px }`,
 
 ## Build log - Office images (home Offices section)
 - 6 client reception photos -> client/public/img/office-N.jpg (1200x1083) + office-N-s.jpg (220x1002 DSK strips). Mapping: Mumbai=2nd, New Delhi=3rd, Bengaluru=4th, Pune=5th, Chennai=6th image; Dubai & Abu Dhabi (office-6/7) = same 1st image. Verified locally. Not pushed.
+
+## Build log - Office images remapped by filename (INDIA folder)
+- Mumbai=TV reception, New Delhi=Ganesha, Bengaluru=wood-slat ceiling, Pune=pothos, Chennai=curved wall, Dubai & Abu Dhabi=chandelier (Dubai file). Replaces the order-based mapping. Local only.
