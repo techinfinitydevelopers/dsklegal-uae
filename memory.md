@@ -497,3 +497,9 @@ admin.css: `.ad-nav { width: max-content; min-width: 230px; max-width: 320px }`,
 
 ## Build log - Fix home practice panel image/title mismatch
 - Cause: panel chose image by list position (cur.i) but the CMS list order differs from PRACTICE_PAGES/PRACTICE_IMG order (Technology is 8th in list, 5th in images). Fix: Sections4.jsx now indexes images by cur.pi (PRACTICE_PAGES index). Verified locally: all 8 titles show matching images. Not pushed.
+
+## Build log - Partner photos replaced (17.12.2026 UAE New folder)
+- 7 portraits (1080x1350 PNG) converted to 900x1125 JPG in client/public/img/team/<slug>.jpg. Old Bapsy/Rathin .png deleted; photo paths updated in client/src/v2/peopleData.js and server/content/people.json. Verified on /people locally (all 7 load). Not pushed.
+
+## Build log - Team photo sizes
+- v2.css: /people archive grid cards show 280x280 square photo on top (list view keeps small avatar); profile page photo is 150x220 portrait (rounded 12px). Verified locally. Not pushed.

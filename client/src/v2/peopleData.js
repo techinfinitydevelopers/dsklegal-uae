@@ -255,7 +255,7 @@ export const PEOPLE = [
   "group": "Local Leadership",
   "phone": "+971 50 625 2834",
   "email": "",
-  "photo": "/img/team/bapsy-dastur.png",
+  "photo": "/img/team/bapsy-dastur.jpg",
   "address": "29073, 3112, 31 Tamouh Tower, ADGM, Abu Dhabi, United Arab Emirates",
   "practices": [
    "Corporate & Commercial Laws",
@@ -373,7 +373,7 @@ export const PEOPLE = [
   "group": "Local Leadership",
   "phone": "+971 50 274 2396",
   "email": "",
-  "photo": "/img/team/rathin-somnath.png",
+  "photo": "/img/team/rathin-somnath.jpg",
   "address": "Office No. 2103, Burj Al Salam, Trade Centre First – Plot No. 37-0, Dubai, United Arab Emirates",
   "practices": [
    "Corporate M&A",

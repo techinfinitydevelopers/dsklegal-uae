@@ -1179,3 +1179,12 @@
   .x-jt td { border: 0; padding: 4px 16px; }
   .x-jt td[data-l]::before { content: attr(data-l) ': '; color: #888; font-size: 12px; }
 }
+
+/* Team archive (grid): 280x280 square photo on top of the card. Profile page: 150x220 portrait. */
+.x-pp-list.grid { grid-template-columns: repeat(auto-fill, 282px); justify-content: center; gap: 24px; }
+.x-pp-list.grid .x-pp-card { overflow: hidden; }
+.x-pp-list.grid .x-pp-main { flex-direction: column; align-items: flex-start; gap: 16px; padding: 0 0 18px; }
+.x-pp-list.grid .x-pp-av { width: 280px; height: 280px; max-width: 100%; border-radius: 0; box-shadow: none; font-size: 64px; }
+.x-pp-list.grid .x-pp-txt { padding: 0 22px; }
+.x-pf-av { width: 150px; height: 220px; border-radius: 12px; font-size: 48px; }
+.x-pf-av img { object-position: center top; }
