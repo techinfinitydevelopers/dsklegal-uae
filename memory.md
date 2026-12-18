@@ -503,3 +503,6 @@ admin.css: `.ad-nav { width: max-content; min-width: 230px; max-width: 320px }`,
 
 ## Build log - Team photo sizes
 - v2.css: /people archive grid cards show 280x280 square photo on top (list view keeps small avatar); profile page photo is 150x220 portrait (rounded 12px). Verified locally. Not pushed.
+
+## Build log - People photo path migration
+- Live CMS persists people.json with old .png paths (Bapsy, Rathin). Added startup migration in server/cms/store.js rewriting those two paths to .jpg, so deploy does not break images and admin edits are kept. Committed locally, not pushed.

@@ -29,6 +29,15 @@ try {
     fs.writeFileSync(vf, CONTENT_VERSION);
   }
 } catch { /* read-only FS (serverless) */ }
+// Migration: persisted people data may still point at the replaced .png partner photos.
+try {
+  const f = file('people');
+  if (fs.existsSync(f)) {
+    const t = fs.readFileSync(f, 'utf8');
+    const t2 = t.replace(/\/img\/team\/(bapsy-dastur|rathin-somnath)\.png/g, '/img/team/$1.jpg');
+    if (t2 !== t) fs.writeFileSync(f, t2);
+  }
+} catch { /* read-only FS */ }
 export const readJson = (n, fallback) => {
   try { return JSON.parse(fs.readFileSync(file(n), 'utf8')); } catch { return fallback; }
 };
