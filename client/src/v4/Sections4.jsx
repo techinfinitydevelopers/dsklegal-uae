@@ -52,7 +52,7 @@ export function Hero2({ data }) {
           <p className="x-lead x-fade" style={{ animationDelay: '900ms' }}>{data.body}</p>
           <div className="x-cta x-fade" style={{ animationDelay: '1050ms' }}>
             <Magnetic><a className="x-btn x-btn-red" href="#practice">Explore Practice Areas <b>→</b></a></Magnetic>
-            <Magnetic><a className="x-btn x-btn-line" href="#offices">Office</a></Magnetic>
+            <Magnetic><a className="x-btn x-btn-line" href="#offices">Offices</a></Magnetic>
           </div>
         </div>
 
@@ -93,9 +93,7 @@ export function Values2({ items }) {
           {items.map((v, i) => (
             <Reveal key={v.n} delay={i * 120}>
               <Spotlight className="x-card">
-                <span className="x-num">{v.n}</span>
                 <h3>{v.title}</h3>
-                <p>{v.text}</p>
               </Spotlight>
             </Reveal>
           ))}
@@ -336,7 +334,7 @@ export function CtaBand() {
     <section className="x-band">
       <Mark className="x-band-mk" />
       <div className="container x-band-in">
-        <Typewriter parts={[{ text: 'Have a complex mandate?' }, { text: 'Let’s talk.', as: 'em' }]} />
+        <Typewriter parts={[{ text: 'Let’s Talk', as: 'em' }]} />
         <Magnetic><a className="x-btn x-btn-red" href={`mailto:${siteEmail()}`}>Contact Us <b>→</b></a></Magnetic>
       </div>
     </section>

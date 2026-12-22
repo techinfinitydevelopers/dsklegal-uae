@@ -536,3 +536,6 @@ admin.css: `.ad-nav { width: max-content; min-width: 230px; max-width: 320px }`,
 
 ## Build log - Team archive headroom
 - v2.css: grid card photo img height:280px (was rendering 350 and clipped at bottom) with object-position center 70%; less space above heads. Verified locally. Not pushed.
+
+## Build log - Client changes (hero button, values, footer CTA)
+- Hero button "Office" -> "Offices". Home Our Values: numbers and descriptions removed; titles Excellence, Fairness & Integrity, People (server/data/home.js; restart server). CTA band above footer: only "Let’s Talk". Arabic strings added. Verified locally. Not pushed.

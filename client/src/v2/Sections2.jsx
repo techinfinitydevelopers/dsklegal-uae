@@ -358,7 +358,7 @@ export function CtaBand() {
     <section className="x-band">
       <Mark className="x-band-mk" />
       <div className="container x-band-in">
-        <Typewriter parts={[{ text: 'Have a complex mandate?' }, { text: 'Let’s talk.', as: 'em' }]} />
+        <Typewriter parts={[{ text: 'Let’s Talk', as: 'em' }]} />
         <Magnetic><a className="x-btn x-btn-red" href={`mailto:${siteEmail()}`}>Contact Us <b>→</b></a></Magnetic>
       </div>
     </section>

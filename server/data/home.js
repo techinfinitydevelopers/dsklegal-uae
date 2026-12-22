@@ -19,9 +19,9 @@ export const home = {
     caption: { title: 'DSK Legal Services Practice', sub: 'Dubai · Abu Dhabi' },
   },
   values: [
-    { n: '01', title: 'Excellence in Execution', text: 'DSK Legal is committed to excellence in the quality of its work and in meeting client expectations.' },
+    { n: '01', title: 'Excellence', text: 'DSK Legal is committed to excellence in the quality of its work and in meeting client expectations.' },
     { n: '02', title: 'Fairness & Integrity', text: 'DSK Legal is committed to fairness and integrity.' },
-    { n: '03', title: 'Professional Aspiration', text: 'DSK Legal is committed to assist its people in achieving their professional aspirations.' },
+    { n: '03', title: 'People', text: 'DSK Legal is committed to assist its people in achieving their professional aspirations.' },
   ],
   profile: {
     eyebrow: 'About DSK Legal',
