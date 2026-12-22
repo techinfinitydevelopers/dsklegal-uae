@@ -533,3 +533,6 @@ admin.css: `.ad-nav { width: max-content; min-width: 230px; max-width: 320px }`,
 
 ## Build log - Office strips full colour (no dim)
 - v2.css: .x-off img filter none; bottom gradient lightened (55%/.6). Closed strips now undimmed full colour. Local only.
+
+## Build log - Team archive headroom
+- v2.css: grid card photo img height:280px (was rendering 350 and clipped at bottom) with object-position center 70%; less space above heads. Verified locally. Not pushed.

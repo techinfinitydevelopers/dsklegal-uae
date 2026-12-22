@@ -1189,3 +1189,5 @@
 .x-pf-av { width: 150px; height: 220px; border-radius: 12px; font-size: 48px; }
 .x-pf-av img { object-position: center top; }
 .x-pf-av { box-sizing: content-box; border: 3px solid #d7d8db; background: #d7d8db; overflow: hidden; box-shadow: 0 0 0 1px rgba(255,255,255,.35), 0 14px 34px -10px rgba(0,0,0,.6); }
+
+.x-pp-list.grid .x-pp-av img { height: 280px; min-height: 0; object-position: center 70%; } /* less empty space above heads */
