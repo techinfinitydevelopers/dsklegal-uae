@@ -530,3 +530,6 @@ admin.css: `.ad-nav { width: max-content; min-width: 230px; max-width: 320px }`,
 
 ## Build log - Fix /offices/<slug> 404
 - Cause: router (client/src/main.jsx) had no /offices route (dropped in the dsklegal.ae mirror); OfficePage fell through to NotFound. Added offices\/[^/]+ to KNOWN, lazy AppOffice, and route. Verified /offices/dubai renders locally; all 8 slugs. Not pushed.
+
+## Build log - Office strips full colour (no dim)
+- v2.css: .x-off img filter none; bottom gradient lightened (55%/.6). Closed strips now undimmed full colour. Local only.
