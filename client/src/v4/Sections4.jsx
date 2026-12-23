@@ -85,7 +85,7 @@ export function Values2({ items }) {
     <section className="x-sec x-values" id="about">
       <ScrollMark className="x-values-mk" />
       <div className="container">
-        <Reveal className="x-head">
+        <Reveal className="x-head x-center">
           <p className="x-kicker">Foundational Tenets</p>
           <Typewriter text="Our Values" />
         </Reveal>
@@ -109,7 +109,6 @@ export function Profile2({ data }) {
       <div className="container x-profile-in">
         <Reveal className="x-pimg">
           <img src="/img/profile-team.jpg" alt="Two DSK Legal colleagues working on laptops at a table in a meeting room" width="1200" height="1200" loading="lazy" />
-          <span className="x-badge"><b>2001</b> Est.</span>
         </Reveal>
         <Reveal delay={150}>
           <p className="x-kicker">{data.eyebrow}</p>
@@ -334,8 +333,8 @@ export function CtaBand() {
     <section className="x-band">
       <Mark className="x-band-mk" />
       <div className="container x-band-in">
-        <Typewriter parts={[{ text: 'Let’s Talk', as: 'em' }]} />
-        <Magnetic><a className="x-btn x-btn-red" href={`mailto:${siteEmail()}`}>Contact Us <b>→</b></a></Magnetic>
+        <a href="/contact" className="x-band-talk"><Typewriter parts={[{ text: 'Let’s Talk', as: 'em' }]} /></a>
+        <Magnetic><a className="x-btn x-btn-red" href="/contact">Contact Us <b>→</b></a></Magnetic>
       </div>
     </section>
   );

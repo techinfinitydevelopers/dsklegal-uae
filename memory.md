@@ -539,3 +539,8 @@ admin.css: `.ad-nav { width: max-content; min-width: 230px; max-width: 320px }`,
 
 ## Build log - Client changes (hero button, values, footer CTA)
 - Hero button "Office" -> "Offices". Home Our Values: numbers and descriptions removed; titles Excellence, Fairness & Integrity, People (server/data/home.js; restart server). CTA band above footer: only "Let’s Talk". Arabic strings added. Verified locally. Not pushed.
+
+## Build log - Client change list (23-12-2026)
+- Stats 350 lawyers / 83 partners (home.js, About, texts.js, chatQA, ar.json); Abu Dhabi added to firm text; values Excellence/Fairness/Integrity, compact cards; section label "Firm Overview"; Est. 2001 badge removed; Let's Talk + Contact Us link to /contact; chatbot practice-area button (server/cms/chat/engine.js PRACTICE).
+- Pending: approved replacement image not received. Not found on UAE site: "at a glance" box, "independent legal counsel", "nationwide presence".
+- Verified locally. Not pushed.

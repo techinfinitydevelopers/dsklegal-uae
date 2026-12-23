@@ -108,8 +108,27 @@ function relatedQ(q, reply) {
   }
   return best || 'Where are your offices located?';
 }
+// A practice area typed in the chat gets a button straight to its page.
+const PRACTICE = [
+  ['Banking & Finance', 'banking-and-finance', /\b(banking|finance)\b/],
+  ['Corporate & M&A', 'corporate-ma-and-cross-border-structuring', /\b(corporate|m ?and ?a|merger|mergers|acquisition|acquisitions|cross border)\b/],
+  ['Dispute Resolution & Arbitration', 'dispute-resolution-arbitration', /\b(dispute|disputes|arbitration|litigation)\b/],
+  ['Infrastructure & Projects', 'infrastructure-and-projects', /\b(infrastructure|projects)\b/],
+  ['Technology', 'technology-and-media', /\b(technology|tech|media)\b/],
+  ['Private Wealth & Family Businesses', 'private-wealth-and-family-businesses', /\b(private wealth|wealth|family business|family businesses|succession)\b/],
+  ['Real Estate', 'real-estate', /\b(real estate|realty|property)\b/],
+  ['Regulatory & Compliance', 'regulatory-compliance', /\b(regulatory|compliance)\b/],
+];
+const practiceFor = (m) => { const q = qKey(m); return PRACTICE.filter(([, , re]) => re.test(q)).map(([name, slug]) => ({ title: `View ${name}`, url: `/practice/${slug}` })); };
+
 export async function answer(message, cfg = {}) {
   const r = await answerCore(message, cfg);
+  const actions = practiceFor(message).slice(0, 3);
+  if (r && actions.length) {
+    r.actions = actions;
+    r.links = (r.links || []).filter((l) => !actions.some((x) => x.url === l.url));
+    if (r.found === false) { r.found = true; r.kind = 'practice'; r.reply = 'You can read about this practice area here.'; r.suggestions = []; }
+  }
   if (r && r.found !== false && !['welcome', 'greet', 'thanks', 'bye', 'advice'].includes(r.kind)) r.next = relatedQ(message, r.reply);
   return r;
 }

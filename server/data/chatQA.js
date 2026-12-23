@@ -10,7 +10,7 @@ export const CHAT_QA = [
  },
  {
   "q": "How large is DSK Legal?",
-  "a": "The firm has grown to a team of over 300 lawyers and fee-earners."
+  "a": "The firm has grown to a team of 350 lawyers, including 83 partners."
  },
  {
   "q": "Where does DSK Legal operate?",
@@ -102,7 +102,7 @@ export const CHAT_QA = [
  },
  {
   "q": "How many lawyers work at DSK Legal?",
-  "a": "The website describes the firm as having over 300 lawyers and fee-earners."
+  "a": "The website describes the firm as having 350 lawyers, including 83 partners."
  },
  {
   "q": "When did DSK Legal enter the UAE?",
