@@ -52,7 +52,7 @@ export function Hero2({ data }) {
           <p className="x-lead x-fade" style={{ animationDelay: '900ms' }}>{data.body}</p>
           <div className="x-cta x-fade" style={{ animationDelay: '1050ms' }}>
             <Magnetic><a className="x-btn x-btn-red" href="#practice">Explore Practice Areas <b>→</b></a></Magnetic>
-            <Magnetic><a className="x-btn x-btn-line" href="#offices">Offices</a></Magnetic>
+            <Magnetic><a className="x-btn x-btn-red" href="#offices">Offices</a></Magnetic>
           </div>
         </div>
 
@@ -85,7 +85,7 @@ export function Values2({ items }) {
     <section className="x-sec x-values" id="about">
       <ScrollMark className="x-values-mk" />
       <div className="container">
-        <Reveal className="x-head x-center">
+        <Reveal className="x-head">
           <p className="x-kicker">Foundational Tenets</p>
           <Typewriter text="Our Values" />
         </Reveal>

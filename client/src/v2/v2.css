@@ -1195,6 +1195,6 @@
 /* Values: compact cards, title only */
 .x-values .x-card { padding: 22px 26px; min-height: 0; text-align: center; }
 .x-values .x-card h3 { margin: 0; }
-.x-values .x-grid3 { max-width: 840px; margin-inline: auto; }
+.x-values .x-grid3 { max-width: 840px; }
 .x-band-talk { text-decoration: none; color: inherit; }
 .cbw-msg a.cbw-go { display: block; text-decoration: none; text-align: center; }

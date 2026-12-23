@@ -6,7 +6,7 @@ export const home = {
   email: 'Contactus@dsklegal.com',
   nav: [['About Us','/about'],['Practice Areas','/practice'],['Sectors & Industries','/sectors'],['Knowledge Centre','/knowledge'],['Leadership','/people'],['Careers','/careers']],
   hero: {
-    eyebrow: 'DSK Legal · Dubai & Abu Dhabi',
+    eyebrow: 'Full Service Law Firm · India & UAE',
     title: 'Your Trusted',
     accent: 'Legal Partner',
     titleTail: 'in UAE',
@@ -32,7 +32,7 @@ export const home = {
       'Founded in 2001, DSK Legal has grown into a 350-lawyer firm with offices in Mumbai, New Delhi, Bengaluru, Pune, and now Dubai and Abu Dhabi in the UAE. We are consistently recognized by leading global directories such as Chambers & Partners, Legal 500, and IFLR1000 for our quality of service and client-focused approach.',
       'Our presence in the UAE strengthens our ability to serve as a strategic bridge between India and the Middle East–Africa region. We work with businesses, regulators, and institutions to provide pragmatic legal solutions that are aligned with commercial realities.',
     ],
-    link: 'Read More',
+    link: 'Explore Our Presence',
     imgCaption: 'Dubai · Abu Dhabi',
     imgNote: 'Offices in the UAE',
   },

@@ -544,3 +544,6 @@ admin.css: `.ad-nav { width: max-content; min-width: 230px; max-width: 320px }`,
 - Stats 350 lawyers / 83 partners (home.js, About, texts.js, chatQA, ar.json); Abu Dhabi added to firm text; values Excellence/Fairness/Integrity, compact cards; section label "Firm Overview"; Est. 2001 badge removed; Let's Talk + Contact Us link to /contact; chatbot practice-area button (server/cms/chat/engine.js PRACTICE).
 - Pending: approved replacement image not received. Not found on UAE site: "at a glance" box, "independent legal counsel", "nationwide presence".
 - Verified locally. Not pushed.
+
+## Build log - UI tweaks (localhost)
+- Offices button red; hero eyebrow "Full Service Law Firm · India & UAE"; Our Values heading left aligned; "Read More" -> "Explore Our Presence". Not pushed.
