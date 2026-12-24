@@ -550,3 +550,5 @@ admin.css: `.ad-nav { width: max-content; min-width: 230px; max-width: 320px }`,
 
 ## Build log - SEO meta from client worksheet (24-12-2026)
 - server/data/seoMeta.js: 31 titles/descriptions; old URLs mapped to current paths (/jobs/ -> /careers/apply). server/cms/pages.js applies them; admin-saved values win for fixed pages. No redirects (user choice). Verified 31/31 locally. Not pushed.
+
+- 2026-12-24 Build log: /contact office names now link to /offices/<slug>; fixed tel: links (regex [^d+] -> [^\d+]). Built, verified local. Not pushed.

@@ -37,7 +37,7 @@ function Contact() {
             <p className="x-kicker">Our offices</p>
             <ul className="x-ct-offices">
               {OFFICES.map((o) => (
-                <li key={o.slug}><b>{o.city}</b><a href={`tel:${o.phone.replace(/[^d+]/g, '')}`}>{o.phone}</a></li>
+                <li key={o.slug}><b><a href={`/offices/${o.slug}`}>{o.city}</a></b><a href={`tel:${o.phone.replace(/[^\d+]/g, '')}`}>{o.phone}</a></li>
               ))}
             </ul>
             <p className="x-ct-mail"><small>Email</small><a href={`mailto:${siteEmail()}`}>{siteEmail()}</a></p>
