@@ -21,6 +21,9 @@ const readParams = () => {
   const p = new URLSearchParams(window.location.search);
   return Object.fromEntries(KEYS.map((k) => [k, p.get(k) || '']));
 };
+// listing order: designation first, then name A–Z (applies to CMS-added people too)
+const RANK = { 'Managing Partner': 0, 'Deputy Managing Partner': 1, Partner: 2, 'Resident Partner': 2, 'Associate Partner': 3, Counsel: 4, Consultant: 4, 'Firm Management': 5 };
+const byRank = (a, b) => (RANK[a.level] ?? 9) - (RANK[b.level] ?? 9) || a.name.localeCompare(b.name);
 const initials = (p) => p.first[0] + p.last[0];
 const tel = (n) => `tel:${n.replace(/[^+\d]/g, '')}`;
 
@@ -74,7 +77,7 @@ function Directory() {
             <div key={g} className="x-pp-group">
               <h2>{g}</h2>
               <ul className="x-pp-list grid">
-                {PEOPLE.filter((p) => p.group === g).map((p) => <Card key={p.slug} p={p} />)}
+                {PEOPLE.filter((p) => p.group === g).sort(byRank).map((p) => <Card key={p.slug} p={p} />)}
               </ul>
             </div>
           ))}
