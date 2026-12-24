@@ -547,3 +547,6 @@ admin.css: `.ad-nav { width: max-content; min-width: 230px; max-width: 320px }`,
 
 ## Build log - UI tweaks (localhost)
 - Offices button red; hero eyebrow "Full Service Law Firm · India & UAE"; Our Values heading left aligned; "Read More" -> "Explore Our Presence". Not pushed.
+
+## Build log - SEO meta from client worksheet (24-12-2026)
+- server/data/seoMeta.js: 31 titles/descriptions; old URLs mapped to current paths (/jobs/ -> /careers/apply). server/cms/pages.js applies them; admin-saved values win for fixed pages. No redirects (user choice). Verified 31/31 locally. Not pushed.

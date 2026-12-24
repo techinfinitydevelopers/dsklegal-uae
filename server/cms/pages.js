@@ -2,6 +2,7 @@ import { readJson, writeJson, collection } from './store.js';
 import { getSettings } from './settings.js';
 import { menu } from '../data/menu.js';
 import { slugify } from './texts.js';
+import { SEO_META } from '../data/seoMeta.js';
 import { OFFICES } from '../../client/src/v2/officeData.js';
 
 /** Every fixed page of the site. `heading`/`lede` exist only where the page's hero can be overridden. */
@@ -24,6 +25,8 @@ export const REGISTRY = [
   { id: 'emaildisclaimer', path: '/email-disclaimer', name: 'Email Disclaimer', metaTitle: 'Email Disclaimer — DSK Legal', metaDescription: 'Confidentiality notice for communications from DSK Legal.' },
 ];
 
+for (const r of REGISTRY) if (SEO_META[r.path]) Object.assign(r, { metaTitle: SEO_META[r.path].title, metaDescription: SEO_META[r.path].description });
+
 const str = (v, n) => String(v ?? '').trim().slice(0, n);
 const img = (v) => { v = str(v, 400); return !v || /^(https?:\/\/|\/)/i.test(v) ? v : ''; };
 export const savedPages = () => readJson('pages', {});
@@ -43,6 +46,12 @@ const plain = (t, n) => String(t ?? '').replace(/<[^>]+>/g, '').replace(/\s+/g, 
 
 /** SEO for any URL path: saved page override → built-in default → site default. Detail pages derive from their own content. */
 export async function seoFor(pathname) {
+  const p = pathname.replace(/\/$/, '') || '/';
+  const seo = await derivedSeo(pathname);
+  // detail pages (practice, team, articles): the worksheet's text replaces what is derived from the content
+  return SEO_META[p] && !REGISTRY.some((r) => r.path === p) ? { ...seo, ...SEO_META[p] } : seo;
+}
+async function derivedSeo(pathname) {
   const st = getSettings();
   const p = pathname.replace(/\/$/, '') || '/';
   const base = { title: '', description: '', ogImage: st.defaultOgImage, noindex: st.noindexSite, intro: null };
