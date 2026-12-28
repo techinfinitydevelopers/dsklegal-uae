@@ -41,7 +41,7 @@ export default function ChatWidget() {
     const t0 = Date.now();
     let r;
     try {
-      const res = await fetch('/api/chat', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ message: q }) });
+      const res = await fetch('/api/chat', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ message: q, prev: [...msgs].reverse().find((m) => m.role === 'user')?.text || '' }) });
       const j = await res.json().catch(() => ({}));
       r = res.ok ? j : { reply: j.error || 'Sorry, something went wrong. Please try again.', links: [], found: true };
     } catch { r = { reply: 'I can’t reach the assistant right now. Please try again, or use the Contact page.', links: [{ title: 'Contact us', url: '/contact' }], found: true }; }

@@ -1,6 +1,7 @@
 // Local retrieval engine for the chatbot. No external service: BM25 ranking over the knowledge-base chunks, a small synonym list,
 // typo tolerance, and answers built from the best-matching sentences of the best passages ("extractive" answers), always with links to the source pages.
 import { getChunks } from './kb.js';
+import { collection } from '../store.js';
 import { menu } from '../../data/menu.js';
 import { getSettings } from '../settings.js';
 import { CHAT_QA } from '../../data/chatQA.js';
@@ -110,26 +111,62 @@ function relatedQ(q, reply) {
 }
 // A practice area typed in the chat gets a button straight to its page.
 const PRACTICE = [
-  ['Banking & Finance', 'banking-and-finance', /\b(banking|finance)\b/],
-  ['Corporate & M&A', 'corporate-ma-and-cross-border-structuring', /\b(corporate|m ?and ?a|merger|mergers|acquisition|acquisitions|cross border)\b/],
-  ['Dispute Resolution & Arbitration', 'dispute-resolution-arbitration', /\b(dispute|disputes|arbitration|litigation)\b/],
-  ['Infrastructure & Projects', 'infrastructure-and-projects', /\b(infrastructure|projects)\b/],
-  ['Technology', 'technology-and-media', /\b(technology|tech|media)\b/],
-  ['Private Wealth & Family Businesses', 'private-wealth-and-family-businesses', /\b(private wealth|wealth|family business|family businesses|succession)\b/],
-  ['Real Estate', 'real-estate', /\b(real estate|realty|property)\b/],
-  ['Regulatory & Compliance', 'regulatory-compliance', /\b(regulatory|compliance)\b/],
+  ['Banking & Finance', 'banking-and-finance', /\b(banking|finance)\b/, /banking|finance/],
+  ['Corporate & M&A', 'corporate-ma-and-cross-border-structuring', /\b(corporate|m ?and ?a|merger|mergers|acquisition|acquisitions|cross border)\b/, /corporate|m a|cross border/],
+  ['Dispute Resolution & Arbitration', 'dispute-resolution-arbitration', /\b(dispute|disputes|arbitration|litigation|white collar|fraud)\b/, /dispute|arbitration/],
+  ['Infrastructure & Projects', 'infrastructure-and-projects', /\b(infrastructure|projects)\b/, /infrastructure|projects/],
+  ['Technology', 'technology-and-media', /\b(technology|tech|media)\b/, /technology|media/],
+  ['Private Wealth & Family Businesses', 'private-wealth-and-family-businesses', /\b(private wealth|wealth|family business|family businesses|succession)\b/, /wealth|family/],
+  ['Real Estate', 'real-estate', /\b(real estate|realty|property)\b/, /real estate/],
+  ['Regulatory & Compliance', 'regulatory-compliance', /\b(regulatory|compliance)\b/, /regulatory|compliance/],
 ];
 const practiceFor = (m) => { const q = qKey(m); return PRACTICE.filter(([, , re]) => re.test(q)).map(([name, slug]) => ({ title: `View ${name}`, url: `/practice/${slug}` })); };
 
-export async function answer(message, cfg = {}) {
-  const r = await answerCore(message, cfg);
-  const actions = practiceFor(message).slice(0, 3);
+// Rules from the firm: a first reply never names lawyers; names are given only in a follow-up, always A–Z;
+// practice questions link to the practice page, not to Contact Us.
+const ASKS_NAMES = /\b(who|which|name|names|list)\b.*\b(partners?|lawyers?|counsel|attorneys?|advocates?)\b|\bwho\b.*\b(handles?|contact|advises?|deals?|heads?|leads?)\b|^(names?|partners?|who)\b/;
+const TOPIC_ONLY_NOT = /\b(job|jobs|career|careers|intern|internship|office|offices|address|phone|email|fees?|cost)\b/;
+
+export async function answer(message, cfg = {}, prev = '') {
+  const q = qKey(message);
+  const people = await collection('people');
+  const named = people.some((p) => q.includes(qKey(p.name)));
+  const own = practiceFor(message);
+  const asksNames = !named && ASKS_NAMES.test(q) && !/\b(managing partner|founder|founded)\b/.test(q);
+  const actions = (own.length || !asksNames ? own : practiceFor(prev)).slice(0, 3);
+  const teamLink = { title: 'Our team', url: '/people' };
+  let r;
+  if (asksNames && prev) {
+    const slugs = actions.map((a) => a.url.split('/').pop());
+    const area = PRACTICE.filter(([, slug]) => slugs.includes(slug)).map(([, , , re]) => re);
+    const city = /\bdubai\b/.test(q) ? 'dubai' : /\babu dhabi\b/.test(q) ? 'abu dhabi' : '';
+    const list = people.filter((p) => /^(dubai|abu dhabi)$/i.test(p.office) && /partner|counsel|consultant/i.test(p.level))
+      .filter((p) => !city || p.office.toLowerCase() === city)
+      .filter((p) => !area.length || area.some((re) => (p.practices || []).some((x) => re.test(qKey(x)))))
+      .sort((a, b) => a.name.localeCompare(b.name));
+    r = list.length
+      ? { reply: `In alphabetical order: ${list.map((p) => `${p.name} (${p.level}, ${p.office})`).join('; ')}.`, links: list.map((p) => ({ title: p.name, url: `/people/${p.slug}` })), suggestions: [], found: true, kind: 'names' }
+      : { reply: 'Please see our team page for the lawyers who can help.', links: [teamLink], suggestions: [], found: true, kind: 'names' };
+  } else if (asksNames) {
+    r = { reply: actions.length ? 'Please see the practice area page for details of this work. Ask again if you would like the names of the lawyers.' : 'Our team page lists our lawyers. Tell me the practice area you are interested in.', links: [teamLink], suggestions: [], found: true, kind: 'team' };
+  } else if (own.length && !named && q.split(' ').length <= 8 && !TOPIC_ONLY_NOT.test(q)) {
+    // a topic typed on its own always gets the same reply, however it is worded
+    const pages = await collection('practice');
+    const p = pages.find((x) => own[0].url.endsWith(`/${x.slug}`));
+    const intro = /white collar/.test(q) ? `For white-collar crime matters, please see our ${p?.name || 'Dispute Resolution & Arbitration'} practice.` : sentences((p?.intro || []).join(' ')).slice(0, 2).join(' ');
+    r = { reply: intro || 'You can read about this practice area here.', links: [], suggestions: [], found: true, kind: 'practice' };
+  } else {
+    r = await answerCore(message, cfg);
+    if (r && !named && r.kind !== 'qa-managing' && !/\b(managing partner|founder|founded)\b/.test(q) && people.some((p) => r.reply.includes(p.name))) {
+      r = { ...r, reply: actions.length ? 'Please see the practice area page for details.' : 'Please see our team page for our lawyers.', links: [teamLink] };
+    }
+  }
   if (r && actions.length) {
     r.actions = actions;
-    r.links = (r.links || []).filter((l) => !actions.some((x) => x.url === l.url));
+    r.links = (r.links || []).filter((l) => l.url !== '/contact' && !actions.some((x) => x.url === l.url) && (r.kind === 'names' || named || !l.url.startsWith('/people/')));
     if (r.found === false) { r.found = true; r.kind = 'practice'; r.reply = 'You can read about this practice area here.'; r.suggestions = []; }
   }
-  if (r && r.found !== false && !['welcome', 'greet', 'thanks', 'bye', 'advice'].includes(r.kind)) r.next = relatedQ(message, r.reply);
+  if (r && r.found !== false && !['welcome', 'greet', 'thanks', 'bye', 'advice'].includes(r.kind)) r.next = r.kind === 'practice' ? 'Which lawyers handle this?' : relatedQ(message, r.reply);
   return r;
 }
 async function answerCore(message, cfg = {}) {

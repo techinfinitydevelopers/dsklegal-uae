@@ -94,6 +94,7 @@ export function Values2({ items }) {
             <Reveal key={v.n} delay={i * 120}>
               <Spotlight className="x-card">
                 <h3>{v.title}</h3>
+                <p>{v.text}</p>
               </Spotlight>
             </Reveal>
           ))}

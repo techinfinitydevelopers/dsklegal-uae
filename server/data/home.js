@@ -7,9 +7,9 @@ export const home = {
   nav: [['About Us','/about'],['Practice Areas','/practice'],['Sectors & Industries','/sectors'],['Knowledge Centre','/knowledge'],['Leadership','/people'],['Careers','/careers']],
   hero: {
     eyebrow: 'Full Service Law Firm · India & UAE',
-    title: 'Your Trusted',
-    accent: 'Legal Partner',
-    titleTail: 'in UAE',
+    title: 'Legal excellence,',
+    accent: 'commercial insights,',
+    titleTail: 'beyond borders.',
     body: 'Delivering strategic, business-focused legal solutions across borders.',
     stats: [
       { value: '2001', label: 'Established' },
@@ -19,9 +19,9 @@ export const home = {
     caption: { title: 'DSK Legal Services Practice', sub: 'Dubai · Abu Dhabi' },
   },
   values: [
-    { n: '01', title: 'Excellence', text: 'DSK Legal is committed to excellence in the quality of its work and in meeting client expectations.' },
-    { n: '02', title: 'Fairness', text: 'DSK Legal is committed to fairness.' },
-    { n: '03', title: 'Integrity', text: 'DSK Legal is committed to integrity.' },
+    { n: '01', title: 'Experience', text: 'DSK Legal is committed to excellence in the quality of its work and in meeting client expectations.' },
+    { n: '02', title: 'Fairness & Integrity', text: 'DSK Legal is committed to fairness and integrity.' },
+    { n: '03', title: 'People', text: 'DSK Legal is committed to assist its people in achieving their professional aspirations.' },
   ],
   profile: {
     eyebrow: 'Firm Overview',
@@ -29,8 +29,8 @@ export const home = {
     accent: 'solution oriented',
     titleTail: 'and globally minded lawyers',
     paras: [
-      'Founded in 2001, DSK Legal has grown into a 350-lawyer firm with offices in Mumbai, New Delhi, Bengaluru, Pune, and now Dubai and Abu Dhabi in the UAE. We are consistently recognized by leading global directories such as Chambers & Partners, Legal 500, and IFLR1000 for our quality of service and client-focused approach.',
-      'Our presence in the UAE strengthens our ability to serve as a strategic bridge between India and the Middle East–Africa region. We work with businesses, regulators, and institutions to provide pragmatic legal solutions that are aligned with commercial realities.',
+      'Founded in 2001, DSK Legal has grown into a 350-lawyer firm with offices in Mumbai, New Delhi, Bengaluru, Pune, Abu Dhabi and Dubai. We are consistently recognized by leading global directories such as Chambers & Partners, Legal 500, and IFLR1000 for our quality of service and client-focused approach.',
+      'Our UAE practice combines deep commercial insight with strategic legal expertise, advising clients on complex business, corporate and regulatory matters across UAE and UK legal frameworks. We bring a commercially focused and pragmatic approach to cross-border transactions, corporate structuring, governance, risk management and dispute resolution, enabling clients to navigate evolving legal and regulatory landscapes with confidence. DSK Legal’s presence in the UAE further strengthens our ability to serve as a strategic bridge between India and the Middle East and Africa region, facilitating cross-border investment, business expansion and sustainable growth.',
     ],
     link: 'Explore Our Presence',
     imgCaption: 'Dubai · Abu Dhabi',
@@ -70,7 +70,7 @@ export const home = {
     eyebrow: 'The Firm',
     title: 'Our Leadership',
     slugs: ['anand-desai', 'sajit-suvarna', 'vinodh-kumar'],
-    cta: 'Meet our leadership team',
+    cta: 'Meet our team',
   },
   awards: {
     eyebrow: 'Independent Industry Endorsement',

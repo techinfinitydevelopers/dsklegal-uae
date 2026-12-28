@@ -35,8 +35,8 @@ function record(q, r) {
   const items = log(); items.push({ at: new Date().toISOString(), q: q.slice(0, 200), found: !!r.found, kind: r.kind, matched: r.matched || '' });
   writeJson(LOG, { items: items.slice(-2000) });
 }
-export async function reply(message) {
-  const c = getConfig(); const r = await answer(message, c);
+export async function reply(message, prev = '') {
+  const c = getConfig(); const r = await answer(message, c, String(prev || '').slice(0, 300));
   if (!['welcome', 'greet', 'thanks', 'bye'].includes(r.kind)) record(String(message).trim(), r);
   return { reply: r.reply, links: r.links, actions: r.actions, suggestions: r.suggestions, found: r.found, next: r.next };
 }

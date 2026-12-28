@@ -1062,7 +1062,7 @@
 @media (max-width: 700px) { .x-sc-card { border-radius: 12px; } .x-sc-card iframe { height: 1900px; } }
 /* TheSans ships only a Plain cut (declared 400-700, so the browser never fakes bold). A 400-only alias lets the practice-page labels render a real visible bold, as on dsklegal.com. */
 @font-face { font-family: 'TheSansBold'; src: url('/fonts/TheSans-B5-Plain.otf') format('opentype'); font-weight: 400; font-style: normal; font-display: swap; }
-.x-pg-svc-body li > b { font-family: 'TheSansBold', 'TheSans', sans-serif; font-weight: 700; color: #111; -webkit-text-stroke: .45px currentColor; paint-order: stroke fill; }
+.x-pg-svc-body li > b { font-family: var(--sans); font-weight: 700; color: #111; }
 
 /* About page, laid out like dsklegal.com/about-us: "We believe in" panel beside the Profile text */
 .x-ab-live-in { display: grid; grid-template-columns: 340px 1fr; gap: 56px; align-items: start; }
@@ -1196,7 +1196,7 @@
 
 /* Values: compact cards, title only */
 .x-values .x-card { padding: 22px 26px; min-height: 0; text-align: center; }
-.x-values .x-card h3 { margin: 0; }
-.x-values .x-grid3 { max-width: 840px; }
+.x-values .x-card h3 { margin: 0 0 8px; }
+.x-values .x-grid3 { max-width: none; }
 .x-band-talk { text-decoration: none; color: inherit; }
 .cbw-msg a.cbw-go { display: block; text-decoration: none; text-align: center; }

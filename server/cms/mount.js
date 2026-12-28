@@ -53,7 +53,7 @@ export async function mountCms(app, dist) {
     if (chatLimited(req.ip)) return res.status(429).json({ error: 'You are sending messages very quickly. Please wait a moment.' });
     const message = String(req.body?.message ?? '').trim();
     if (!message) return res.status(400).json({ error: 'Type a question first.' });
-    try { res.json(await chatReply(message)); } catch (e) { console.warn('[chat]', e.message); res.status(500).json({ error: 'The assistant could not answer just now.' }); }
+    try { res.json(await chatReply(message, req.body?.prev)); } catch (e) { console.warn('[chat]', e.message); res.status(500).json({ error: 'The assistant could not answer just now.' }); }
   });
 
   app.post('/api/subscribe', (req, res) => {

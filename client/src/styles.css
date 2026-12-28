@@ -11,8 +11,8 @@
   --line: #e4dfd6;
   --coral: #db5c56;
   --black: #000;
-  --serif: 'IrisUPC', Georgia, serif;
-  --sans: 'TheSans', system-ui, sans-serif;
+  --serif: Tahoma, Verdana, Geneva, sans-serif;
+  --sans: Tahoma, Verdana, Geneva, sans-serif;
 }
 * { box-sizing: border-box; margin: 0; padding: 0; }
 html { scroll-behavior: smooth; }
@@ -415,3 +415,6 @@ html[data-disclaimer='open'] .cbw { display: none; }
 .dg-chk input { width: 18px; height: 18px; accent-color: #c81f2c; }
 .dg-chk a { color: #c81f2c; text-decoration: underline; }
 .dg-yes:disabled { opacity: .45; cursor: not-allowed; }
+
+/* Firm standard: body copy in Tahoma 10pt (Arabic keeps its own fonts and sizes). */
+html:not([lang="ar"]) main :is(p, li) { font-size: 10pt !important; }

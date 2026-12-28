@@ -556,3 +556,12 @@ admin.css: `.ad-nav { width: max-content; min-width: 230px; max-width: 320px }`,
 - 2026-12-24 Deployed 8d83b47 (contact office links + tel fix); 16 links verified live.
 
 - 2026-12-24 Build log: /people sorted by designation then name (PeoplePage byRank). Order already matched. Built locally, not pushed. Open: Moitreyee is "Consultant" (client says "Counsel"); no Firm Management person.
+
+- 2026-12-24 Deployed 70635d0 (/people order); verified live. Moitreyee stays "Consultant" (user decision).
+
+- 2026-12-28 Build log: site font -> Tahoma (--serif/--sans in styles.css); main p/li 10pt (English only). Admin and Arabic unchanged. Built, checked local home. Not pushed.
+
+- 2026-12-28 Build log: headline, values (Excellence / Fairness & Integrity / People with old-site text), Firm Overview paras, "Meet our team"; chatbot rules (no names in first reply, A-Z on follow-up via `prev`, practice links not Contact, white collar -> Dispute Resolution). Tested local, not pushed. Confirm: "Experience" read as "Excellence"; white-collar mapping.
+- Chatbot rule (firm): never name partners in a first reply; names alphabetical; link practice pages.
+
+- 2026-12-28 Values: first title is "Experience" (user screenshot), cards full container width.
