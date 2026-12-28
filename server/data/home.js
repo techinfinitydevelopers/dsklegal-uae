@@ -103,7 +103,7 @@ export const home = {
     ],
   },
   footer: {
-    offices: ['Abu Dhabi', 'Dubai', 'Mumbai Office', 'Mumbai - Litigation Office', 'New Delhi Office', 'Bengaluru Office', 'Chennai', 'Pune Office'],
+    offices: ['Abu Dhabi', 'Dubai', 'Mumbai', 'Mumbai - Litigation Office', 'New Delhi', 'Bengaluru', 'Chennai', 'Pune'],
     links: [{ label: 'Home', href: '/' }, { label: 'Leadership', href: '/people' }, { label: 'Careers', href: '/careers' }, { label: 'Contact Us', href: '/contact' }],
     firm: ['Home', 'Leadership', 'Careers', 'Contact Us'],
     mailing: 'Receive monthly knowledge insights, legal briefings and firm updates directly to your inbox.',

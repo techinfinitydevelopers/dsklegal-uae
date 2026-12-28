@@ -569,3 +569,7 @@ admin.css: `.ad-nav { width: max-content; min-width: 230px; max-width: 320px }`,
 - 2026-12-28 Deployed 98ead27 (Tahoma, headline, values, overview, chatbot rules); verified live.
 
 - 2026-12-28 Build log: home headers removed (Foundational Tenets, Strategic Locations; other two not on UAE home); Explore Our Presence -> /contact. India repo not touched. Built, not pushed.
+
+- 2026-12-28 Deployed 45b3e54 (home headers removed, presence link -> contact); verified live.
+
+- 2026-12-28 Build log: footer location names drop "Office" except "Mumbai - Litigation Office". Heading "Office Locations" kept. Built, not pushed.
