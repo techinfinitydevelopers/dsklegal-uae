@@ -120,14 +120,6 @@ function Profile({ p }) {
     );
   }
   const related = [];
-  const vcard = () => {
-    const v = ['BEGIN:VCARD', 'VERSION:3.0', `N:${p.last};${p.first};;;`, `FN:${p.name}`, 'ORG:DSK Legal', `TITLE:${p.level}`, p.phone && `TEL;TYPE=WORK:${p.phone}`, p.email && `EMAIL:${p.email}`, `ADR;TYPE=WORK:;;;${p.office};;;`, 'END:VCARD'].filter(Boolean).join('\r\n');
-    const a = document.createElement('a');
-    a.href = URL.createObjectURL(new Blob([v], { type: 'text/vcard' }));
-    a.download = `${p.slug}.vcf`;
-    a.click();
-    URL.revokeObjectURL(a.href);
-  };
   const Block = ({ title, items, list }) => items.length > 0 && (
     <>
       <p className="x-kicker">{title}</p>
@@ -156,7 +148,6 @@ function Profile({ p }) {
               {p.phone && <a href={tel(p.phone)}><IconPhone /> {p.phone}</a>}
               {p.email && <a href={`mailto:${p.email}`}><IconMail /> {p.email}</a>}
               {p.linkedin && <a href={p.linkedin} target="_blank" rel="noopener noreferrer"><IconIn /> LinkedIn</a>}
-              <button onClick={vcard}><IconCard /> vCard</button>
             </div>
           </div>
         </div>
@@ -195,5 +186,4 @@ const IconGrid = () => <svg width="16" height="16" viewBox="0 0 16 16" fill="cur
 const IconList = () => <svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><rect x="1" y="2" width="14" height="2.5" rx="1" /><rect x="1" y="6.75" width="14" height="2.5" rx="1" /><rect x="1" y="11.5" width="14" height="2.5" rx="1" /></svg>;
 const IconPhone = () => <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" aria-hidden="true"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2" /></svg>;
 const IconMail = () => <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2" /><path d="m3 7 9 6 9-6" /></svg>;
-const IconCard = () => <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2" /><circle cx="9" cy="11" r="2" /><path d="M6 16c.6-1.5 1.7-2 3-2s2.4.5 3 2M15 10h3M15 13h3" /></svg>;
 const IconIn = () => <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5M3 9.5h4V21H3zM9.5 9.5h3.8v1.6h.1c.5-1 1.8-2 3.8-2 4 0 4.8 2.6 4.8 6V21h-4v-5.2c0-1.2 0-2.9-1.8-2.9s-2 1.4-2 2.8V21h-4z" /></svg>;

@@ -254,7 +254,7 @@ export const PEOPLE = [
   "office": "Abu Dhabi",
   "group": "Local Leadership",
   "phone": "+971 50 625 2834",
-  "email": "",
+  "email": "bapsy.dastur@dsklegal.com",
   "photo": "/img/team/bapsy-dastur.jpg",
   "address": "29073, 3112, 31 Tamouh Tower, ADGM, Abu Dhabi, United Arab Emirates",
   "practices": [
@@ -372,7 +372,7 @@ export const PEOPLE = [
   "office": "Dubai",
   "group": "Local Leadership",
   "phone": "+971 50 274 2396",
-  "email": "",
+  "email": "rathin.somnath@dsklegal.com",
   "photo": "/img/team/rathin-somnath.jpg",
   "address": "Office No. 2103, Burj Al Salam, Trade Centre First – Plot No. 37-0, Dubai, United Arab Emirates",
   "practices": [
@@ -427,7 +427,7 @@ export const PEOPLE = [
   "office": "Abu Dhabi",
   "group": "Local Leadership",
   "phone": "+971 50 522 5848",
-  "email": "",
+  "email": "moitreyee.banerjee@dsklegal.com",
   "photo": "/img/team/moitreyee-banerjee.jpg",
   "address": "Office No. 3112, Tamouh Tower, Al Reem Island, Abu Dhabi, United Arab Emirates",
   "practices": [

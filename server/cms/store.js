@@ -38,6 +38,16 @@ try {
     if (t2 !== t) fs.writeFileSync(f, t2);
   }
 } catch { /* read-only FS */ }
+// Migration: fill the UAE team's e-mail addresses in already-saved people data (only where none is set).
+try {
+  const f = file('people');
+  if (fs.existsSync(f)) {
+    const items = JSON.parse(fs.readFileSync(f, 'utf8'));
+    let changed = false;
+    for (const p of items) if (!p.email && ['bapsy-dastur', 'vinodh-kumar', 'rathin-somnath', 'moitreyee-banerjee'].includes(p.slug)) { p.email = `${p.slug.replace('-', '.')}@dsklegal.com`; changed = true; }
+    if (changed) fs.writeFileSync(f, JSON.stringify(items, null, 1));
+  }
+} catch { /* read-only FS */ }
 export const readJson = (n, fallback) => {
   try { return JSON.parse(fs.readFileSync(file(n), 'utf8')); } catch { return fallback; }
 };

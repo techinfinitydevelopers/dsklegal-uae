@@ -573,3 +573,11 @@ admin.css: `.ad-nav { width: max-content; min-width: 230px; max-width: 320px }`,
 - 2026-12-28 Deployed 45b3e54 (home headers removed, presence link -> contact); verified live.
 
 - 2026-12-28 Build log: footer location names drop "Office" except "Mumbai - Litigation Office". Heading "Office Locations" kept. Built, not pushed.
+
+- 2026-12-28 Deployed 4a3c4b1 (footer location names); verified live.
+
+- 2026-12-28 Build log: added Firm Management (Geetanjali Uday Shinde CPO, Anthony Julies Manager-Admin, Komal Sutrave Exec-HR, Sandeep Maurya Manager-IT) to /people; no photos/office/contacts yet; one-time migration in store.js. Built, not pushed.
+
+- 2026-12-28 Firm Management addition reverted on user request (not pushed). Do not add people who are not already on the site.
+
+- 2026-12-28 Build log: UAE team emails (firstname.lastname@dsklegal.com, from dsklegal.ae), name search in header (digits blocked), vCard removed. Footer already has one contact link. Items 7 (names not on UAE site) and 9 (Geetanjali; user said not to add new people) not done. Built, not pushed.

@@ -1,4 +1,5 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
+import { PEOPLE } from '../v2/peopleData.js';
 import { Flag } from '../v2/Flags.jsx';
 import { practiceHref, serviceHref } from '../v2/practiceLinks.js';
 import { lang, setLang, tr } from '../i18n/index.js';
@@ -86,6 +87,7 @@ export default function Header4({ data }) {
     const t = q.trim().toLowerCase();
     if (t.length < 2) return [];
     const pool = [
+      ...PEOPLE.map((x) => [x.name, x.level, `${people}/${x.slug}`]),
       ...menu.practice.flatMap((g) => [[g.title, 'Practice area', practiceHref(g.title)], ...g.items.map((i) => [i, g.title, serviceHref(g.title, i)])]),
       ...menu.sectors.map((s) => [s, 'Sector', '/sectors']),
     ];
@@ -174,7 +176,7 @@ export default function Header4({ data }) {
       <div className={`dl-panel dl-search${drop === 'search' ? ' open' : ''}`} aria-hidden={drop !== 'search'}>
         <form className="dl-search-in" role="search" onSubmit={(e) => { e.preventDefault(); window.location.href = hits[0] ? hits[0][2] : '/practice'; closeAll(); }}>
           <IconSearch />
-          <input ref={searchRef} value={q} onChange={(e) => setQ(e.target.value)} placeholder="Search practice areas and sectors" aria-label="Search" />
+          <input ref={searchRef} value={q} onChange={(e) => setQ(e.target.value.replace(/\p{N}/gu, ''))} placeholder="Search names, practice areas and sectors" aria-label="Search" />
           {q && <button type="button" className="dl-clear" onClick={() => setQ('')}>Clear</button>}
         </form>
         {hits.length > 0 && (
