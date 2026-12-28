@@ -86,7 +86,6 @@ export function Values2({ items }) {
       <ScrollMark className="x-values-mk" />
       <div className="container">
         <Reveal className="x-head">
-          <p className="x-kicker">Foundational Tenets</p>
           <Typewriter text="Our Values" />
         </Reveal>
         <div className="x-grid3">
@@ -115,7 +114,7 @@ export function Profile2({ data }) {
           <p className="x-kicker">{data.eyebrow}</p>
           <Typewriter parts={[{ text: data.title }, { text: data.accent, as: 'em' }, { text: data.titleTail }]} />
           {data.paras.map((p) => <p key={p.slice(0, 18)} className="x-p">{p}</p>)}
-          <a className="x-link" href="/about">{data.link} <b>→</b></a>
+          <a className="x-link" href="/contact">{data.link} <b>→</b></a>
         </Reveal>
       </div>
     </section>
@@ -265,7 +264,6 @@ export function Offices2({ data }) {
     <section className="x-sec x-offices" id="offices">
       <div className="container">
         <Reveal className="x-head x-center">
-          <p className="x-kicker">{data.eyebrow}</p>
           <Typewriter text={data.title} />
           <p className="x-sub">{data.sub}</p>
         </Reveal>

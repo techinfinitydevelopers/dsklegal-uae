@@ -565,3 +565,7 @@ admin.css: `.ad-nav { width: max-content; min-width: 230px; max-width: 320px }`,
 - Chatbot rule (firm): never name partners in a first reply; names alphabetical; link practice pages.
 
 - 2026-12-28 Values: first title is "Experience" (user screenshot), cards full container width.
+
+- 2026-12-28 Deployed 98ead27 (Tahoma, headline, values, overview, chatbot rules); verified live.
+
+- 2026-12-28 Build log: home headers removed (Foundational Tenets, Strategic Locations; other two not on UAE home); Explore Our Presence -> /contact. India repo not touched. Built, not pushed.

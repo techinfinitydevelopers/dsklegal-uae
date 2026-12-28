@@ -21,7 +21,7 @@ const HOME = [
   ['practice.eyebrow', 'Practice areas — eyebrow'], ['practice.title', 'Practice areas — heading'], ['practice.sub', 'Practice areas — intro', 1],
   ['awards.eyebrow', 'Awards — eyebrow'], ['awards.title', 'Awards — heading'], ['awards.cta', 'Awards — button'],
   ['knowledge.eyebrow', 'Knowledge — eyebrow'], ['knowledge.title', 'Knowledge — heading'], ['knowledge.sub', 'Knowledge — intro', 1],
-  ['offices.eyebrow', 'Offices — eyebrow'], ['offices.title', 'Offices — heading'], ['offices.sub', 'Offices — intro', 1],
+  ['offices.title', 'Offices — heading'], ['offices.sub', 'Offices — intro', 1],
 ];
 
 const ABOUT = [
