@@ -585,3 +585,7 @@ admin.css: `.ad-nav { width: max-content; min-width: 230px; max-width: 320px }`,
 - 2026-12-28 Deployed b5c5702 (team emails, name search, vCard removed); verified live emails.
 
 - 2026-12-30 Build log: careers culture cards: numbers removed, red heading hover, left-aligned like dsklegal.com (India). Built, not pushed.
+
+- 2026-12-30 Pushed 14a9d1f (careers). Railway deploy FAILED: "Unauthorized, run railway login" (whoami: dsklegal001@gmail.com). Deploy pending.
+
+- 2026-12-30 Header logo enlarged 26->36px (small screens 24->32px), client feedback. Built, not pushed.
