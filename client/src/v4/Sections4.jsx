@@ -1,3 +1,4 @@
+import { OFFICES } from '../v2/officeData.js';
 import { useEffect, useLayoutEffect, useRef, useState } from 'react';
 import { siteEmail } from '../seo.js';
 import { CountUp, Reveal } from '../hooks.jsx';
@@ -269,18 +270,18 @@ export function Offices2({ data }) {
         </Reveal>
         <Reveal className="x-acc">
           {data.cities.map((c, n) => (
-            <button
+            <a
               key={c.city}
+              href={`/offices/${OFFICES.find((o) => o.labels.includes(c.city))?.slug || ''}`}
               className={`x-off${n === on ? ' on' : ''}`}
               onMouseEnter={() => setOn(n)}
               onFocus={() => setOn(n)}
-              onClick={() => setOn(n)}
             >
               <img className="x-oimg-f" src={`/img/${c.img}`} alt={`${c.city} office`} loading="lazy" />
               {/* closed strip: a narrow crop with the "DSK" lettering at the same size and height in every photo */}
               <img className="x-oimg-s" src={`/img/${c.img.replace(/\.jpg$/, '-s.jpg')}`} alt="" aria-hidden="true" loading="lazy" onError={(e) => { e.currentTarget.style.display = 'none'; }} />
               <span className="x-olabel"><b>{c.city}</b><i>{c.note}</i></span>
-            </button>
+            </a>
           ))}
         </Reveal>
       </div>

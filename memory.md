@@ -589,3 +589,11 @@ admin.css: `.ad-nav { width: max-content; min-width: 230px; max-width: 320px }`,
 - 2026-12-30 Pushed 14a9d1f (careers). Railway deploy FAILED: "Unauthorized, run railway login" (whoami: dsklegal001@gmail.com). Deploy pending.
 
 - 2026-12-30 Header logo enlarged 26->36px (small screens 24->32px), client feedback. Built, not pushed.
+
+- 2026-12-30 Pushed 5e8b161 (larger logo). Railway deploy still Unauthorized; careers + logo not live.
+
+## Build log 2026-12-30: client list (5 points)
+- Navbar bigger: bar 72px, logo 56px (mobile bar 60px, logo 40px); hero padding adjusted. Built locally, checked on /people desktop + mobile; not pushed/deployed.
+- Points 1-3 (SV Giridhar under S, Firm Management "designation" word, missing Mumbai numbers): no such profiles on UAE site (both UAE-listed Mumbai partners already show +91-22-6658-8000). Likely India site; awaiting user confirmation.
+- Point 4: two new profiles await content + approved image.
+- Home office strips now link to /offices/<slug> (Sections4.jsx Offices2). Local only.

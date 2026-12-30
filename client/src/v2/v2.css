@@ -948,7 +948,7 @@
 .x-af-rail ol { max-width: 100%; }
 
 /* knowledge article: /knowledge/:slug */
-.x-ar-prog { position: fixed; left: 0; right: 0; top: 48px; height: 3px; z-index: 40; background: transparent; pointer-events: none; }
+.x-ar-prog { position: fixed; left: 0; right: 0; top: 72px; height: 3px; z-index: 40; background: transparent; pointer-events: none; }
 .x-ar-prog span { display: block; height: 100%; background: var(--red); transform-origin: left; transform: scaleX(0); transition: transform .1s linear; }
 .x-ar-hero { padding-bottom: 70px; }
 .x-ar-hero h1 { font-size: clamp(30px, 4.4vw, 58px); line-height: 1.12; max-width: 1000px; overflow-wrap: anywhere; }
@@ -1203,3 +1203,5 @@
 /* Careers: card headings turn red on hover (same as dsklegal.com). */
 .x-cr-values .x-card h3, .x-cr-route h3 { transition: color .3s; }
 .x-cr-values .x-card:hover h3, .x-cr-route:hover h3 { color: var(--red); }
+
+@media (max-width: 1199px) { .x-ar-prog { top: 60px; } }
