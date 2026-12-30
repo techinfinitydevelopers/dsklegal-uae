@@ -581,3 +581,7 @@ admin.css: `.ad-nav { width: max-content; min-width: 230px; max-width: 320px }`,
 - 2026-12-28 Firm Management addition reverted on user request (not pushed). Do not add people who are not already on the site.
 
 - 2026-12-28 Build log: UAE team emails (firstname.lastname@dsklegal.com, from dsklegal.ae), name search in header (digits blocked), vCard removed. Footer already has one contact link. Items 7 (names not on UAE site) and 9 (Geetanjali; user said not to add new people) not done. Built, not pushed.
+
+- 2026-12-28 Deployed b5c5702 (team emails, name search, vCard removed); verified live emails.
+
+- 2026-12-30 Build log: careers culture cards: numbers removed, red heading hover, left-aligned like dsklegal.com (India). Built, not pushed.

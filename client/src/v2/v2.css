@@ -1195,8 +1195,11 @@
 .x-pp-list.grid .x-pp-av img { height: 280px; min-height: 0; object-position: center 70%; } /* less empty space above heads */
 
 /* Values: compact cards, title only */
-.x-values .x-card { padding: 22px 26px; min-height: 0; text-align: center; }
-.x-values .x-card h3 { margin: 0 0 8px; }
-.x-values .x-grid3 { max-width: none; }
+.x-values:not(.x-cr-values) .x-card { padding: 22px 26px; min-height: 0; text-align: center; }
+.x-values:not(.x-cr-values) .x-card h3 { margin: 0 0 8px; }
+.x-values:not(.x-cr-values) .x-grid3 { max-width: none; }
 .x-band-talk { text-decoration: none; color: inherit; }
 .cbw-msg a.cbw-go { display: block; text-decoration: none; text-align: center; }
+/* Careers: card headings turn red on hover (same as dsklegal.com). */
+.x-cr-values .x-card h3, .x-cr-route h3 { transition: color .3s; }
+.x-cr-values .x-card:hover h3, .x-cr-route:hover h3 { color: var(--red); }

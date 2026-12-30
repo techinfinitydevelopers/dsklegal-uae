@@ -81,7 +81,6 @@ export default function CareersPage() {
                 {VALUES.map((v, i) => (
                   <Reveal key={v.n} delay={(i % 3) * 120}>
                     <Spotlight className="x-card">
-                      <span className="x-num">{v.n}</span>
                       <h3>{tx(`careers.v.${i + 1}.title`, v.title)}</h3>
                       <p>{tx(`careers.v.${i + 1}.text`, v.text)}</p>
                     </Spotlight>
